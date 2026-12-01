@@ -33,27 +33,39 @@
 </script>
 <style>
   /* --- Portada a pantalla completa --- */
-  .heroe{position:relative;padding:0;min-height:min(88vh,820px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-  .heroe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
-  .heroe::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,22,15,.62) 0%,rgba(30,22,15,.38) 38%,rgba(30,22,15,0) 62%),linear-gradient(180deg,rgba(30,22,15,0) 55%,rgba(30,22,15,.45) 100%)}
-  .heroe .envoltura{position:relative;z-index:1;padding-bottom:76px;width:100%}
-  .heroe .eyebrow{color:#f1d9c2}
-  .heroe h1{margin:16px 0 22px;max-width:9em;font-size:clamp(2.5rem,5vw,4rem);text-shadow:0 2px 30px rgba(0,0,0,.3)}
-  .heroe p{max-width:27em;font-size:1.08rem;color:#f3ece4;text-shadow:0 1px 12px rgba(0,0,0,.3)}
-  @media (max-width:720px){.heroe::after{background:linear-gradient(180deg,rgba(30,22,15,.1) 20%,rgba(30,22,15,.7) 100%)}}
-  .heroe .acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+  .heroe{position:relative;padding:0;color:#fff;text-align:center;overflow:hidden}
+  .heroe img{display:block;width:100%;height:auto}
+  .heroe::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,22,15,.55) 0%,rgba(30,22,15,.25) 26%,rgba(30,22,15,0) 45%,rgba(30,22,15,0) 78%,rgba(30,22,15,.35) 100%)}
+  .heroe-texto{position:absolute;z-index:1;top:clamp(28px,4.5vw,70px);left:50%;transform:translateX(-50%);width:100%;max-width:1000px;padding:0 24px}
+  .heroe h1{margin:0;font-size:clamp(2rem,4.6vw,3.8rem);text-transform:uppercase;letter-spacing:.04em;line-height:1.05;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+  .heroe h1 em{text-transform:none;letter-spacing:0;color:#fff}
+  .heroe-frase{margin-top:10px;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.1rem,2vw,1.6rem);color:#fff;text-shadow:0 1px 16px rgba(0,0,0,.45)}
+  .heroe-sub{margin-top:14px;font-size:clamp(.66rem,.95vw,.8rem);font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+  .heroe .acciones{position:absolute;z-index:1;left:0;right:0;bottom:clamp(24px,3.5vw,56px);display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
   .heroe .boton{background:var(--papel);color:var(--tinta)}
   .heroe .boton:hover{background:#e9dfd2}
-  .heroe .boton.claro{background:transparent;color:#fff;border-color:#fff}
+  .heroe .boton.claro{background:rgba(30,22,15,.25);color:#fff;border-color:#fff}
   .heroe .boton.claro:hover{background:#fff;color:var(--tinta)}
-  @media (max-width:720px){.heroe{min-height:82vh}.heroe .envoltura{padding-bottom:48px}}
+  @media (max-width:720px){
+    .heroe{display:flex;flex-direction:column;background:var(--papel);color:var(--tinta)}
+    .heroe::after{display:none}
+    .heroe img{order:2}
+    .heroe-texto{order:1;position:static;transform:none;padding:34px 20px 22px}
+    .heroe h1,.heroe h1 em,.heroe-frase,.heroe-sub{color:var(--tinta);text-shadow:none}
+    .heroe h1 em{color:var(--acento)}
+    .heroe h1{font-size:1.7rem}
+    .heroe-frase{font-size:1.1rem}
+    .heroe .acciones{order:3;position:static;padding:18px 16px 4px;gap:10px}
+    .heroe .boton{padding:12px 18px;font-size:.7rem;background:var(--tinta);color:#fff;border-color:var(--tinta)}
+    .heroe .boton.claro{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+  }
 
   /* --- Manifiesto --- */
-  .manifiesto{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
+  .manifiesto{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
   .manifiesto blockquote{font-family:"Playfair Display",serif;font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.2;font-weight:500}
   .manifiesto blockquote em{color:var(--acento)}
   .manifiesto p{color:var(--tinta-suave);margin-top:24px}
-  .manifiesto img{width:100%;aspect-ratio:7/5;object-fit:cover}
+  .manifiesto img{width:100%;height:auto;max-width:480px;justify-self:center;border-radius:4px}
   @media (max-width:900px){.manifiesto{grid-template-columns:1fr;gap:40px}}
 
   /* --- Servicios --- */
@@ -156,15 +168,15 @@
 
 <!-- PORTADA -->
 <section class="heroe">
-  <img src="img/inicio-portada.jpg" alt="Mamá caminando de la mano con sus dos hijos bajo un árbol de otoño, sobre una alfombra de hojas">
-  <div class="envoltura">
-    <span class="eyebrow">Fotografía familiar Fine Art · Santiago de Chile</span>
-    <h1>Todas las familias merecen <em>su fotografía favorita</em></h1>
-    <p>Fotografía Fine Art alegre y natural: momentos espontáneos, luz suave y colores armónicos. Sesiones en exteriores, en estudio y con caballos, para que disfruten, se olviden de la cámara y se lleven fotografías para toda la vida.</p>
-    <div class="acciones">
-      <a class="boton" href="colecciones.html">Ver colecciones</a>
-      <a class="boton claro" href="#servicios">Tipos de sesión</a>
-    </div>
+  <img src="img/inicio-portada.jpg" alt="Mamá caminando de la mano con sus dos hijos bajo un árbol de otoño, sobre una alfombra de hojas" width="2400" height="1573">
+  <div class="heroe-texto">
+    <h1>Fotografía familiar <em>Fine Art</em></h1>
+    <p class="heroe-frase">Todas las familias merecen su fotografía favorita</p>
+    <p class="heroe-sub">Momentos espontáneos · luz suave · colores armónicos · Santiago de Chile</p>
+  </div>
+  <div class="acciones">
+    <a class="boton" href="colecciones.html">Ver colecciones</a>
+    <a class="boton claro" href="#servicios">Tipos de sesión</a>
   </div>
 </section>
 
@@ -175,9 +187,9 @@
       <span class="eyebrow">Mucho más que solo fotos</span>
       <blockquote style="margin-top:16px">Muchas veces, quien más toma fotos en la familia <em>es quien menos aparece en ellas.</em></blockquote>
       <p>Mi trabajo es que todos estén bien en la foto, y que disfruten mientras tanto. Busco el mejor lado de cada uno para sus fotos, guío la sesión de forma natural y espero esos momentos que no se repiten: una risa, un abrazo, una mirada.</p>
-      <p>Después edito cada fotografía a mano, para que sea un recuerdo que se pueda imprimir, colgar y heredar.</p>
+      <p>Después edito cada fotografía una a una, con mi estilo, para que sea un recuerdo que se pueda imprimir, colgar y heredar.</p>
     </div>
-    <img src="img/inicio-alegria.jpg" alt="Dos hermanas sentadas sobre hojas de otoño lanzándolas al aire entre risas" loading="lazy">
+    <img src="img/inicio-familia-arbol.jpg" alt="Mamá, papá y sus dos hijas sentados juntos en el pasto bajo un gran árbol, sonriendo" loading="lazy" width="1399" height="1959">
   </div>
 </section>
 
