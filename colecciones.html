@@ -189,6 +189,24 @@
   .pausa-ref .pr-sub{font-family:inherit;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(.66rem,1vw,.82rem);font-weight:700;line-height:1.6;margin-top:14px}
   @media (max-width:720px){.pausa-ref{height:75vh}}
   .banner-franja-in{justify-content:center}
+  .pausa-clara::after{background:linear-gradient(180deg,rgba(250,240,225,.35) 0%,rgba(250,240,225,.12) 30%,rgba(250,240,225,0) 50%)}
+  .pausa-clara p,.pausa-clara p em{color:var(--tinta);text-shadow:0 1px 16px rgba(255,245,230,.5)}
+  .pausa-ref .pr-eyebrow{font-family:"Lato",sans-serif;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;margin-bottom:14px;color:var(--boton)}
+  .pausa-clara .pr-eyebrow{color:var(--boton)}
+  .pausa-ref .pr-link{display:inline-block;margin-top:14px;font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--boton);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+  .pausa-ref .pr-link:hover{color:var(--tinta)}
+  .pausa-ref .pr-boton{margin-top:20px;padding:12px 26px;font-size:.72rem;background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .pausa-ref .pr-boton:hover{background:var(--boton);border-color:var(--boton)}
+  /* Caballos: foto completa, sin recorte, texto sobre el cielo */
+  .pausa-clara{height:auto;min-height:0;display:block}
+  .pausa-clara > img{position:static;display:block;width:100%;height:auto}
+  .pausa-clara .pausa-texto{position:absolute;top:clamp(24px,4vw,56px);left:50%;transform:translateX(-50%);width:100%;max-width:900px;padding-top:0}
+  @media (max-width:720px){
+    .pausa-clara{display:flex;flex-direction:column;background:linear-gradient(180deg,#efe3d2,#e9d6bd)}
+    .pausa-clara > img{order:2}
+    .pausa-clara .pausa-texto{order:1;position:static;transform:none;padding:48px 22px 26px}
+    .pausa-clara::after{display:none}
+  }
 </style>
 </head>
 <body>
@@ -237,7 +255,7 @@
 <!-- MI ESTILO Y LAS SESIONES -->
 <section class="estilo">
   <div class="envoltura estilo-in">
-    <img src="img/inicio-alegria.jpg" alt="Dos hermanas sentadas sobre hojas de otoño lanzándolas al aire entre risas" loading="lazy">
+    <img src="img/estilo-flores.jpg" alt="Niña de pelo rizado oliendo una flor amarilla mientras abraza un gran ramo de flores silvestres" loading="lazy">
     <div>
       <span class="eyebrow">Mi estilo Fine Art</span>
       <h2>Fotografías alegres, <em>con alma de obra de arte</em></h2>
@@ -245,7 +263,7 @@
       <p>Cada sesión la pienso como una pequeña obra: el lugar, la luz, el vestuario y la edición de cada foto. Imágenes naturales, pero tan cuidadas que parecen pintadas.</p>
     </div>
     <ul class="estilo-puntos">
-      <li><b>Una sesión relajada</b><span>Sin poses rígidas. Los guío con juegos y conversación para que todos estén bien en la foto y lo disfruten.</span></li>
+      <li><b>Sin poses rígidas</b><span>Los guío con juegos y conversación para que todos estén bien en la foto y lo disfruten.</span></li>
       <li><b>Luz natural y lugares lindos</b><span>Exteriores con la luz suave de la tarde, o mi estudio en Lo Barnechea.</span></li>
       <li><b>Todos en la foto</b><span>Retratos de cada uno, en grupo y muchos momentos espontáneos. La mamá también aparece.</span></li>
     </ul>
@@ -457,23 +475,20 @@
       <li><span>i.</span><div><b>Piel natural</b><p>Suavizo lo justo, sin perder textura ni expresión.</p></div></li>
       <li><span>ii.</span><div><b>Color armonioso</b><p>Ajusto los tonos para que toda la serie tenga la misma luz y calidez.</p></div></li>
       <li><span>iii.</span><div><b>Sin distracciones</b><p>Quito lo que sobra: un cable, una mancha, un objeto que roba la atención.</p></div></li>
-      <li><span>iv.</span><div><b>Todos con los ojos abiertos</b><p>Si alguien cerró los ojos en tu foto favorita, cambio la cara por la de otra toma.</p></div></li>
+      <li><span>iv.</span><div><b>Atmósfera de pintura</b><p>Trabajo la luz y la profundidad para darle a cada imagen esa atmósfera suave, casi pintada, propia del Fine Art.</p></div></li>
     </ul>
   </div>
 </section>
 
 <!-- SESIÓN CON CABALLOS -->
-<section class="cab-promo">
-  <div class="envoltura">
-    <a class="cab-card" href="caballos.html">
-      <img src="img/caballos-portada.jpg" alt="Niña sonriendo abrazada a un caballo al atardecer" loading="lazy">
-      <div class="cab-texto">
-        <span class="eyebrow">Una experiencia especial</span>
-        <h2>¿Quieres tu sesión <em>con mis caballos?</em></h2>
-        <p>Una tarde de campo junto a nuestros caballos, mansos y acostumbrados a los niños. Incluye 35 fotografías Fine Art y un photobook. Solo 2 sesiones al mes.</p>
-        <p class="cab-precio"><b>Una sesión campestre en Lo Barnechea</b><span>Conocer la sesión con caballos →</span></p>
-      </div>
-    </a>
+<section class="pausa pausa-ref pausa-clara">
+  <img src="img/pausa-caballos.jpg" alt="Joven con vestido rojo y sombrero sonriendo junto a un caballo que pasta en un campo dorado al atardecer" loading="lazy" width="2400" height="1663">
+  <div class="pausa-texto">
+    <p class="pr-eyebrow">Una experiencia especial</p>
+    <p class="pr-titulo">Sesión con caballos</p>
+    <p class="pr-script">una tarde de campo en Lo Barnechea</p>
+    <p class="pr-sub">Caballos mansos · 35 fotos Fine Art y photobook · Solo 2 sesiones al mes</p>
+    <a class="boton pr-boton" href="caballos.html">Conocer la sesión</a>
   </div>
 </section>
 
