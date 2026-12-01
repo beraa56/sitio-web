@@ -203,6 +203,8 @@
   .flotante{display:none}
   @media (max-width:720px){
     .flotante{display:block;position:fixed;bottom:14px;left:16px;right:16px;z-index:30;text-align:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.45)}
+    .flotante{transition:opacity .3s,transform .3s}
+    .flotante.oculto{opacity:0;transform:translateY(16px);pointer-events:none}
     footer{padding-bottom:100px}
   }
 

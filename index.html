@@ -47,17 +47,16 @@
   .heroe .boton.claro{background:rgba(30,22,15,.25);color:#fff;border-color:#fff}
   .heroe .boton.claro:hover{background:#fff;color:var(--tinta)}
   @media (max-width:720px){
-    .heroe{display:flex;flex-direction:column;background:var(--papel);color:var(--tinta)}
-    .heroe::after{display:none}
-    .heroe img{order:2}
-    .heroe-texto{order:1;position:static;transform:none;padding:34px 20px 22px}
-    .heroe h1,.heroe h1 em,.heroe-frase,.heroe-sub{color:var(--tinta);text-shadow:none}
-    .heroe h1 em{color:var(--acento)}
-    .heroe h1{font-size:1.7rem}
-    .heroe-frase{font-size:1.1rem}
-    .heroe .acciones{order:3;position:static;padding:18px 16px 4px;gap:10px}
-    .heroe .boton{padding:12px 18px;font-size:.7rem;background:var(--tinta);color:#fff;border-color:var(--tinta)}
-    .heroe .boton.claro{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+    .heroe{height:min(84svh,700px);min-height:520px}
+    .heroe img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 100%}
+    .heroe::after{background:linear-gradient(180deg,rgba(30,22,15,.62) 0%,rgba(30,22,15,.3) 28%,rgba(30,22,15,0) 42%,rgba(30,22,15,0) 80%,rgba(30,22,15,.4) 100%)}
+    .heroe-texto{top:26px;padding:0 18px}
+    .heroe h1{font-size:1.55rem}
+    .heroe h1 em{display:block;font-size:1.25em}
+    .heroe-frase{font-size:1rem;margin-top:8px}
+    .heroe-sub{font-size:.62rem;margin-top:10px;letter-spacing:.14em}
+    .heroe .acciones{bottom:18px;gap:10px;padding:0 12px}
+    .heroe .boton{padding:11px 16px;font-size:.68rem}
   }
 
   /* --- Manifiesto --- */
