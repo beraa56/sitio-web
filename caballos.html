@@ -59,7 +59,7 @@
 <header>
   <div class="envoltura cabecera">
     <a class="logo" href="index.html" aria-label="Bernardita Aguirre, ir al inicio"><img class="logo-b" src="img/logo-b.png" alt=""><img class="logo-texto" src="img/logo-texto.png" alt="Bernardita Aguirre"></a>
-    <nav aria-label="Principal">
+    <nav id="menu-principal" aria-label="Principal">
       <ul>
         <li><a href="index.html">Inicio</a></li>
         <li><a href="colecciones.html" aria-current="page">Sesiones</a></li>
@@ -69,6 +69,7 @@
       </ul>
     </nav>
     <a class="boton" href="#incluye">Reservar</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -264,5 +265,6 @@
 
 <script src="js/fechas.js"></script>
 <script src="js/agenda.js"></script>
+<script src="js/menu.js"></script>
 </body>
 </html>
