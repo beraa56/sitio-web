@@ -330,3 +330,13 @@
   .visor-ant{left:10px}.visor-sig{right:10px}
   @media (max-width:720px){.visor-flecha{font-size:2.6rem;top:auto;bottom:18px;transform:none}.visor img{max-height:76vh}}
   @media (prefers-reduced-motion:reduce){.aparece{opacity:1;transform:none;transition:none}.visor,.visor img{transition:none}}
+
+  /* Tarjeta única (caballos, familia completa, recién nacidos): misma estructura que las colecciones, en horizontal */
+  .col-ancha{display:grid;grid-template-columns:1.05fr 1fr;max-width:1000px;margin:0 auto}
+  .col-ancha .col-foto{aspect-ratio:auto;min-height:100%}
+  .col-ancha .col-foto img{position:absolute;inset:0}
+  .col-ancha .col-cuerpo{padding:34px 34px 30px}
+  .col-ancha h3{font-size:2rem}
+  .col-ancha .col-precio b{font-size:2.5rem}
+  .col-ancha .col-lista{font-size:.95rem;gap:10px}
+  @media (max-width:860px){.col-ancha{grid-template-columns:1fr;max-width:480px}.col-ancha .col-foto{aspect-ratio:3/2;min-height:0}.col-ancha .col-cuerpo{padding:22px 18px 18px}}
