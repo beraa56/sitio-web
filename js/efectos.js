@@ -8,7 +8,7 @@
   var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- 1. VISOR DE FOTOS ---------- */
-  var fotos = Array.prototype.slice.call(document.querySelectorAll('.mosaico img, .mosaico-fotos img'));
+  var fotos = Array.prototype.slice.call(document.querySelectorAll('.mosaico img, .mosaico-fotos img, .grilla img'));
   if (fotos.length) {
     var visor = document.createElement('div');
     visor.className = 'visor';
@@ -76,7 +76,7 @@
   /* ---------- 2. APARICIÓN SUAVE AL BAJAR ---------- */
   if (quieto || !('IntersectionObserver' in window)) return;
   var piezas = document.querySelectorAll(
-    'main > section:not(:first-of-type) > .envoltura, main > section .pausa-texto, .mosaico .fila, .mosaico > img'
+    'main > section:not(:first-of-type) > .envoltura, .mosaico .fila, .mosaico > img, .grilla'
   );
   var obs = new IntersectionObserver(function (entradas) {
     entradas.forEach(function (en) {
