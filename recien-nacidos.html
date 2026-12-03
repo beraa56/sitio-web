@@ -37,7 +37,21 @@
   .mosaico img{width:100%;aspect-ratio:4/5;object-fit:cover}
   @media (max-width:720px){.mosaico{grid-template-columns:1fr 1fr}.mosaico img:last-child{grid-column:span 2;aspect-ratio:3/2}}
 
-  #planes{background:var(--lino)}
+  /* Impresiones (igual que en Familia completa) */
+  .impresion{background:var(--lino)}
+  .impresion-in{display:grid;grid-template-columns:1.15fr 1fr;gap:72px;align-items:center}
+  .impresion h2{margin:14px 0 20px}
+  .impresion p{color:var(--tinta-suave);margin-bottom:14px}
+  .impresion p strong{color:var(--tinta);font-weight:700}
+  .impresion-mesa{position:relative;height:520px;border-radius:6px;background:#e9e2d8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") ;box-shadow:inset 0 0 120px rgba(90,70,50,.18)}
+  .papel{position:absolute;margin:0;background:#fbf9f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");padding:4.2%;box-shadow:0 1px 1px rgba(0,0,0,.06),0 8px 14px -6px rgba(60,40,20,.25),0 34px 44px -26px rgba(60,40,20,.45)}
+  .papel img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.94) contrast(.96) brightness(1.01)}
+  .papel::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:multiply;opacity:.55;pointer-events:none}
+  .papel-v{width:40%;aspect-ratio:4/5;left:8%;top:9%;transform:rotate(-5deg);padding:4.4%}
+  .papel-h{width:58%;aspect-ratio:5/4;right:5%;bottom:9%;transform:rotate(3deg);z-index:2;padding:3.6%}
+  .etiqueta-papel{position:absolute;left:7%;bottom:6%;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:#7a6d60}
+  @media (max-width:900px){.impresion-in{grid-template-columns:1fr;gap:36px}.impresion-mesa{height:400px}.impresion-datos{grid-template-columns:1fr 1fr}}
+  #planes{background:transparent}
   .oferta{display:grid;grid-template-columns:1fr 1.1fr;background:var(--papel);border:1px solid var(--acento);box-shadow:0 30px 60px -40px rgba(110,69,41,.5)}
   .oferta figure{position:relative;min-height:100%;margin:0}
   .oferta figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -138,6 +152,23 @@
       <img src="img/rn-byn.jpg" alt="Retrato en blanco y negro de un recién nacido durmiendo" loading="lazy">
       <img src="img/rn-manos.jpg" alt="Manos de papá y mamá sobre la cabecita de su bebé recién nacido" loading="lazy">
       <img src="img/rn-abuelos.jpg" alt="Abuelo y mamá sonriendo con el bebé recién nacido en brazos" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- IMPRESIONES -->
+<section class="impresion">
+  <div class="envoltura impresion-in">
+    <div class="impresion-mesa" aria-hidden="true">
+      <figure class="papel papel-v"><img src="img/rn-papa.jpg" alt=""></figure>
+      <figure class="papel papel-h"><img src="img/rn-manos.jpg" alt=""></figure>
+      <span class="etiqueta-papel">Papel de algodón · 300 g · mate</span>
+    </div>
+    <div>
+      <span class="eyebrow">Impresiones Fine Art</span>
+      <h2>Sus primeras fotos, <em>impresas para siempre</em></h2>
+      <p>Tu sesión incluye <strong>2 impresiones de 20 × 25 cm</strong> en <strong>papel 100% de algodón</strong>, mate y sin reflejos, con colores suaves que se ven como una pintura.</p>
+      <p>Perfectas para enmarcar en su pieza o para regalarles a los abuelos.</p>
     </div>
   </div>
 </section>
