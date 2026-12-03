@@ -8,7 +8,7 @@
     }).filter(function(x){return !isNaN(x.d)&&x.d>=hoy;}).sort(function(a,b){return a.d-b.d;});
   document.querySelectorAll('.agenda-fechas').forEach(function(cont){
     var solo=cont.getAttribute('data-lugar');
-    var lista=solo?todas.filter(function(x){return x.lugar===solo;}):todas;
+    var lista=solo?todas.filter(function(x){return x.lugar===solo;}):todas.filter(function(x){return x.lugar!=='Caballos';});
     if(!lista.length){
       cont.innerHTML='<p class="agenda-vacia">Escríbeme y te cuento las fechas libres de este mes.</p>';
       var t=cont.closest('.agenda'); if(t){var q=t.querySelector('.agenda-txt p'); if(q) q.textContent='Trabajo con pocas familias al mes, así que conviene reservar con tiempo.';}
