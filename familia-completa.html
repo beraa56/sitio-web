@@ -18,6 +18,30 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <style>
   /* --- Propio de esta página --- */
+  /* Portada: foto completa con el texto arriba */
+  .fc-heroe{position:relative;padding:0;overflow:hidden;background:var(--lino)}
+  .fc-heroe > img{display:block;width:100%;height:auto}
+  .fc-heroe::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,10,.45) 0%,rgba(30,20,10,.18) 28%,rgba(30,20,10,0) 42%);pointer-events:none}
+  .fc-heroe-texto{position:absolute;z-index:1;top:clamp(26px,4vw,64px);left:50%;transform:translateX(-50%);width:100%;max-width:1000px;padding:0 24px;text-align:center}
+  .fc-heroe .pr-eyebrow{font-size:.95rem;font-weight:700;letter-spacing:.03em;color:#fbe6d0;margin-bottom:10px;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+  .fc-heroe h1{margin:0;font-size:clamp(2.1rem,4.4vw,3.7rem);line-height:1.05;color:#fff;text-shadow:0 2px 22px rgba(0,0,0,.35)}
+  .fc-heroe h1 em{display:block;color:#fff}
+  .fc-heroe-sub{margin-top:14px;font-size:clamp(.9rem,1.15vw,1.05rem);letter-spacing:.03em;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+  .fc-heroe .acciones{justify-content:center;margin-top:22px}
+  .fc-heroe .boton{background:#fff;border-color:#fff;color:var(--tinta)}
+  .fc-heroe .boton.claro{background:transparent;border-color:#fff;color:#fff}
+  @media (max-width:720px){
+    .fc-heroe{display:flex;flex-direction:column}
+    .fc-heroe::after{display:none}
+    .fc-heroe > img{order:2}
+    .fc-heroe-texto{order:1;position:static;transform:none;padding:36px 20px 26px}
+    .fc-heroe .pr-eyebrow{color:var(--boton);text-shadow:none}
+    .fc-heroe h1,.fc-heroe h1 em,.fc-heroe-sub{color:var(--tinta);text-shadow:none}
+    .fc-heroe h1 em{color:var(--acento)}
+    .fc-heroe h1{font-size:1.9rem}
+    .fc-heroe .boton{background:var(--tinta);border-color:var(--tinta);color:#fff}
+    .fc-heroe .boton.claro{background:transparent;border-color:var(--tinta);color:var(--tinta)}
+  }
   .portada-foto img{object-position:center 40%}
   .acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
 
@@ -141,18 +165,16 @@
 <main>
 
 <!-- PORTADA -->
-<section class="portada">
-  <div class="portada-texto">
-    <span class="eyebrow">Sesión de familia completa</span>
+<section class="fc-heroe">
+  <img src="img/fc-portada.jpg" alt="Abuela con sus tres hijos y sus nietos pequeños sentados en un pastizal dorado" width="2400" height="1920">
+  <div class="fc-heroe-texto">
+    <p class="pr-eyebrow">Sesión de familia completa</p>
     <h1>Abuelos, hijos y nietos, <em>en una misma sesión</em></h1>
-    <p>Una sesión al aire libre para reunir a toda la familia y guardar la foto de todos juntos. Una tarde entretenida y bien organizada, donde yo me encargo de que cada uno salga bien y ustedes solo tienen que pasarlo bien.</p>
+    <p class="fc-heroe-sub">Una sesión al aire libre para reunir a toda la familia y guardar la foto de todos juntos</p>
     <div class="acciones">
       <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20la%20sesi%C3%B3n%20de%20familia%20completa" target="_blank" rel="noopener">Quiero esta sesión</a>
       <a class="boton claro" href="#incluye">Qué incluye</a>
     </div>
-  </div>
-  <div class="portada-foto">
-    <img src="img/fc-portada.jpg" alt="Familia numerosa de tres generaciones con los brazos en alto, riendo en un parque">
   </div>
 </section>
 
