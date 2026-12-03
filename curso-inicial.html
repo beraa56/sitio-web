@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curso inicial de fotografía · Bernardita Aguirre</title>
+<meta name="description" content="Curso inicial de fotografía: 2 clases presenciales y un curso de Lightroom online. Aprende a usar tu cámara en modo manual, sin conocimientos previos. Santiago de Chile.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Curso inicial de fotografía · Bernardita Aguirre">
+<meta property="og:description" content="Pierde el miedo a tu cámara: 2 clases presenciales y un curso de Lightroom online.">
+<meta property="og:image" content="https://familias.bernarditaaguirre.com/img/ci-portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css?v=202612022251">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<style>
+  /* --- Propio de esta página --- */
+  .acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  /* Portada: foto completa con el texto abajo, sobre el campo */
+  .ci-heroe{position:relative;padding:0;overflow:hidden;background:var(--lino)}
+  .ci-heroe > img{display:block;width:100%;height:auto}
+  .ci-heroe::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(30,20,10,.72) 0%,rgba(30,20,10,.45) 34%,rgba(30,20,10,0) 62%);pointer-events:none}
+  .ci-heroe-texto{position:absolute;z-index:1;bottom:clamp(26px,4.5vw,70px);left:50%;transform:translateX(-50%);width:100%;max-width:1000px;padding:0 24px;text-align:center}
+  .ci-heroe .pr-eyebrow{font-size:1rem;text-shadow:0 1px 12px rgba(0,0,0,.5);font-weight:700;letter-spacing:.03em;color:#fbe6d0;margin-bottom:10px}
+  .ci-heroe h1{margin:0;font-size:clamp(2.1rem,4.4vw,3.7rem);line-height:1.05;color:#fff;text-shadow:0 2px 22px rgba(0,0,0,.35)}
+  .ci-heroe h1 em{display:block;color:#fff}
+  .ci-heroe-sub{margin-top:14px;font-size:clamp(.9rem,1.15vw,1.05rem);letter-spacing:.03em;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+  .ci-heroe .acciones{justify-content:center;margin-top:22px}
+  .ci-heroe .boton{background:#fff;border-color:#fff;color:var(--tinta)}
+  .ci-heroe .boton.claro{background:transparent;border-color:#fff;color:#fff}
+  @media (max-width:720px){
+    .ci-heroe{display:flex;flex-direction:column}
+    .ci-heroe::after{display:none}
+    .ci-heroe > img{order:2}
+    .ci-heroe-texto{order:1;position:static;transform:none;padding:36px 20px 26px}
+    .ci-heroe .pr-eyebrow{color:var(--boton)}
+    .ci-heroe h1,.ci-heroe h1 em,.ci-heroe-sub{color:var(--tinta);text-shadow:none}
+    .ci-heroe h1 em{color:var(--acento)}
+    .ci-heroe h1{font-size:1.9rem}
+    .ci-heroe .boton{background:var(--tinta);border-color:var(--tinta);color:#fff}
+    .ci-heroe .boton.claro{background:transparent;border-color:var(--tinta);color:var(--tinta)}
+  }
+
+  .experiencia{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:center}
+  .experiencia img{width:100%;height:auto;border-radius:4px}
+  .experiencia h2{margin:14px 0 22px}
+  .experiencia p{color:var(--tinta-suave);margin-bottom:16px}
+  .experiencia p strong{color:var(--tinta)}
+  @media (max-width:900px){.experiencia{grid-template-columns:1fr;gap:40px}}
+
+  .aprender{background:var(--lino)}
+  .temas{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:10px}
+  .temas li{background:var(--papel);padding:30px 26px;border-radius:4px}
+  .temas span{display:block;font-family:"Playfair Display",serif;font-style:italic;color:var(--acento);font-size:1.5rem;margin-bottom:10px}
+  .temas h3{font-size:1.2rem;margin-bottom:8px}
+  .temas p{font-size:.92rem;color:var(--tinta-suave)}
+  @media (max-width:900px){.temas{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.temas{grid-template-columns:1fr}}
+
+  .proceso .pasos-bloque{margin-top:0}
+  .proceso .pasos-bloque img{aspect-ratio:auto;height:auto;border-radius:4px}
+
+  /* Galería en filas: cada foto completa, misma altura por fila */
+  .mosaico .fila{display:flex;gap:12px}
+  .mosaico .fila img{flex-basis:0;width:0;min-width:0;height:auto;display:block}
+  @media (max-width:620px){.mosaico .fila{gap:6px}}
+  .galeria-nota{text-align:center;margin-top:22px;font-size:.9rem;color:var(--tinta-suave);font-style:italic}
+
+  .col-precio .dos{display:block;margin-top:6px;font-size:.92rem;color:var(--tinta)}
+  .col-precio .dos b{font-size:1.15rem !important;font-family:"Lato",sans-serif;font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="envoltura cabecera">
+    <a class="logo" href="index.html" aria-label="Bernardita Aguirre, ir al inicio"><img class="logo-b" src="img/logo-b.png" alt=""><img class="logo-texto" src="img/logo-texto.png" alt="Bernardita Aguirre"></a>
+    <nav id="menu-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="desplegable"><a href="colecciones.html" aria-haspopup="true">Sesiones</a>
+          <ul class="submenu">
+            <li><a href="colecciones.html">Familiares</a></li>
+            <li><a href="familia-completa.html">Familia completa</a></li>
+            <li><a href="caballos.html">Con caballos</a></li>
+            <li><a href="recien-nacidos.html">Recién nacidos</a></li>
+            <li><a href="index.html#servicios">Marcas</a></li>
+          </ul>
+        </li>
+        <li class="desplegable"><a href="curso-inicial.html" aria-current="page" aria-haspopup="true">Formación</a>
+          <ul class="submenu">
+            <li><a href="curso-inicial.html" class="actual">Curso inicial</a></li>
+            <li><a href="curso-inicial.html">Curso inicial de fotografía</a></li>
+        <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+          </ul>
+        </li>
+        <li><a href="sobremi.html">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton" href="#curso">Reservar</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+<section class="ci-heroe">
+  <img src="img/ci-portada.jpg" alt="Árbol solitario al atardecer con un rebaño de ovejas pastando en un campo seco" width="2000" height="1125">
+  <div class="ci-heroe-texto">
+    <p class="pr-eyebrow">Curso inicial de fotografía</p>
+    <h1>Pierde el miedo a tu cámara <em>y aprende a usarla en manual</em></h1>
+    <p class="ci-heroe-sub">2 clases presenciales y un curso de Lightroom online · no necesitas saber nada antes</p>
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20inscribirme%20en%20el%20curso%20inicial%20de%20fotograf%C3%ADa" target="_blank" rel="noopener">Quiero inscribirme</a>
+      <a class="boton claro" href="#curso">Qué incluye</a>
+    </div>
+  </div>
+</section>
+
+<!-- MI FORMA DE ENSEÑAR -->
+<section>
+  <div class="envoltura experiencia">
+    <img src="img/ci-hermanos.jpg" alt="Dos hermanos pequeños abrazados sobre un camino de tierra, iluminados por el sol de la tarde" loading="lazy">
+    <div>
+      <span class="eyebrow">Mi forma de enseñar</span>
+      <h2>Fotografía fácil y entretenida, <em>paso a paso</em></h2>
+      <p>Quiero enseñarte fotografía de una manera simple y amena. En mis clases vas a encontrar un método paso a paso y un lenguaje sencillo, para mostrarte <strong>de forma fácil lo que parece difícil</strong>.</p>
+      <p>Son clases personalizadas: nos adaptamos a lo que tú necesitas y puedes hacer todas las preguntas que quieras. El día y la hora los agendamos juntas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ VAS A APRENDER -->
+<section class="aprender">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">En este curso vas a</span>
+      <h2>Entender tu cámara <em>y sacarle partido</em></h2>
+    </div>
+    <ul class="temas">
+      <li><span>i.</span><h3>Conocer tu cámara</h3><p>Sus partes, menús y botones, para que dejes de tenerle miedo.</p></li>
+      <li><span>ii.</span><h3>Entender la luz</h3><p>Enfoque, distancia focal, apertura, velocidad, ISO y exposición, explicados de forma simple.</p></li>
+      <li><span>iii.</span><h3>Disparar en manual</h3><p>Usar la cámara en modo manual y decidir tú cómo quieres que se vea la foto.</p></li>
+      <li><span>iv.</span><h3>Editar en Lightroom</h3><p>Ordenar y editar tus fotos para que se vean como las imaginaste.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CÓMO ES EL CURSO -->
+<section class="proceso">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Cómo es el curso</span>
+      <h2>Clases en vivo <em>y edición a tu ritmo</em></h2>
+    </div>
+    <div class="pasos-bloque">
+      <img src="img/ci-corona.jpg" alt="Niña con corona de flores blancas sosteniendo una rama de almendro en flor" loading="lazy">
+      <ol class="pasos">
+        <li><h3>Primera clase presencial</h3><p>Dos horas de teoría y práctica con tu cámara en la mano.</p></li>
+        <li><h3>Segunda clase presencial</h3><p>Otras dos horas para practicar el modo manual y resolver tus dudas.</p></li>
+        <li><h3>Curso grabado de Lightroom</h3><p>Tres clases de edición, cinco horas en total. Lo ves cuando quieras y tienes acceso para siempre.</p></li>
+        <li><h3>Material de apoyo</h3><p>Recibes un PDF con todo lo que vimos, para repasar cuando lo necesites.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section>
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Mi fotografía</span>
+      <h2>Lo que puedes lograr <em>cuando entiendes la luz</em></h2>
+    </div>
+    <div class="mosaico" aria-label="Fotografías de Bernardita Aguirre">
+      <div class="fila">
+        <img style="flex-grow:1.411" src="img/ci-pato.jpg" alt="Pato nadando en agua dorada, con su reflejo" loading="lazy">
+        <img style="flex-grow:1.201" src="img/ci-campo.jpg" alt="Niña con sombrero de paja caminando de espaldas entre flores silvestres" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ INCLUYE -->
+<section id="curso">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Qué incluye</span>
+      <h2>Tu primer paso <em>en la fotografía</em></h2>
+    </div>
+    <article class="col col-ancha">
+      <figure class="col-foto"><img src="img/ci-portada.jpg" alt="Árbol solitario al atardecer en un campo con ovejas" loading="lazy" style="object-position:50% center"></figure>
+      <div class="col-cuerpo">
+        <h3>Curso inicial</h3>
+        <p class="col-frase">2 clases presenciales y un curso de Lightroom online</p>
+        <p class="col-precio"><b>$180.000</b><span>Individual</span><span class="dos"><b>$270.000</b> si vienen 2 personas</span></p>
+        <ul class="col-lista">
+            <li><strong>2 clases presenciales</strong> de 2 horas, teóricas y prácticas</li>
+            <li><strong>Curso grabado de Lightroom</strong>: 3 clases, 5 horas, con acceso para siempre</li>
+            <li><strong>Material en PDF</strong> para repasar</li>
+            <li>Día y hora <strong>a tu medida</strong></li>
+        </ul>
+        <p class="col-nota">No necesitas conocimientos previos. Solo trae tu cámara y ganas de aprender.</p>
+        <a class="col-boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20inscribirme%20en%20el%20curso%20inicial%20de%20fotograf%C3%ADa" target="_blank" rel="noopener">Quiero inscribirme</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section>
+  <div class="envoltura faq">
+    <span class="eyebrow" style="display:block;text-align:center">Preguntas frecuentes</span>
+    <h2>Antes de inscribirte</h2>
+
+    <details><summary>¿Necesito saber algo de fotografía?</summary>
+      <p>No, nada. El curso parte desde cero y está pensado para que pierdas el miedo a tu cámara.</p></details>
+
+    <details><summary>¿Qué cámara necesito?</summary>
+      <p>Tu propia cámara, la que tengas. Si tienes dudas de si te sirve para el curso, escríbeme y lo revisamos juntas.</p></details>
+
+    <details><summary>¿Cuándo y dónde son las clases?</summary>
+      <p>Las dos clases son presenciales y duran 2 horas cada una. El día y la hora los agendamos juntas, según tu disponibilidad y la mía.</p></details>
+
+    <details><summary>¿Cómo funciona el curso de Lightroom?</summary>
+      <p>Está en una plataforma de cursos online. Te creas un usuario con clave y tienes acceso inmediato y para siempre. Puedes verlo a tu ritmo y hacerme preguntas por escrito.</p></details>
+
+    <details><summary>¿Puedo hacerlo con alguien más?</summary>
+      <p>¡Sí! Si vienen 2 personas, el curso queda en $270.000 en total.</p></details>
+
+    <details><summary>¿Y después del curso?</summary>
+      <p>Si quieres seguir aprendiendo, en <a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, mi escuela online</a>, tengo workshops y cursos de fotografía Fine Art. También puedes escribirme para clases a tu medida.</p></details>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="cierre">
+  <div class="envoltura">
+    <span class="eyebrow">Curso inicial de fotografía</span>
+    <h2>Empieza a fotografiar <em>lo que quieres recordar</em></h2>
+    <p>Escríbeme y agendamos tus clases.</p>
+    <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20inscribirme%20en%20el%20curso%20inicial%20de%20fotograf%C3%ADa" target="_blank" rel="noopener">Quiero inscribirme</a>
+  </div>
+</section>
+
+</main>
+<footer id="contacto">
+  <div class="envoltura pie">
+    <div class="pie-marca">
+      <img class="logo-pie" src="img/logo-completo.png" alt="Bernardita Aguirre">
+      <p>Fotografía familiar Fine Art en Santiago de Chile, y formación para fotógrafas.</p>
+    </div>
+    <div>
+      <h4>Sesiones</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="colecciones.html">Colecciones</a></li>
+        <li><a href="familia-completa.html">Familia completa</a></li>
+        <li><a href="recien-nacidos.html">Recién nacidos</a></li>
+        <li><a href="caballos.html">Sesión con caballos</a></li>
+        <li><a href="giftcard.html">Gift Card</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Aprende conmigo</h4>
+      <ul>
+        <li><a href="curso-inicial.html">Curso inicial de fotografía</a></li>
+        <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+        <li><a href="https://guia.bernarditaaguirre.com" target="_blank" rel="noopener">Guía Sony Alpha</a></li>
+        <li><a href="sobremi.html">Sobre mí</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://wa.me/56992388751" target="_blank" rel="noopener">WhatsApp +56 9 9238 8751</a></li>
+        <li><a href="mailto:beraguirre@gmail.com">beraguirre@gmail.com</a></li>
+        <li><a href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Instagram @bernarditaaguirre</a></li>
+        <li><a href="https://cl.pinterest.com/Bernarditaaguirrefotografia/" target="_blank" rel="noopener">Pinterest</a></li>
+        <li>Lo Barnechea · Santiago, Chile</li>
+      </ul>
+    </div>
+  </div>
+  <div class="envoltura pie-legal">© 2015–2026 Bernardita Aguirre Servicios Fotográficos</div>
+</footer>
+
+<a class="boton flotante" href="#curso">Quiero inscribirme</a>
+
+<script src="js/menu.js?v=202612022251"></script>
+<script src="js/efectos.js?v=202612022251"></script>
+</body>
+</html>
