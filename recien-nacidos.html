@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión de recién nacidos · Bernardita Aguirre Fotografía</title>
+<meta name="description" content="Bienvenido al mundo: sesión de fotos de recién nacido en tu casa, durante su primer mes de vida. 30 minutos, sin traslados. Santiago de Chile.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Bienvenido al mundo · Sesión de recién nacidos">
+<meta property="og:description" content="Los primeros días de tu bebé, fotografiados en tu casa, con calma y delicadeza.">
+<meta property="og:image" content="https://www.bernarditaaguirre.com/img/rn-portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<style>
+  /* --- Propio de esta página --- */
+  .portada-foto img{object-position:center 45%}
+  .acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+
+  .experiencia{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:center}
+  .experiencia img{width:100%;height:auto;border-radius:4px;max-width:460px;justify-self:center}
+  .experiencia h2{margin:14px 0 22px}
+  .experiencia p{color:var(--tinta-suave);margin-bottom:16px}
+  .puntos{list-style:none;margin-top:26px;display:grid;gap:12px}
+  .puntos li{padding-left:28px;position:relative}
+  .puntos li::before{content:"";position:absolute;left:4px;top:11px;width:8px;height:8px;border-radius:50%;border:1px solid var(--acento)}
+  @media (max-width:900px){.experiencia{grid-template-columns:1fr;gap:40px}}
+
+  .proceso{background:var(--lino)}
+  .proceso .pasos-bloque{margin-top:0}
+
+  .mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .mosaico img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  @media (max-width:720px){.mosaico{grid-template-columns:1fr 1fr}.mosaico img:last-child{grid-column:span 2;aspect-ratio:3/2}}
+
+  #planes{background:var(--lino)}
+  .planes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+  .plan{background:var(--papel);border:1px solid var(--linea);padding:38px 32px 34px;display:flex;flex-direction:column}
+  .plan.destacado{border-color:var(--acento);box-shadow:0 30px 60px -40px rgba(110,69,41,.5);transform:translateY(-8px)}
+  .plan .sello{align-self:flex-start;font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--boton);color:#fff;padding:5px 11px;border-radius:30px;margin-bottom:12px}
+  .plan h3{font-size:1.7rem;margin-bottom:4px}
+  .plan .frase{font-family:"Playfair Display",serif;font-style:italic;color:var(--tinta-suave);margin-bottom:20px}
+  .plan .incluye{flex:1}
+  .plan .precio b{font-size:2.3rem}
+  .plan .boton{margin-top:6px;text-align:center}
+  .planes-nota{text-align:center;margin-top:36px;color:var(--tinta-suave);font-size:.92rem}
+  @media (max-width:900px){.planes{grid-template-columns:1fr;max-width:460px;margin:0 auto}.plan.destacado{transform:none;order:-1}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="envoltura cabecera">
+    <a class="logo" href="index.html" aria-label="Bernardita Aguirre, ir al inicio"><img class="logo-b" src="img/logo-b.png" alt=""><img class="logo-texto" src="img/logo-texto.png" alt="Bernardita Aguirre"></a>
+    <nav id="menu-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="desplegable"><a href="colecciones.html" aria-current="page" aria-haspopup="true">Sesiones</a>
+          <ul class="submenu">
+            <li><a href="colecciones.html">Familiares</a></li>
+            <li><a href="familia-completa.html">Familia completa</a></li>
+            <li><a href="caballos.html">Con caballos</a></li>
+            <li><a href="recien-nacidos.html" class="actual">Recién nacidos</a></li>
+            <li><a href="index.html#servicios">Marcas</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#formacion">Formación</a></li>
+        <li><a href="sobremi.html">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton" href="#planes">Reservar</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+<section class="portada">
+  <div class="portada-texto">
+    <span class="eyebrow">Sesión de recién nacidos</span>
+    <h1>Bienvenido al mundo, <em>sus primeros días en fotos</em></h1>
+    <p>Una sesión suave y tranquila en tu casa, durante su primer mes de vida. Sin traslados ni estudios: yo voy a ustedes, para que guarden para siempre cómo era su bebé recién llegado.</p>
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido" target="_blank" rel="noopener">Quiero una sesión</a>
+      <a class="boton claro" href="#planes">Ver planes</a>
+    </div>
+  </div>
+  <div class="portada-foto">
+    <img src="img/rn-portada.jpg" alt="Recién nacido durmiendo con las manitos junto a la cara, vestido de blanco">
+  </div>
+</section>
+
+<!-- QUÉ ESPERAR -->
+<section>
+  <div class="envoltura experiencia">
+    <img src="img/rn-papa.jpg" alt="Papá sonriendo mientras sostiene en brazos a su bebé recién nacido" loading="lazy">
+    <div>
+      <span class="eyebrow">Tu primera sesión de fotos</span>
+      <h2>Sin preocupaciones, <em>en la comodidad de tu casa</em></h2>
+      <p>Es una sesión rápida y sin interrupciones, pensada para un momento tan especial. Capturo con delicadeza los primeros días de tu bebé, y ustedes no tienen que preocuparse de nada.</p>
+      <p>Como mamá, sé lo valioso que es cada gesto y cada mirada. Por eso trabajo de forma suave y respetuosa, para que las fotos sean bonitas, atemporales y un recuerdo para toda la vida.</p>
+      <ul class="puntos">
+        <li>Unos 30 minutos, en tu casa</li>
+        <li>Fotos del bebé solo y con sus papás; hermanos y abuelos son bienvenidos</li>
+        <li>Las mejores fotos editadas con mi estilo, en alta resolución</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="proceso">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Paso a paso</span>
+      <h2>Cómo funciona <em>tu sesión</em></h2>
+    </div>
+    <div class="pasos-bloque">
+      <img src="img/rn-pies.jpg" alt="Piecitos de un recién nacido sobre una manta blanca" loading="lazy">
+      <ol class="pasos">
+        <li><h3>Reservas tu fecha</h3><p>Reservas con $100.000 y te envío la guía de bienvenida con todo lo que necesitas para preparar la sesión.</p></li>
+        <li><h3>Voy a tu casa</h3><p>Idealmente al mediodía, en una pieza con buena luz. Si quieres, trae un peluche especial: así después pueden ver lo chiquitito que era y usarlo en sus fotos de cada mes.</p></li>
+        <li><h3>Eliges tu plan</h3><p>Una semana después te envío una galería privada con las fotos, para que elijas el plan que más te guste.</p><span class="plazo">Una semana después</span></li>
+        <li><h3>Recibes tus fotos</h3><p>Edito una a una tus fotos con mi estilo y te las entrego en una galería digital, en alta resolución, para descargar y compartir.</p><span class="plazo">7 días hábiles después de elegir</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section>
+  <div class="envoltura">
+    <div class="mosaico" aria-label="Fotografías de sesiones de recién nacidos">
+      <img src="img/rn-byn.jpg" alt="Retrato en blanco y negro de un recién nacido durmiendo" loading="lazy">
+      <img src="img/rn-manos.jpg" alt="Manos de papá y mamá sobre la cabecita de su bebé recién nacido" loading="lazy">
+      <img src="img/rn-abuelos.jpg" alt="Abuelo y mamá sonriendo con el bebé recién nacido en brazos" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- PLANES -->
+<section id="planes">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Planes</span>
+      <h2>Eliges tu plan <em>después de ver las fotos</em></h2>
+      <p>Todas las sesiones son iguales: 30 minutos en tu casa. Una semana después ves tus fotos y eliges el plan que más te guste.</p>
+    </div>
+    <div class="planes">
+      <div class="plan">
+        <h3>Básico</h3>
+        <p class="frase">Lo esencial de sus primeros días</p>
+        <ul class="incluye">
+          <li>Sesión de <strong>30 minutos</strong> en tu casa</li>
+          <li><strong>8 fotos digitales</strong> editadas, en alta resolución</li>
+        </ul>
+        <div class="precio"><b>$180.000</b></div>
+        <a class="boton claro" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido%20Básico" target="_blank" rel="noopener">Quiero este plan</a>
+      </div>
+      <div class="plan destacado">
+        <h3>Full</h3>
+        <p class="frase">Fotos para guardar y para mirar</p>
+        <ul class="incluye">
+          <li>Sesión de <strong>30 minutos</strong> en tu casa</li>
+          <li><strong>15 fotos digitales</strong> editadas, en alta resolución</li>
+          <li><strong>2 impresiones Fine Art</strong> de 20 × 25 cm</li>
+        </ul>
+        <div class="precio"><b>$260.000</b></div>
+        <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido%20Full" target="_blank" rel="noopener">Quiero este plan</a>
+      </div>
+      <div class="plan">
+        <h3>Premium</h3>
+        <p class="frase">Su primera historia, en un libro</p>
+        <ul class="incluye">
+          <li>Sesión de <strong>30 minutos</strong> en tu casa</li>
+          <li><strong>20 fotos digitales</strong> editadas, en alta resolución</li>
+          <li><strong>Photobook</strong> de 22 × 22 cm</li>
+        </ul>
+        <div class="precio"><b>$360.000</b></div>
+        <a class="boton claro" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido%20Premium" target="_blank" rel="noopener">Quiero este plan</a>
+      </div>
+    </div>
+    <p class="planes-nota">Reservas con $100.000 y el saldo se paga según el plan que elijas. Sábados, domingos y festivos tienen un 25% adicional.</p>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section>
+  <div class="envoltura faq">
+    <span class="eyebrow" style="display:block;text-align:center">Preguntas frecuentes</span>
+    <h2>Antes de reservar</h2>
+
+    <details><summary>Es nuestra primera sesión de fotos, ¿qué debemos saber?</summary>
+      <p>¡Felicitaciones y bienvenidos! Lo más importante es estar relajados. Al reservar te envío la guía de bienvenida, con todo explicado para preparar la sesión.</p></details>
+
+    <details><summary>¿Hasta cuándo se puede hacer la sesión?</summary>
+      <p>Durante el primer mes de vida del bebé. Si ya pasó ese tiempo, escríbeme y vemos juntos otro tipo de sesión.</p></details>
+
+    <details><summary>¿Dónde y qué días?</summary>
+      <p>En tu casa, dentro de Santiago, de lunes a viernes. Los sábados, domingos y festivos tienen un 25% adicional.</p></details>
+
+    <details><summary>¿Pueden salir los hermanos y los abuelos?</summary>
+      <p>¡Claro! Son bienvenidos. La sesión se enfoca en el bebé y sus papás, pero hacemos fotos con ellos también.</p></details>
+
+    <details><summary>¿Entregas las fotos sin editar?</summary>
+      <p>No, las fotos sin editar no se entregan, porque no están terminadas.</p></details>
+
+    <details><summary>¿Puedo pedir más impresiones, cuadros o un photobook?</summary>
+      <p>Sí, puedes pedir impresiones, cuadros y photobooks. Están sujetos a disponibilidad y a los tiempos de producción.</p></details>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="cierre">
+  <div class="envoltura">
+    <span class="eyebrow">Solo durante su primer mes</span>
+    <h2>Sus primeros días pasan rápido, <em>guardémoslos juntos</em></h2>
+    <p>Escríbeme apenas nazca tu bebé, o antes, y reservamos su sesión de bienvenida al mundo.</p>
+    <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido" target="_blank" rel="noopener">Reservar mi sesión</a>
+  </div>
+</section>
+
+</main>
+<footer id="contacto">
+  <div class="envoltura pie">
+    <div class="pie-marca">
+      <img class="logo-pie" src="img/logo-completo.png" alt="Bernardita Aguirre">
+      <p>Fotografía familiar Fine Art en Santiago de Chile, y formación para fotógrafas.</p>
+    </div>
+    <div>
+      <h4>Sesiones</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="colecciones.html">Colecciones</a></li>
+        <li><a href="familia-completa.html">Familia completa</a></li>
+        <li><a href="recien-nacidos.html">Recién nacidos</a></li>
+        <li><a href="caballos.html">Sesión con caballos</a></li>
+        <li><a href="giftcard.html">Gift Card</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Aprende conmigo</h4>
+      <ul>
+        <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+        <li><a href="https://guia.bernarditaaguirre.com" target="_blank" rel="noopener">Guía Sony Alpha</a></li>
+        <li><a href="sobremi.html">Sobre mí</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://wa.me/56992388751" target="_blank" rel="noopener">WhatsApp +56 9 9238 8751</a></li>
+        <li><a href="mailto:beraguirre@gmail.com">beraguirre@gmail.com</a></li>
+        <li><a href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Instagram @bernarditaaguirre</a></li>
+        <li>Lo Barnechea · Santiago, Chile</li>
+      </ul>
+    </div>
+  </div>
+  <div class="envoltura pie-legal">© 2015–2026 Bernardita Aguirre Servicios Fotográficos</div>
+</footer>
+
+<a class="boton flotante" href="#planes">Reservar mi sesión</a>
+
+<script src="js/menu.js"></script>
+</body>
+</html>
