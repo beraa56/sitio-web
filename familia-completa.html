@@ -39,14 +39,14 @@
   .pausa > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .pausa-texto{position:relative;z-index:1;padding:0 24px}
   .pausa p{color:#fff}
-  .pausa-ref{align-items:flex-start;height:min(90vh,820px);min-height:420px}
+  .pausa-ref{align-items:flex-start;aspect-ratio:2400/1714}
   .pausa-ref::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,10,.5) 0%,rgba(30,20,10,.22) 32%,rgba(30,20,10,0) 55%)}
   .pausa-ref .pausa-texto{padding-top:clamp(40px,7vh,80px);max-width:900px}
   .pausa-ref p{margin:0;text-shadow:0 2px 18px rgba(0,0,0,.35)}
   .pausa-ref .pr-titulo{font-family:"Playfair Display",serif;font-size:clamp(1.7rem,3.8vw,3rem);line-height:1.05}
   .pausa-ref .pr-script{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.6rem,4vw,3.2rem);line-height:1.05;margin-top:2px}
   .pausa-ref .pr-sub{font-family:"Lato",sans-serif;letter-spacing:.03em;font-size:clamp(.9rem,1.15vw,1.05rem);line-height:1.6;margin-top:14px}
-  @media (max-width:720px){.pausa-ref{height:75vh}}
+  @media (max-width:720px){.pausa-ref .pausa-texto{padding-top:18px}.pausa-ref .pr-sub{font-size:.82rem;margin-top:8px}}
   @media (max-width:900px){.orden-pasos{grid-template-columns:1fr;gap:36px}}
   .orden .pasos-bloque img{aspect-ratio:auto;height:auto;border-radius:4px}
   .ayuda{margin-top:30px;padding:22px 26px;background:var(--papel);border-left:2px solid var(--acento);font-size:.97rem;color:var(--tinta-suave)}
@@ -176,7 +176,7 @@
 
 <!-- ORDEN DE LA SESIÓN -->
 <section class="pausa pausa-ref">
-  <img src="img/fc-combinaciones.jpg" alt="Abuelos rodeados de sus nietos en un parque, con una nieta sobre los hombros del abuelo" loading="lazy" style="object-position:center 55%">
+  <img src="img/fc-combinaciones.jpg" alt="Familia de tres generaciones sentada en el pasto al atardecer, bajo los árboles" loading="lazy" style="object-position:center 70%">
   <div class="pausa-texto">
     <p class="pr-titulo">Todas las combinaciones</p>
     <p class="pr-script">de la familia</p>
@@ -203,7 +203,7 @@
   <div class="galeria-ancha">
     <div class="mosaico" aria-label="Fotografías de sesiones de familia completa">
       <div class="fila">
-        <img style="flex-grow:1.400" src="img/fcg-01.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.443" src="img/fc-nietos.jpg" alt="Sesión de familia completa" loading="lazy">
         <img style="flex-grow:0.715" src="img/fcg-02.jpg" alt="Sesión de familia completa" loading="lazy">
         <img style="flex-grow:1.404" src="img/fcg-03.jpg" alt="Sesión de familia completa" loading="lazy">
       </div>
