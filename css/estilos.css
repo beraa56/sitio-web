@@ -309,3 +309,24 @@
   .agenda-fechas.compacta .fecha{background:#fff}
   .agenda-centro .agenda-chips{justify-content:center}
   .agenda-centro{margin:0 0 30px}
+
+  /* --- Efectos: aparición suave y visor de fotos (js/efectos.js) --- */
+  .aparece{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+  .aparece.visible{opacity:1;transform:none}
+  .ampliable{cursor:zoom-in;transition:filter .4s,transform .6s}
+  .ampliable:hover{filter:brightness(1.04)}
+  .ampliable:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+  .visor{position:fixed;inset:0;z-index:100;background:rgba(20,17,15,.97);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+  .visor.abierto{opacity:1;visibility:visible}
+  .visor-abierto .flotante{display:none !important}
+  .visor figure{margin:0;display:flex;flex-direction:column;align-items:center;max-width:92vw}
+  .visor img{max-width:92vw;max-height:84vh;width:auto;height:auto;display:block;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);transform:scale(.97);transition:transform .45s}
+  .visor.abierto img{transform:none}
+  .visor figcaption{margin-top:14px;color:#cfc6ba;font-size:.72rem;letter-spacing:.2em}
+  .visor button{position:absolute;background:none;border:0;color:#f3ece4;cursor:pointer;font-family:"Playfair Display",serif;line-height:1;padding:12px;opacity:.75;transition:opacity .2s}
+  .visor button:hover,.visor button:focus-visible{opacity:1}
+  .visor-cerrar{top:14px;right:18px;font-size:2.6rem}
+  .visor-flecha{top:50%;transform:translateY(-50%);font-size:3.4rem}
+  .visor-ant{left:10px}.visor-sig{right:10px}
+  @media (max-width:720px){.visor-flecha{font-size:2.6rem;top:auto;bottom:18px;transform:none}.visor img{max-height:76vh}}
+  @media (prefers-reduced-motion:reduce){.aparece{opacity:1;transform:none;transition:none}.visor,.visor img{transition:none}}
