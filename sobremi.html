@@ -57,6 +57,20 @@
   .trayectoria p{color:var(--tinta-suave);font-size:.96rem}
   .inspiracion{text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:1.15rem;margin:56px auto 26px;max-width:36em}
   @media (max-width:900px){.trayectoria{grid-template-columns:1fr;gap:28px}.cosmos-letras{grid-template-columns:1fr 1fr}}
+  /* Medios */
+  .medios{background:var(--lino)}
+  .medios-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+  .medios-grid .medio{flex:0 1 calc((100% - 36px)/3)}
+  @media (max-width:900px){.medios-grid .medio{flex-basis:calc((100% - 18px)/2)}}
+  @media (max-width:600px){.medios-grid .medio{flex-basis:100%}}
+  .medio{display:flex;flex-direction:column;background:var(--papel);border:1px solid var(--linea);padding:28px 28px 26px;text-decoration:none;color:inherit;transition:transform .3s,box-shadow .3s,border-color .3s}
+  .medio:hover{transform:translateY(-4px);border-color:var(--acento);box-shadow:0 24px 40px -30px rgba(60,40,20,.5)}
+  .medio-tipo{font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acento)}
+  .medio h3{font-size:1.3rem;line-height:1.3;margin:12px 0 10px;flex:1}
+  .medio-fuente{font-size:.85rem;color:var(--tinta-suave)}
+  .medio-ver{margin-top:16px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tinta)}
+  .redes{text-align:center;margin-top:40px;color:var(--tinta-suave)}
+  .redes a{color:var(--tinta);text-decoration:underline;text-decoration-color:var(--acento);text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -173,7 +187,7 @@
     <div class="trayectoria">
       <div>
         <h3>Premios</h3>
-        <p>Fui parte del <a href="https://worldphotographiccup.org/wp-content/galleries/all-entries-2022.html" target="_blank" rel="noopener">equipo de Chile en la Copa Mundial de Fotografía (WPC)</a> dos veces, y fui reconocida entre los 35 mejores fotógrafos de fotografía infantil del mundo en los <a href="https://35awards.com/author/bernardita" target="_blank" rel="noopener">35 Awards</a>. Mis fotos también han sido premiadas en Portrait Masters, IPA Awards y Viewbug.</p>
+        <p>Fui parte del <a href="https://worldphotographiccup.org/wp-content/galleries/all-entries-2022.html" target="_blank" rel="noopener">equipo de Chile en la Copa Mundial de Fotografía (WPC)</a> dos veces, y fui reconocida entre los 35 mejores fotógrafos de fotografía infantil del mundo en los <a href="https://35awards.com/author/bernardita/awards" target="_blank" rel="noopener">35 Awards</a>. Mis fotos también han sido premiadas en Portrait Masters, IPA Awards y <a href="https://www.viewbug.com/member/beraguirre#/Beraguirre/awards" target="_blank" rel="noopener">Viewbug</a>.</p>
       </div>
       <div>
         <h3>Congresos</h3>
@@ -195,6 +209,49 @@
   <img src="img/sm-alumnos-caballo.jpg" alt="Grupo de alumnos de un workshop posando con un caballo en los cerros de Santiago al atardecer" loading="lazy">
   <img src="img/sm-workshop-lago.jpg" alt="Alumnos de un workshop riendo con sus cámaras junto a un lago en otoño" loading="lazy">
 </div>
+
+<!-- MEDIOS -->
+<section class="medios">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">En los medios</span>
+      <h2>Entrevistas <em>y conversaciones</em></h2>
+    </div>
+    <div class="medios-grid">
+      <a class="medio" href="https://costamagazine.cl/bernardita-aguirre-fotografia-fine-art/" target="_blank" rel="noopener">
+        <span class="medio-tipo">Revista</span>
+        <h3>Bernardita Aguirre. Retratos con alma</h3>
+        <span class="medio-fuente">Costa Magazine</span>
+        <span class="medio-ver">Leer →</span>
+      </a>
+      <a class="medio" href="https://www.sony.com.co/alphauniverse/stories/bernardita-aguirre-la-fotografia-fine-art-es-una-forma-de-arte-que-viene-del-corazon" target="_blank" rel="noopener">
+        <span class="medio-tipo">Entrevista</span>
+        <h3>“La fotografía Fine Art es una forma de arte que viene del corazón”</h3>
+        <span class="medio-fuente">Sony Alpha Universe</span>
+        <span class="medio-ver">Leer →</span>
+      </a>
+      <a class="medio" href="https://www.sony.com.ar/alphauniverse/ambassadors/bernardita-aguirre" target="_blank" rel="noopener">
+        <span class="medio-tipo">Perfil</span>
+        <h3>Embajadora Sony Alpha Latinoamérica</h3>
+        <span class="medio-fuente">Sony Alpha Universe</span>
+        <span class="medio-ver">Ver perfil →</span>
+      </a>
+      <a class="medio" href="https://open.spotify.com/episode/7uHWMQ30NjTcNrY4jBP0hy" target="_blank" rel="noopener">
+        <span class="medio-tipo">Podcast</span>
+        <h3>La mirada de Bernardita Aguirre: el arte de fotografiar familias</h3>
+        <span class="medio-fuente">Episodio 42 · Spotify</span>
+        <span class="medio-ver">Escuchar →</span>
+      </a>
+      <a class="medio" href="https://music.youtube.com/podcast/ERkrvFPL-UU" target="_blank" rel="noopener">
+        <span class="medio-tipo">Podcast</span>
+        <h3>Vivir de la fotografía con Bernardita Aguirre</h3>
+        <span class="medio-fuente">Conexión Creativa #80 · YouTube</span>
+        <span class="medio-ver">Escuchar →</span>
+      </a>
+    </div>
+    <p class="redes">Sígueme en <a href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Instagram</a> y <a href="https://cl.pinterest.com/Bernarditaaguirrefotografia/" target="_blank" rel="noopener">Pinterest</a></p>
+  </div>
+</section>
 
 <!-- CIERRE -->
 <section>
@@ -245,6 +302,7 @@
         <li><a href="https://wa.me/56992388751" target="_blank" rel="noopener">WhatsApp +56 9 9238 8751</a></li>
         <li><a href="mailto:beraguirre@gmail.com">beraguirre@gmail.com</a></li>
         <li><a href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Instagram @bernarditaaguirre</a></li>
+        <li><a href="https://cl.pinterest.com/Bernarditaaguirrefotografia/" target="_blank" rel="noopener">Pinterest</a></li>
         <li>Lo Barnechea · Santiago, Chile</li>
       </ul>
     </div>
