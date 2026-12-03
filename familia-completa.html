@@ -40,15 +40,39 @@
   .mosaico img{width:100%;aspect-ratio:3/2;object-fit:cover}
   @media (max-width:720px){.mosaico{grid-template-columns:1fr 1fr}}
 
-  .ropa{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-  .ropa h3{font-size:1.3rem;margin:30px 0 14px}
-  .ropa p{color:var(--tinta-suave);margin-bottom:12px}
-  .paleta{display:flex;flex-wrap:wrap;gap:16px 14px;list-style:none}
-  .paleta li{display:flex;flex-direction:column;align-items:center;gap:6px;width:62px;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-suave);text-align:center}
-  .paleta li::before{content:"";width:44px;height:44px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
-  .evitar{margin-top:26px;padding:16px 20px;border:1px dashed var(--linea);font-size:.92rem;color:var(--tinta-suave)}
-  .ropa img{width:100%;height:auto;border-radius:4px}
-  @media (max-width:900px){.ropa{grid-template-columns:1fr;gap:36px}}
+  /* Guía de bienvenida (igual que en Sesiones) */
+  .gb{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
+  .gb h2{margin:14px 0 20px}
+  .gb > div > p{color:var(--tinta-suave);margin-bottom:18px}
+  .gb-lista{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:8px 0 0}
+  .gb-lista li{padding-left:24px;position:relative;font-size:.95rem}
+  .gb-lista li::before{content:"";position:absolute;left:2px;top:11px;width:8px;height:8px;border-radius:50%;border:1px solid var(--acento)}
+  .gb-mockup{position:relative;height:540px;background:var(--lino);border-radius:2px}
+  .gb-mockup img{position:absolute;width:42%;height:auto;box-shadow:0 26px 40px -20px rgba(50,30,15,.55),0 1px 4px rgba(0,0,0,.1)}
+  .gb-p1{left:4%;top:16%;transform:rotate(-8deg)}
+  .gb-p2{right:4%;top:12%;transform:rotate(7deg)}
+  .gb-p3{right:16%;bottom:6%;transform:rotate(-3deg)}
+  .gb-portada{left:27%;top:7%;width:46% !important;z-index:3;transform:rotate(1deg)}
+  @media (max-width:900px){.gb{grid-template-columns:1fr;gap:40px}.gb-mockup{height:420px;order:-1}.gb-lista{grid-template-columns:1fr}}
+  /* Impresiones y libro */
+  .impresion{background:var(--lino)}
+  .impresion-in{display:grid;grid-template-columns:1.15fr 1fr;gap:72px;align-items:center}
+  .impresion h2{margin:14px 0 20px}
+  .impresion p{color:var(--tinta-suave);margin-bottom:14px}
+  .impresion p strong{color:var(--tinta);font-weight:700}
+  .impresion-mesa{position:relative;height:520px;border-radius:6px;background:#e9e2d8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") ;box-shadow:inset 0 0 120px rgba(90,70,50,.18)}
+  .papel{position:absolute;margin:0;background:#fbf9f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");padding:4.2%;box-shadow:0 1px 1px rgba(0,0,0,.06),0 8px 14px -6px rgba(60,40,20,.25),0 34px 44px -26px rgba(60,40,20,.45)}
+  .papel img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.94) contrast(.96) brightness(1.01)}
+  .papel::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:multiply;opacity:.55;pointer-events:none}
+  .papel-v{width:40%;aspect-ratio:2/3;left:7%;top:9%;transform:rotate(-5deg);padding:5.2% 5.2%}
+  .papel-h{width:58%;aspect-ratio:3/2;right:5%;bottom:10%;transform:rotate(3deg);z-index:2;padding:3.6%}
+  .etiqueta-papel{position:absolute;left:7%;bottom:6%;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:#7a6d60}
+  @media (max-width:900px){.impresion-in{grid-template-columns:1fr;gap:36px}.impresion-mesa{height:400px}.impresion-datos{grid-template-columns:1fr 1fr}}
+  .libro-in{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:center;margin-top:90px}
+  .libro-in img{width:100%;height:auto;border-radius:6px}
+  .libro-in h2{margin:14px 0 20px}
+  .libro-in p{color:var(--tinta-suave);margin-bottom:14px}
+  @media (max-width:900px){.libro-in{grid-template-columns:1fr;gap:36px;margin-top:60px}}
 
   #incluye{background:var(--lino)}
   .oferta{display:grid;grid-template-columns:1fr 1.1fr;background:var(--papel);border:1px solid var(--acento);box-shadow:0 30px 60px -40px rgba(110,69,41,.5)}
@@ -166,25 +190,56 @@
   </div>
 </section>
 
-<!-- QUÉ ROPA USAR -->
+<!-- GUÍA DE BIENVENIDA -->
 <section style="padding-top:0">
-  <div class="envoltura ropa">
-    <div>
-      <span class="eyebrow">Qué ropa usar</span>
-      <h2>Los colores <em>hacen la diferencia</em></h2>
-      <p>La elección de la ropa es una de las cosas que hacen que la sesión sea única y linda. Lo más importante es que todos estén cómodos y que los colores representen a cada uno.</p>
-      <p>No se vistan todos iguales: las fotos se ven más lindas cuando cada uno tiene su propio estilo dentro de una misma paleta.</p>
-      <h3>La base: tonos neutros y tierra</h3>
-      <ul class="paleta">
-        <li style="--c:#B58A55">Ocre</li><li style="--c:#8C6B50">Castaño</li><li style="--c:#C29E80">Beige</li><li style="--c:#E8D9C0">Marfil</li><li style="--c:#C9C8C5">Gris</li>
-      </ul>
-      <h3>Y uno o dos toques de color</h3>
-      <ul class="paleta">
-        <li style="--c:#CC8B70">Durazno</li><li style="--c:#DDA545">Mostaza</li><li style="--c:#EDCB6A">Amarillo claro</li><li style="--c:#D9672C">Naranjo</li><li style="--c:#D08A80">Rosado viejo</li><li style="--c:#A31410">Rojo</li><li style="--c:#4E6E50">Oliva</li><li style="--c:#8A9FB0">Celeste</li><li style="--c:#94ABA3">Turquesa</li>
-      </ul>
-      <p class="evitar">Eviten los colores y géneros brillantes o muy saturados, como los disfraces de princesa. Al reservar te envío la guía completa con más ideas y combinaciones.</p>
+  <div class="envoltura gb">
+    <div class="gb-mockup">
+      <img class="gb-p1" src="img/fcg-p02.jpg" alt="Página de la guía: qué esperar de la sesión" loading="lazy">
+      <img class="gb-p2" src="img/fcg-p03.jpg" alt="Página de la guía: qué ropa usar, con los colores recomendados" loading="lazy">
+      <img class="gb-p3" src="img/fcg-p09.jpg" alt="Página de la guía: preguntas frecuentes" loading="lazy">
+      <img class="gb-portada" src="img/fcg-p01.jpg" alt="Portada de la guía: Bienvenida y tips para tu sesión" loading="lazy">
     </div>
-    <img src="img/fc-generaciones.jpg" alt="Familia de tres generaciones vestida en tonos neutros y suaves" loading="lazy">
+    <div>
+      <span class="eyebrow">Al reservar recibes</span>
+      <h2>Tu guía de bienvenida, <em>para llegar tranquilos</em></h2>
+      <p>Apenas reservas te envío mi guía con todo lo que necesitan para prepararse. Así toda la familia llega a la sesión sabiendo qué esperar, cómo vestirse y sin estrés.</p>
+      <ul class="gb-lista">
+        <li>Qué esperar de la sesión</li>
+        <li>Cómo organizamos los grupos</li>
+        <li>Qué ropa usar</li>
+        <li>Colores que se fotografían bien juntos</li>
+        <li>Ejemplos de otras familias</li>
+        <li>Preguntas frecuentes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- IMPRESIONES Y PHOTOBOOK -->
+<section class="impresion">
+  <div class="envoltura">
+    <div class="impresion-in">
+      <div class="impresion-mesa" aria-hidden="true">
+        <figure class="papel papel-v"><img src="img/fc-ninos.jpg" alt=""></figure>
+        <figure class="papel papel-h"><img src="img/fc-nietos.jpg" alt=""></figure>
+        <span class="etiqueta-papel">Papel de algodón · 300 g · mate</span>
+      </div>
+      <div>
+        <span class="eyebrow">Impresiones Fine Art</span>
+        <h2>Dos fotos impresas, <em>para tenerlas a la vista</em></h2>
+        <p>Tu sesión incluye <strong>2 impresiones de 30 × 40 cm</strong> en <strong>papel 100% de algodón</strong>, mate y sin reflejos, con colores profundos que se ven como una pintura.</p>
+        <p>Elige la foto de todos juntos para el living de los abuelos, y otra para tu casa.</p>
+      </div>
+    </div>
+    <div class="libro-in">
+      <div>
+        <span class="eyebrow">Photobook</span>
+        <h2>Toda la familia, <em>en un libro</em></h2>
+        <p>Si quieres, puedo diseñar un <strong>photobook de 30 × 30 cm</strong> con las fotos de la sesión: toda la familia y cada una de sus combinaciones, en un libro para mirar juntos y heredar.</p>
+        <p>Es opcional. Escríbeme y te cuento el valor.</p>
+      </div>
+      <img src="img/fc-libro.jpg" alt="Photobook con una foto de familia numerosa en la tapa, de pie sobre una mesa de lino" loading="lazy" width="1254" height="1254">
+    </div>
   </div>
 </section>
 
@@ -246,7 +301,7 @@
 <section class="cierre">
   <div class="envoltura">
     <span class="eyebrow">Reserva tu fecha</span>
-    <h2>Que no falte nadie <em>en la foto</em></h2>
+    <h2>Una tarde para reunirlos a todos <em>y crear recuerdos</em></h2>
     <p>Te prometo poner todo mi cariño en su sesión y buscar el mejor lado de cada uno, para capturar momentos únicos y propios de su familia.</p>
     <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20la%20sesi%C3%B3n%20de%20familia%20completa" target="_blank" rel="noopener">Reservar mi fecha</a>
   </div>
