@@ -38,17 +38,15 @@
   @media (max-width:720px){.mosaico{grid-template-columns:1fr 1fr}.mosaico img:last-child{grid-column:span 2;aspect-ratio:3/2}}
 
   #planes{background:var(--lino)}
-  .planes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-  .plan{background:var(--papel);border:1px solid var(--linea);padding:38px 32px 34px;display:flex;flex-direction:column}
-  .plan.destacado{border-color:var(--acento);box-shadow:0 30px 60px -40px rgba(110,69,41,.5);transform:translateY(-8px)}
-  .plan .sello{align-self:flex-start;font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--boton);color:#fff;padding:5px 11px;border-radius:30px;margin-bottom:12px}
-  .plan h3{font-size:1.7rem;margin-bottom:4px}
-  .plan .frase{font-family:"Playfair Display",serif;font-style:italic;color:var(--tinta-suave);margin-bottom:20px}
-  .plan .incluye{flex:1}
-  .plan .precio b{font-size:2.3rem}
-  .plan .boton{margin-top:6px;text-align:center}
-  .planes-nota{text-align:center;margin-top:36px;color:var(--tinta-suave);font-size:.92rem}
-  @media (max-width:900px){.planes{grid-template-columns:1fr;max-width:460px;margin:0 auto}.plan.destacado{transform:none;order:-1}}
+  .oferta{display:grid;grid-template-columns:1fr 1.1fr;background:var(--papel);border:1px solid var(--acento);box-shadow:0 30px 60px -40px rgba(110,69,41,.5)}
+  .oferta figure{position:relative;min-height:100%;margin:0}
+  .oferta figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .oferta-cuerpo{padding:52px 52px 56px}
+  .oferta h2{font-size:clamp(2rem,3.4vw,2.7rem);margin:12px 0 6px}
+  .oferta .frase{font-family:"Playfair Display",serif;font-style:italic;font-size:1.08rem;color:var(--tinta-suave);margin-bottom:26px}
+  .oferta .precio b{font-size:2.8rem}
+  .oferta .nota{font-size:.85rem;color:var(--tinta-suave);margin-top:16px}
+  @media (max-width:900px){.oferta{grid-template-columns:1fr}.oferta figure{aspect-ratio:4/3}.oferta-cuerpo{padding:34px 26px 40px}}
 </style>
 </head>
 <body>
@@ -88,7 +86,7 @@
     <p>Una sesión suave y tranquila en tu casa, durante su primer mes de vida. Sin traslados ni estudios: yo voy a ustedes, para que guarden para siempre cómo era su bebé recién llegado.</p>
     <div class="acciones">
       <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido" target="_blank" rel="noopener">Quiero una sesión</a>
-      <a class="boton claro" href="#planes">Ver planes</a>
+      <a class="boton claro" href="#planes">Qué incluye</a>
     </div>
   </div>
   <div class="portada-foto">
@@ -124,10 +122,10 @@
     <div class="pasos-bloque">
       <img src="img/rn-pies.jpg" alt="Piecitos de un recién nacido sobre una manta blanca" loading="lazy">
       <ol class="pasos">
-        <li><h3>Reservas tu fecha</h3><p>Reservas con $100.000 y te envío la guía de bienvenida con todo lo que necesitas para preparar la sesión.</p></li>
+        <li><h3>Reservas tu fecha</h3><p>Reservas con el 50% y te envío la guía de bienvenida con todo lo que necesitas para preparar la sesión.</p></li>
         <li><h3>Voy a tu casa</h3><p>Idealmente al mediodía, en una pieza con buena luz. Si quieres, trae un peluche especial: así después pueden ver lo chiquitito que era y usarlo en sus fotos de cada mes.</p></li>
-        <li><h3>Eliges tu plan</h3><p>Una semana después te envío una galería privada con las fotos, para que elijas el plan que más te guste.</p><span class="plazo">Una semana después</span></li>
-        <li><h3>Recibes tus fotos</h3><p>Edito una a una tus fotos con mi estilo y te las entrego en una galería digital, en alta resolución, para descargar y compartir.</p><span class="plazo">7 días hábiles después de elegir</span></li>
+        <li><h3>Eliges tus favoritas</h3><p>Una semana después te envío una galería privada con todas las fotos, para que elijas tus 25 favoritas y las 2 que quieres impresas.</p><span class="plazo">Una semana después</span></li>
+        <li><h3>Recibes tus fotos</h3><p>Edito una a una tus 25 fotos con mi estilo y te las entrego en una galería digital, en alta resolución, para descargar y compartir.</p><span class="plazo">7 días hábiles después de elegir</span></li>
       </ol>
     </div>
   </div>
@@ -144,49 +142,30 @@
   </div>
 </section>
 
-<!-- PLANES -->
+<!-- QUÉ INCLUYE -->
 <section id="planes">
   <div class="envoltura">
-    <div class="intro">
-      <span class="eyebrow">Planes</span>
-      <h2>Eliges tu plan <em>después de ver las fotos</em></h2>
-      <p>Todas las sesiones son iguales: 30 minutos en tu casa. Una semana después ves tus fotos y eliges el plan que más te guste.</p>
-    </div>
-    <div class="planes">
-      <div class="plan">
-        <h3>Básico</h3>
-        <p class="frase">Lo esencial de sus primeros días</p>
+    <div class="oferta">
+      <figure><img src="img/rn-durmiendo.jpg" alt="Recién nacido durmiendo vestido de blanco, con una manito junto a la cara" loading="lazy"></figure>
+      <div class="oferta-cuerpo">
+        <span class="eyebrow">Qué incluye</span>
+        <h2>Bienvenido al mundo</h2>
+        <p class="frase">Sus primeros días, para siempre</p>
         <ul class="incluye">
           <li>Sesión de <strong>30 minutos</strong> en tu casa</li>
-          <li><strong>8 fotos digitales</strong> editadas, en alta resolución</li>
-        </ul>
-        <div class="precio"><b>$180.000</b></div>
-        <a class="boton claro" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido%20Básico" target="_blank" rel="noopener">Quiero este plan</a>
-      </div>
-      <div class="plan destacado">
-        <h3>Full</h3>
-        <p class="frase">Fotos para guardar y para mirar</p>
-        <ul class="incluye">
-          <li>Sesión de <strong>30 minutos</strong> en tu casa</li>
-          <li><strong>15 fotos digitales</strong> editadas, en alta resolución</li>
+          <li><strong>Guía de bienvenida</strong> para preparar la sesión</li>
+          <li>Galería privada con <strong>todas las fotos</strong> para elegir</li>
+          <li><strong>25 fotos editadas</strong> con mi estilo, en alta resolución</li>
           <li><strong>2 impresiones Fine Art</strong> de 20 × 25 cm</li>
         </ul>
-        <div class="precio"><b>$260.000</b></div>
-        <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido%20Full" target="_blank" rel="noopener">Quiero este plan</a>
-      </div>
-      <div class="plan">
-        <h3>Premium</h3>
-        <p class="frase">Su primera historia, en un libro</p>
-        <ul class="incluye">
-          <li>Sesión de <strong>30 minutos</strong> en tu casa</li>
-          <li><strong>20 fotos digitales</strong> editadas, en alta resolución</li>
-          <li><strong>Photobook</strong> de 22 × 22 cm</li>
-        </ul>
-        <div class="precio"><b>$360.000</b></div>
-        <a class="boton claro" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido%20Premium" target="_blank" rel="noopener">Quiero este plan</a>
+        <div class="precio">
+          <b>$250.000</b>
+          <small>Reserva con $125.000 (50%)</small>
+          <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20reci%C3%A9n%20nacido" target="_blank" rel="noopener">Reservar mi sesión</a>
+        </div>
+        <p class="nota">Sábados, domingos y festivos tienen un 25% adicional.</p>
       </div>
     </div>
-    <p class="planes-nota">Reservas con $100.000 y el saldo se paga según el plan que elijas. Sábados, domingos y festivos tienen un 25% adicional.</p>
   </div>
 </section>
 
