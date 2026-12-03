@@ -36,9 +36,11 @@
   .ayuda{margin-top:30px;padding:22px 26px;background:var(--papel);border-left:2px solid var(--acento);font-size:.97rem;color:var(--tinta-suave)}
   .ayuda b{color:var(--tinta);font-weight:700}
 
-  .mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .mosaico img{width:100%;aspect-ratio:3/2;object-fit:cover}
-  @media (max-width:720px){.mosaico{grid-template-columns:1fr 1fr}}
+  /* Galería grande en filas: cada foto completa, misma altura por fila */
+  .galeria-ancha{max-width:1480px;margin:0 auto;padding:0 24px}
+  .mosaico .fila{display:flex;gap:12px;margin-bottom:12px}
+  .mosaico .fila img{flex-basis:0;width:0;min-width:0;height:auto;display:block}
+  @media (max-width:620px){.galeria-ancha{padding:0 6px}.mosaico .fila{gap:6px;margin-bottom:6px}}
 
   /* Guía de bienvenida (igual que en Sesiones) */
   .gb{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
@@ -88,7 +90,9 @@
   .otras{text-align:center;margin-top:48px;color:var(--tinta-suave)}
   .otras a{color:var(--acento);text-underline-offset:4px}
   .col-nota strong{color:var(--tinta)}
-  .col-evento{margin:-4px 0 18px}
+  .col-duracion{margin:-4px 0 6px}
+  .col-evento{font-size:.9rem;line-height:1.55;color:var(--tinta-suave);margin:0 0 20px}
+  .col-evento strong{color:var(--tinta)}
 </style>
 </head>
 <body>
@@ -139,7 +143,7 @@
 <!-- QUÉ ESPERAR -->
 <section>
   <div class="envoltura experiencia">
-    <img src="img/fc-grande.jpg" alt="Familia de tres generaciones vestida en tonos blancos y azules, de pie bajo los árboles" loading="lazy">
+    <img src="img/fc-grande.jpg" alt="Familia de tres generaciones junto a una reja blanca, entre flores y árboles" loading="lazy">
     <div>
       <span class="eyebrow">Qué esperar</span>
       <h2>Entretenida <em>y organizada</em></h2>
@@ -163,7 +167,7 @@
       <p>Empezamos con todos juntos y vamos armando los grupos, para que nadie se quede sin su foto.</p>
     </div>
     <div class="pasos-bloque">
-      <img src="img/fc-nietos.jpg" alt="Abuelos sentados en el pasto rodeados de sus nietos" loading="lazy">
+      <img src="img/fc-nietos.jpg" alt="Abuelos rodeados de sus nietos en un parque" loading="lazy">
       <div>
         <ol class="pasos">
           <li><h3>Toda la familia</h3><p>La foto de todos juntos, la más importante.</p></li>
@@ -180,14 +184,44 @@
 
 <!-- GALERÍA -->
 <section>
-  <div class="envoltura">
+  <div class="galeria-ancha">
     <div class="mosaico" aria-label="Fotografías de sesiones de familia completa">
-      <img src="img/fc-cuatro.jpg" alt="Papás con sus dos hijos sentados entre pastos altos, vestidos en tonos celeste y crudo" loading="lazy">
-      <img src="img/fc-primos.jpg" alt="Dos primos sentados en el tronco de un árbol" loading="lazy">
-      <img src="img/fc-hijos.jpg" alt="Abuelos con sus hijas, yerno y nieta en un pastizal al atardecer" loading="lazy">
-      <img src="img/fc-tres.jpg" alt="Abuela, mamá y nieta pequeña sonriendo bajo un árbol de otoño" loading="lazy">
-      <img src="img/fc-familia.jpg" alt="Papás con sus cuatro hijos sentados en el pasto frente a hortensias" loading="lazy">
-      <img src="img/fc-mama.jpg" alt="Mamá con sus cuatro hijos sentados en unas escaleras de piedra" loading="lazy">
+      <div class="fila">
+        <img style="flex-grow:1.400" src="img/fcg-01.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:0.715" src="img/fcg-02.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.404" src="img/fcg-03.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:1.440" src="img/fcg-04.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.423" src="img/fcg-05.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:0.715" src="img/fcg-06.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.500" src="img/fcg-07.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:0.800" src="img/fcg-08.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:1.400" src="img/fcg-09.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.401" src="img/fcg-10.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.251" src="img/fcg-11.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:0.714" src="img/fcg-12.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.500" src="img/fcg-13.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:0.715" src="img/fcg-14.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:1.500" src="img/fcg-15.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.401" src="img/fcg-16.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:1.400" src="img/fcg-17.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.400" src="img/fcg-18.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:1.345" src="img/fcg-19.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.499" src="img/fcg-20.jpg" alt="Sesión de familia completa" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
@@ -223,7 +257,7 @@
     <div class="impresion-in">
       <div class="impresion-mesa" aria-hidden="true">
         <figure class="papel papel-v"><img src="img/fc-generaciones.jpg" alt=""></figure>
-        <figure class="papel papel-h"><img src="img/fc-nietos.jpg" alt=""></figure>
+        <figure class="papel papel-h"><img src="img/fc-print2.jpg" alt=""></figure>
         <span class="etiqueta-papel">Papel de algodón · 300 g · mate</span>
       </div>
       <div>
@@ -253,12 +287,13 @@
       <h2>La foto de todos juntos, <em>por fin</em></h2>
     </div>
     <article class="col col-ancha">
-      <figure class="col-foto"><img src="img/fc-abuelo.jpg" alt="Abuelo sentado en un muro de piedra junto a sus hijas y nietos" loading="lazy"></figure>
+      <figure class="col-foto"><img src="img/fc-abuelo.jpg" alt="Abuelos, hijos y nietos sentados en un muro de piedra, con su perro" loading="lazy"></figure>
       <div class="col-cuerpo">
         <h3>Familia completa</h3>
         <p class="col-frase">Abuelos, hijos y nietos en una misma sesión</p>
         <p class="col-precio"><b>$390.000</b><span>Reserva con $195.000</span></p>
-        <p class="col-nota col-evento">La sesión dura alrededor de una hora. ¿Es un evento o celebración más largo? Cada hora extra suma <strong>$90.000</strong> y <strong>recibes más fotos editadas</strong>.</p>
+        <p class="col-nota col-duracion">La sesión dura alrededor de una hora.</p>
+        <p class="col-evento">¿Es un evento o celebración más largo? Cada hora extra suma <strong>$90.000</strong> y <strong>recibes más fotos editadas</strong>.</p>
         <ul class="col-lista">
             <li>La foto de <strong>toda la familia junta</strong> y de cada una de sus combinaciones</li>
             <li><strong>Todas las mejores fotos</strong> editadas, en alta resolución</li>
