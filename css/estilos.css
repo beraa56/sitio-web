@@ -198,6 +198,10 @@
 
   /* ---------- Premios ---------- */
   .premios{text-align:center;padding:64px 0;border-top:1px solid var(--linea)}
+  .premios a{color:inherit;text-decoration:none;border-bottom:1px solid var(--linea);padding-bottom:2px;transition:color .2s,border-color .2s}
+  .premios a::after{content:" ↗";font-size:.7em;color:var(--acento)}
+  .premios a:hover{color:var(--acento);border-color:var(--acento)}
+  .trayectoria a,.datos small a{color:inherit;text-decoration:underline;text-decoration-color:var(--acento);text-underline-offset:3px}
   .premios ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;margin-top:20px;font-family:"Playfair Display",serif;font-size:1.2rem;color:var(--tinta-suave)}
 
   /* ---------- Cierre ---------- */
