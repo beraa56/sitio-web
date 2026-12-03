@@ -32,8 +32,11 @@
 
   .orden{background:var(--lino)}
   .orden .pasos-bloque{margin-top:0}
-  .orden-izq h2{margin:14px 0 18px}
-  .orden-izq p{color:var(--tinta-suave);margin-bottom:34px}
+  .orden .intro{margin-bottom:44px}
+  .orden-foto{width:100%;height:auto;display:block;border-radius:4px;margin-bottom:64px}
+  .orden-pasos{display:grid;grid-template-columns:1.3fr 1fr;gap:72px;align-items:center}
+  .orden-pasos .ayuda{margin-top:0}
+  @media (max-width:900px){.orden-pasos{grid-template-columns:1fr;gap:36px}.orden-foto{margin-bottom:44px}}
   .orden .pasos-bloque img{aspect-ratio:auto;height:auto;border-radius:4px}
   .ayuda{margin-top:30px;padding:22px 26px;background:var(--papel);border-left:2px solid var(--acento);font-size:.97rem;color:var(--tinta-suave)}
   .ayuda b{color:var(--tinta);font-weight:700}
@@ -163,23 +166,21 @@
 <!-- ORDEN DE LA SESIÓN -->
 <section class="orden">
   <div class="envoltura">
-    <div class="pasos-bloque">
-      <div class="orden-izq">
-        <span class="eyebrow">Cómo la organizamos</span>
-        <h2>Todas las combinaciones <em>de la familia</em></h2>
-        <p>Empezamos con todos juntos y vamos armando los grupos, para que nadie se quede sin su foto.</p>
-        <img src="img/fc-nietos.jpg" alt="Abuelos rodeados de sus nietos en un parque" loading="lazy">
-      </div>
-      <div>
-        <ol class="pasos">
+    <div class="intro">
+      <span class="eyebrow">Cómo la organizamos</span>
+      <h2>Todas las combinaciones <em>de la familia</em></h2>
+      <p>Empezamos con todos juntos y vamos armando los grupos, para que nadie se quede sin su foto.</p>
+    </div>
+    <img class="orden-foto" src="img/fc-nietos.jpg" alt="Abuelos rodeados de sus nietos en un parque" loading="lazy">
+    <div class="orden-pasos">
+      <ol class="pasos">
           <li><h3>Toda la familia</h3><p>La foto de todos juntos, la más importante.</p></li>
           <li><h3>Abuelos con sus hijos</h3><p>Los que empezaron la historia.</p></li>
           <li><h3>Se suman yernos y nueras</h3><p>La familia que se fue agrandando.</p></li>
           <li><h3>Abuelos con los nietos</h3><p>Una de las fotos más lindas de la tarde.</p></li>
           <li><h3>Cada familia</h3><p>Una foto de cada familia por separado, y otra de cada familia con los abuelos.</p></li>
         </ol>
-        <p class="ayuda"><b>Necesito a alguien de la familia que me ayude.</b> Durante la sesión, esa persona me va coordinando los grupos, así avanzamos rápido y nadie se aburre.</p>
-      </div>
+      <p class="ayuda"><b>Necesito a alguien de la familia que me ayude.</b> Durante la sesión, esa persona me va coordinando los grupos, así avanzamos rápido y nadie se aburre.</p>
     </div>
   </div>
 </section>
