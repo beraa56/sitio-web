@@ -90,11 +90,15 @@
   .gb-lista li{padding-left:24px;position:relative;font-size:.95rem}
   .gb-lista li::before{content:"";position:absolute;left:2px;top:11px;width:8px;height:8px;border-radius:50%;border:1px solid var(--acento)}
   .gb-mockup{position:relative;height:540px;background:var(--lino);border-radius:2px}
-  .gb-mockup img{position:absolute;width:42%;height:auto;box-shadow:0 26px 40px -20px rgba(50,30,15,.55),0 1px 4px rgba(0,0,0,.1)}
-  .gb-p1{left:4%;top:16%;transform:rotate(-8deg)}
-  .gb-p2{right:4%;top:12%;transform:rotate(7deg)}
-  .gb-p3{right:16%;bottom:6%;transform:rotate(-3deg)}
-  .gb-portada{left:27%;top:7%;width:46% !important;z-index:3;transform:rotate(1deg)}
+  /* Guía como revista: revista abierta atrás (sin que se lea) y la tapa adelante */
+  .gb-revista{overflow:hidden;perspective:1400px}
+  .rv-abierta{position:absolute;left:3%;top:38%;width:86%;display:flex;transform:rotate(-7deg) rotateX(14deg);transform-origin:center;box-shadow:0 34px 50px -24px rgba(50,30,15,.5)}
+  .rv-abierta img{width:50%;height:auto;display:block;filter:blur(2.2px) saturate(.9);opacity:.92}
+  .rv-abierta::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,0) 40%,rgba(60,40,25,.28) 49.5%,rgba(255,255,255,.25) 50.5%,rgba(0,0,0,0) 60%);pointer-events:none}
+  .rv-tapa{position:absolute;right:9%;top:9%;width:54%;margin:0;transform:rotate(5deg);z-index:2}
+  .rv-tapa img{display:block;width:100%;height:auto;border-radius:1px 3px 3px 1px;box-shadow:1px 1px 0 #f4f1ec,2px 2px 0 #e7e2da,3px 3px 0 #f4f1ec,4px 4px 0 #ddd7ce,5px 5px 0 #f2eee8,6px 6px 0 #d8d1c7,0 40px 50px -22px rgba(50,30,15,.6)}
+  .rv-tapa::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7%;background:linear-gradient(90deg,rgba(0,0,0,.22),rgba(255,255,255,.18) 40%,rgba(0,0,0,0));z-index:1;pointer-events:none}
+  .rv-tapa::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.18) 0%,rgba(255,255,255,0) 35%);pointer-events:none}
   @media (max-width:900px){.gb{grid-template-columns:1fr;gap:40px}.gb-mockup{height:420px;order:-1}.gb-lista{grid-template-columns:1fr}}
   /* Impresiones y libro */
   .impresion{background:var(--lino)}
@@ -378,11 +382,12 @@
 <!-- GUÍA DE BIENVENIDA -->
 <section style="padding-top:0">
   <div class="envoltura gb">
-    <div class="gb-mockup">
-      <img class="gb-p1" src="img/fcg-p02.jpg" alt="Página de la guía: qué esperar de la sesión" loading="lazy">
-      <img class="gb-p2" src="img/fcg-p03.jpg" alt="Página de la guía: qué ropa usar, con los colores recomendados" loading="lazy">
-      <img class="gb-p3" src="img/fcg-p09.jpg" alt="Página de la guía: preguntas frecuentes" loading="lazy">
-      <img class="gb-portada" src="img/fcg-p01.jpg" alt="Portada de la guía: Bienvenida y tips para tu sesión" loading="lazy">
+    <div class="gb-mockup gb-revista">
+      <div class="rv-abierta" aria-hidden="true">
+        <img src="img/fcg-p02.jpg" alt="">
+        <img src="img/fcg-p03.jpg" alt="">
+      </div>
+      <figure class="rv-tapa"><img src="img/fcg-p01.jpg" alt="Portada de la guía de bienvenida: Bienvenida y tips para tu sesión, con tres hermanos en un parque" loading="lazy"></figure>
     </div>
     <div>
       <span class="eyebrow">Al reservar recibes</span>
