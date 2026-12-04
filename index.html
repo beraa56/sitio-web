@@ -70,7 +70,7 @@
   /* --- Servicios --- */
   #servicios{background:var(--lino)}
   .servicios{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
-  .servicio{grid-column:span 3;text-decoration:none;color:inherit;background:var(--papel);border:1px solid var(--linea);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+  .servicio{grid-column:span 2;text-decoration:none;color:inherit;background:var(--papel);border:1px solid var(--linea);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
   .servicio.grande{grid-column:span 3}
   .servicio:hover{transform:translateY(-4px);box-shadow:0 24px 40px -30px rgba(60,40,20,.5)}
   .servicio figure{aspect-ratio:4/3;overflow:hidden}
@@ -81,7 +81,7 @@
   .servicio h3{font-size:1.7rem;margin-bottom:6px}
   .servicio p{font-size:.95rem;color:var(--tinta-suave)}
   .servicio .ver{display:inline-block;margin-top:16px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acento)}
-  @media (max-width:980px){.servicios{grid-template-columns:1fr 1fr}.servicio,.servicio.grande{grid-column:span 1}}
+  @media (max-width:980px){.servicios{grid-template-columns:1fr 1fr}.servicio,.servicio.grande{grid-column:span 1}.servicio:last-child{grid-column:1 / -1}}
   @media (max-width:620px){.servicios{grid-template-columns:1fr}}
 
   /* --- Sobre mí --- */
@@ -215,7 +215,7 @@
       <h2>¿Qué historia <em>quieres guardar?</em></h2>
     </div>
     <div class="servicios">
-      <a class="servicio grande" href="colecciones.html">
+      <a class="servicio" href="colecciones.html">
         <figure><img src="img/inicio-familias.jpg" alt="Dos niños recostados sobre hojas de otoño mientras caen hojas" loading="lazy"></figure>
         <div>
           <h3>Sesiones familiares</h3>
@@ -223,8 +223,8 @@
           <span class="ver">Ver colecciones →</span>
         </div>
       </a>
-      <a class="servicio grande" href="caballos.html">
-        <figure><img src="img/inicio-caballos.jpg" alt="Niña de pelo crespo abrazando a un caballo blanco" loading="lazy"></figure>
+      <a class="servicio" href="caballos.html">
+        <figure><img src="img/pausa-caballos.jpg" alt="Joven con vestido rojo y sombrero junto a un caballo en un campo dorado al atardecer" loading="lazy" style="object-position:35% center"></figure>
         <div>
           <h3>Sesión con caballos</h3>
           <p>Una tarde de campo con nuestros caballos en Lo Barnechea. Solo 2 sesiones al mes.</p>
@@ -237,14 +237,6 @@
           <h3>Recién nacidos</h3>
           <p>Una sesión suave y tranquila en tu casa, durante su primer mes de vida.</p>
           <span class="ver">Conocer la sesión →</span>
-        </div>
-      </a>
-      <a class="servicio" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20fotograf%C3%ADa%20para%20mi%20marca" target="_blank" rel="noopener">
-        <figure><img src="img/inicio-marcas.jpg" alt="Mujer con una taza junto a su perro galgo en un living luminoso" loading="lazy"></figure>
-        <div>
-          <h3>Marcas</h3>
-          <p>Fotografía y dirección visual para marcas y tiendas que quieren una imagen coherente.</p>
-          <span class="ver">Consultar por WhatsApp →</span>
         </div>
       </a>
     </div>
