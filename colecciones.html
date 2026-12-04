@@ -212,8 +212,8 @@
   /* Tarjetas de colecciones (referencia: precio, reserva y lista con íconos) */
   .cols-tarjetas .col{background:#fbf8f3}
   .cols-tarjetas .col-cuerpo{text-align:center;padding:24px 18px 18px}
-  .ct-nombre{font-family:"Playfair Display",serif;font-weight:400;font-size:1.05rem;letter-spacing:.16em;text-transform:uppercase;line-height:1.35;margin:0}
-  .ct-nombre span{color:var(--acento)}
+  .ct-nombre{font-family:"Playfair Display",serif;font-weight:400;font-size:1.55rem;line-height:1.2;margin:0}
+  .ct-nombre span{display:block;font-family:"Lato",sans-serif;font-size:.7rem;letter-spacing:.2em;font-weight:700;color:var(--acento);margin-bottom:6px}
   .ct-frase{font-size:.93rem;color:var(--tinta-suave);margin:8px auto 14px;max-width:17em}
   .ct-precio{display:flex;flex-direction:column;align-items:center;gap:8px;padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--linea)}
   .ct-precio b{font-family:"Playfair Display",serif;font-weight:500;font-size:2.4rem;line-height:1}
@@ -228,7 +228,21 @@
   .cols-tarjetas .col.destacada .col-sello{left:50%;top:12px;transform:translateX(-50%);white-space:nowrap}
   .cols-tarjetas .col.destacada .ct-nota{background:#efe7dc}
   .extras-titulo{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(1.5rem,2.4vw,2rem);text-align:center;margin:80px 0 -36px}
-  @media (min-width:981px){.ct-nombre{min-height:2.7em;display:flex;align-items:center;justify-content:center;gap:.4em}}
+  @media (min-width:981px){
+    .cols-tarjetas .col-foto{aspect-ratio:2.3/1}
+    .cols-tarjetas .col-cuerpo{padding:18px 18px 16px}
+    .cols-tarjetas{max-width:1240px;margin-left:50%;transform:translateX(-50%);width:calc(100vw - 48px);gap:18px}
+    .cols-tarjetas .col.destacada{transform:none}
+    .ct-frase{max-width:none}
+    .ct-frase{margin:6px auto 10px;font-size:.9rem}
+    .ct-precio{gap:6px;padding-bottom:12px;margin-bottom:12px}
+    .ct-precio b{font-size:2.1rem}
+    .ct-lista{gap:8px;margin-bottom:12px}
+    .ct-lista li{font-size:.88rem;line-height:1.4}
+    .ct-nota{padding:10px 14px;margin-bottom:12px}
+    .ct-nota p{font-size:.78rem;line-height:1.45}
+    .cols-tarjetas .col-boton{padding:12px 18px}
+  }
   @media (max-width:980px){.extras-titulo{margin:60px 0 -40px}}
   /* Diagrama: qué es la fotografía Fine Art */
   .que-es-fa{background:var(--lino)}
@@ -439,7 +453,7 @@
       <article class="col">
         <figure class="col-foto"><img src="img/col-sesion.jpg" alt="Pareja embarazada sentada en una roca entre pastos dorados junto a su pastor alemán" loading="lazy"></figure>
         <div class="col-cuerpo">
-          <h3 class="ct-nombre"><span>01 ·</span> Sesión</h3>
+          <h3 class="ct-nombre">Sesión</h3>
           <p class="ct-frase">Una sesión para guardar tus momentos favoritos.</p>
           <p class="ct-precio"><b>$190.000</b><span>Reserva con $95.000</span></p>
           <ul class="ct-lista">
@@ -455,7 +469,7 @@
       <article class="col destacada">
         <figure class="col-foto"><img src="img/col-impresiones.jpg" alt="Mamá sentada en el pasto bajo los árboles con sus dos hijas" loading="lazy"><span class="col-sello">La más elegida</span></figure>
         <div class="col-cuerpo">
-          <h3 class="ct-nombre"><span>02 ·</span> Sesión con impresiones</h3>
+          <h3 class="ct-nombre">Sesión con impresiones</h3>
           <p class="ct-frase">Más fotografías para disfrutar y dos recuerdos impresos.</p>
           <p class="ct-precio"><b>$290.000</b><span>Reserva con $145.000</span></p>
           <ul class="ct-lista">
@@ -472,7 +486,7 @@
       <article class="col">
         <figure class="col-foto"><img src="img/col-libro.jpg" alt="Familia de cinco sentada en el pasto con su perro border collie" loading="lazy"></figure>
         <div class="col-cuerpo">
-          <h3 class="ct-nombre"><span>03 ·</span> Sesión con Libro de familia</h3>
+          <h3 class="ct-nombre">Sesión con Libro de familia</h3>
           <p class="ct-frase">Tu historia familiar convertida en un libro para conservar.</p>
           <p class="ct-precio"><b>$450.000</b><span>Reserva con $225.000</span></p>
           <ul class="ct-lista">
