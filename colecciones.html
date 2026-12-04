@@ -209,6 +209,27 @@
   }
   .col-lista a,.sec-colecciones .intro a{color:inherit;text-decoration:underline;text-decoration-color:var(--acento);text-underline-offset:3px}
   .col-libro{margin:-2px 0 16px;padding:10px 14px;border:1px solid var(--acento);border-radius:10px;background:rgba(147,70,47,.06);font-size:.9rem;color:var(--tinta)}
+  /* Tarjetas de colecciones (referencia: precio, reserva y lista con íconos) */
+  .cols-tarjetas .col{background:#fbf8f3}
+  .cols-tarjetas .col-cuerpo{text-align:center;padding:24px 18px 18px}
+  .ct-nombre{font-family:"Playfair Display",serif;font-weight:400;font-size:1.05rem;letter-spacing:.16em;text-transform:uppercase;line-height:1.35;margin:0}
+  .ct-nombre span{color:var(--acento)}
+  .ct-frase{font-size:.93rem;color:var(--tinta-suave);margin:8px auto 14px;max-width:17em}
+  .ct-precio{display:flex;flex-direction:column;align-items:center;gap:8px;padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--linea)}
+  .ct-precio b{font-family:"Playfair Display",serif;font-weight:500;font-size:2.4rem;line-height:1}
+  .ct-precio span{background:#efe7dc;border-radius:30px;padding:5px 16px;font-size:.85rem;color:var(--tinta)}
+  .ct-lista{list-style:none;display:grid;gap:12px;text-align:left;margin-bottom:18px}
+  .ct-lista li{display:flex;gap:12px;align-items:flex-start;font-size:.92rem;line-height:1.45}
+  .ct-lista svg,.ct-nota svg{flex:0 0 22px;width:22px;height:22px;fill:none;stroke:var(--acento);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+  .ct-lista a{color:inherit;text-underline-offset:3px}
+  .ct-nota{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#efe7dc;border-radius:12px;padding:14px 16px;margin:auto 0 16px}
+  .ct-nota p{font-size:.82rem;line-height:1.5;color:var(--tinta-suave)}
+  .cols-tarjetas .col.destacada{background:#fbf8f3;box-shadow:0 0 0 1px var(--acento),0 28px 50px -28px rgba(110,69,41,.45)}
+  .cols-tarjetas .col.destacada .col-sello{left:50%;top:12px;transform:translateX(-50%);white-space:nowrap}
+  .cols-tarjetas .col.destacada .ct-nota{background:#efe7dc}
+  .extras-titulo{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(1.5rem,2.4vw,2rem);text-align:center;margin:80px 0 -36px}
+  @media (min-width:981px){.ct-nombre{min-height:2.7em;display:flex;align-items:center;justify-content:center;gap:.4em}}
+  @media (max-width:980px){.extras-titulo{margin:60px 0 -40px}}
   /* Diagrama: qué es la fotografía Fine Art */
   .que-es-fa{background:var(--lino)}
   .que-es-fa .intro{margin-bottom:56px}
@@ -256,8 +277,7 @@
         <li class="desplegable"><a href="curso-inicial.html" aria-haspopup="true">Formación</a>
           <ul class="submenu">
             <li><a href="curso-inicial.html">Curso inicial</a></li>
-            <li><a href="curso-inicial.html">Curso inicial de fotografía</a></li>
-        <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+            <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
           </ul>
         </li>
         <li><a href="sobremi.html">Sobre mí</a></li>
@@ -300,8 +320,9 @@
     <div>
       <span class="eyebrow">Mi estilo Fine Art</span>
       <h2>Fotografías alegres, <em>con alma de obra de arte</em></h2>
-      <p>Muchas personas creen que el Fine Art es oscuro, serio o solo de estudio. El mío es distinto: retrato el lado más alegre de la familia y de la infancia, con <strong>momentos espontáneos, luz suave y colores armónicos</strong>.</p>
-      <p>Cada sesión la pienso como una pequeña obra: el lugar, la luz, el vestuario y la edición de cada foto. Imágenes naturales, pero tan cuidadas que parecen pintadas.</p>
+      <p>Para mí, la fotografía Fine Art es una forma de crear imágenes pensando en cada detalle, <strong>sin perder la espontaneidad ni la naturalidad</strong> de las personas.</p>
+      <p>Cada sesión comienza mucho antes de tomar la cámara. Pienso en el lugar, la luz, el vestuario y los colores que darán armonía a las fotografías. Durante la sesión, guío y acompaño a cada familia para conseguir imágenes naturales, llenas de expresión y personalidad.</p>
+      <p>Después, cada fotografía seleccionada recibe un trabajo cuidadoso de edición y, finalmente, puede convertirse en una impresión pensada para conservarse durante muchos años.</p>
     </div>
     <ul class="estilo-puntos">
       <li><b>Sin poses rígidas</b><span>Los guío con juegos y conversación para que todos estén bien en la foto y lo disfruten.</span></li>
@@ -373,7 +394,7 @@
   <div class="envoltura">
     <div class="intro">
       <span class="eyebrow">Cómo funciona</span>
-      <h2>De tu sesión <em>a tus fotografías Fine Art</em></h2>
+      <h2>De tu sesión <em>a tus fotografías terminadas</em></h2>
       <p>Un proceso simple y acompañado, de principio a fin.</p>
     </div>
 
@@ -382,20 +403,20 @@
       <ol class="pasos">
         <li>
           <h3>Reservas tu sesión</h3>
-          <p>Conversamos por WhatsApp, elegimos fecha y lugar, y reservas con el 50% del valor de tu colección. Te envío una guía de bienvenida con ideas de vestuario y cómo prepararse.</p>
+          <p>Conversamos por WhatsApp, elegimos fecha y lugar, y reservas con el 50% del valor de tu colección. Te envío una guía de bienvenida con ideas de vestuario, colores y recomendaciones para preparar la sesión.</p>
         </li>
         <li>
           <h3>Disfrutas la sesión</h3>
-          <p>Nos juntamos en el parque que elegimos y tú solo ven a pasarlo bien, yo me encargo de sacar las mejores fotos de todos. Las mascotas son bienvenidas.</p>
+          <p>Nos encontramos en el lugar elegido. Yo me encargo de guiar a la familia, trabajar con la luz y capturar retratos y momentos espontáneos. Las mascotas también son bienvenidas.</p>
         </li>
         <li>
-          <h3>Eliges tus favoritas</h3>
-          <p>Te envío una galería privada con las mejores fotos de tu sesión, editadas en luz y color. Son tuyas, y de ahí eliges con calma tus favoritas para la edición Fine Art.</p>
+          <h3>Eliges tus fotografías favoritas</h3>
+          <p>Recibes una galería privada con las mejores fotografías de tu sesión, todas editadas en luz y color. Desde esa galería eliges la cantidad de fotografías que incluye tu colección para recibir el trabajo de edición detallada.</p>
           <span class="plazo">Dentro de una semana</span>
         </li>
         <li>
-          <h3>Recibes tus fotografías Fine Art</h3>
-          <p>Edito una a una con mi estilo Fine Art las fotos que elegiste y te las entrego en alta resolución, junto con tus impresiones o tu libro si tu colección los incluye.</p>
+          <h3>Recibes tus fotografías</h3>
+          <p>Trabajo cada imagen seleccionada individualmente, cuidando la piel, los colores, la luz y los pequeños detalles. Las recibes en alta resolución, listas para imprimir, junto con las impresiones o el photobook cuando estén incluidos en tu colección.</p>
           <span class="plazo">Una semana después de elegir</span>
         </li>
       </ol>
@@ -409,24 +430,24 @@
     <div class="intro">
       <span class="eyebrow">Colecciones</span>
       <h2>La misma sesión, <em>tres maneras de guardarla</em></h2>
-      <p>En todas recibes <strong>las mejores fotos de tu sesión, editadas en luz y color</strong>: son tuyas. De ellas eliges tus favoritas para la <a href="#edicion">edición Fine Art</a>, que te explico más abajo. Todas incluyen la guía de bienvenida. Sin costos ocultos.</p>
+      <p>En todas las colecciones recibirás una galería con las mejores fotografías de tu sesión, <strong>editadas en luz y color</strong>. Además, podrás elegir una cantidad de fotografías para recibir un trabajo de <a href="#edicion">edición individual más detallado</a>, cuidando cada imagen para entregarla en alta resolución y lista para imprimir.</p>
+      <p>Todas las colecciones incluyen mi guía de bienvenida. La diferencia está en el tiempo de sesión, la cantidad de fotografías y los productos impresos que elijas.</p>
     </div>
 
-    <div class="cols">
+    <div class="cols cols-tarjetas">
 
       <article class="col">
         <figure class="col-foto"><img src="img/col-sesion.jpg" alt="Pareja embarazada sentada en una roca entre pastos dorados junto a su pastor alemán" loading="lazy"></figure>
         <div class="col-cuerpo">
-          <span class="col-num">01</span>
-          <h3>Sesión</h3>
-          <p class="col-frase">La sesión y tus favoritas en Fine Art</p>
-          <p class="col-precio"><b>$190.000</b><span>Reserva con $95.000</span></p>
-          <ul class="col-lista">
-            <li><strong>40 minutos</strong> de sesión</li>
-            <li><strong>~50 fotos</strong> editadas en luz y color</li>
-            <li>De ellas, <strong>10 con edición <a href="#edicion">Fine Art</a></strong></li>
+          <h3 class="ct-nombre"><span>01 ·</span> Sesión</h3>
+          <p class="ct-frase">Una sesión para guardar tus momentos favoritos.</p>
+          <p class="ct-precio"><b>$190.000</b><span>Reserva con $95.000</span></p>
+          <ul class="ct-lista">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span><strong>40 minutos</strong> de fotografía</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1"/><path d="M4 16l5-5 4 4 2-2 5 5"/><circle cx="15.5" cy="9" r="1.3"/></svg><span><strong>Aprox. 50 fotografías</strong> editadas en luz y color</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>10 fotografías</strong> con <a href="#edicion">edición detallada</a>, en alta resolución</span></li>
           </ul>
-          <p class="col-nota aviso">Para parejas, maternidad y familias de hasta 6. Solo exteriores de Santiago o estudio; no incluye domicilio ni fuera de Santiago.</p>
+          <div class="ct-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="2.3"/><circle cx="16" cy="9" r="2.3"/><circle cx="12" cy="7" r="2"/><path d="M3.5 18c.5-3 2.3-4.5 4.5-4.5s4 1.5 4.5 4.5M11.5 18c.5-3 2.3-4.5 4.5-4.5s4 1.5 4.5 4.5"/></svg><p>Para parejas, maternidad y familias de hasta 6 personas. Exteriores dentro de Santiago o estudio en Lo Barnechea. No incluye domicilio ni traslados fuera de Santiago.</p></div>
           <a class="col-boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20la%20colecci%C3%B3n%20Sesi%C3%B3n" target="_blank" rel="noopener">Quiero esta colección</a>
         </div>
       </article>
@@ -434,17 +455,16 @@
       <article class="col destacada">
         <figure class="col-foto"><img src="img/col-impresiones.jpg" alt="Mamá sentada en el pasto bajo los árboles con sus dos hijas" loading="lazy"><span class="col-sello">La más elegida</span></figure>
         <div class="col-cuerpo">
-          <span class="col-num">02</span>
-          <h3>Sesión con impresiones</h3>
-          <p class="col-frase">Más fotos, y las mejores en papel</p>
-          <p class="col-precio"><b>$290.000</b><span>Reserva con $145.000</span></p>
-          <ul class="col-lista">
-            <li><strong>1 hora</strong> de sesión</li>
-            <li><strong>~100 fotos</strong> editadas en luz y color</li>
-            <li>De ellas, <strong>20 con edición <a href="#edicion">Fine Art</a></strong></li>
-            <li><strong>2 impresiones</strong> Fine Art 20×30</li>
+          <h3 class="ct-nombre"><span>02 ·</span> Sesión con impresiones</h3>
+          <p class="ct-frase">Más fotografías para disfrutar y dos recuerdos impresos.</p>
+          <p class="ct-precio"><b>$290.000</b><span>Reserva con $145.000</span></p>
+          <ul class="ct-lista">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span><strong>1 hora</strong> de fotografía</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1"/><path d="M4 16l5-5 4 4 2-2 5 5"/><circle cx="15.5" cy="9" r="1.3"/></svg><span><strong>Aprox. 100 fotografías</strong> editadas en luz y color</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>20 fotografías</strong> con <a href="#edicion">edición detallada</a>, en alta resolución</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="13" height="12"/><rect x="6.5" y="10.5" width="8" height="7"/><path d="M7 5h13v12"/></svg><span><strong>2 impresiones Fine Art</strong> de 20 × 30 cm</span></li>
           </ul>
-          <p class="col-nota">Exteriores, estudio, en tu casa o fuera de Santiago.</p>
+          <div class="ct-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><p>Disponible en exteriores, estudio o domicilio. También en otras localidades, con traslado cotizado por separado.</p></div>
           <a class="col-boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20la%20colecci%C3%B3n%20Sesi%C3%B3n%20con%20impresiones" target="_blank" rel="noopener">Quiero esta colección</a>
         </div>
       </article>
@@ -452,36 +472,35 @@
       <article class="col">
         <figure class="col-foto"><img src="img/col-libro.jpg" alt="Familia de cinco sentada en el pasto con su perro border collie" loading="lazy"></figure>
         <div class="col-cuerpo">
-          <span class="col-num">03</span>
-          <h3>Sesión con Libro de familia</h3>
-          <p class="col-frase">Su historia, contada en un libro</p>
-          <p class="col-precio"><b>$450.000</b><span>Reserva con $225.000</span></p>
-          <p class="col-libro">Incluye tu <strong>Photobook Fine Art</strong> de 30 × 30 cm</p>
-          <ul class="col-lista">
-            <li><strong>1 hora</strong> de sesión</li>
-            <li><strong>Más de 120 fotos</strong> editadas en luz y color</li>
-            <li>De ellas, <strong>35 con edición <a href="#edicion">Fine Art</a></strong></li>
-            <li><strong>Photobook de 30 páginas</strong> con su historia, <a href="#photobook">ver cómo es</a></li>
+          <h3 class="ct-nombre"><span>03 ·</span> Sesión con Libro de familia</h3>
+          <p class="ct-frase">Tu historia familiar convertida en un libro para conservar.</p>
+          <p class="ct-precio"><b>$450.000</b><span>Reserva con $225.000</span></p>
+          <ul class="ct-lista">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span><strong>1 hora</strong> de fotografía</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1"/><path d="M4 16l5-5 4 4 2-2 5 5"/><circle cx="15.5" cy="9" r="1.3"/></svg><span><strong>Más de 120 fotografías</strong> editadas en luz y color</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>35 fotografías</strong> con <a href="#edicion">edición detallada</a>, en alta resolución</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2.5-1.5-5.5-1.5-8.5-1v12c3-.5 6-.5 8.5 1 2.5-1.5 5.5-1.5 8.5-1V6c-3-.5-6-.5-8.5 1zM12 7v12"/></svg><span><strong>Photobook Fine Art</strong> de 30 × 30 cm, con 30 páginas. <a href="#photobook">Ver cómo es</a></span></li>
           </ul>
-          <p class="col-nota">¿Prefieres fotos sueltas? Cambia el libro por una caja de lino con 35 impresiones 15×20.</p>
+          <div class="ct-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2.5-1.5-5.5-1.5-8.5-1v12c3-.5 6-.5 8.5 1 2.5-1.5 5.5-1.5 8.5-1V6c-3-.5-6-.5-8.5 1zM12 7v12"/></svg><p>También puedes cambiar el photobook por una caja de lino con 35 impresiones de 15 × 20 cm. Disponible en exteriores, estudio o domicilio. Traslados fuera de Santiago se cotizan por separado.</p></div>
           <a class="col-boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20la%20colecci%C3%B3n%20Sesi%C3%B3n%20con%20Libro%20de%20familia" target="_blank" rel="noopener">Quiero esta colección</a>
         </div>
       </article>
 
     </div>
 
+    <h3 class="extras-titulo">¿Quieres agregar algo a tu colección?</h3>
     <div class="extras">
       <div class="extra">
-        <h3>¿Te enamoraste de más fotos?</h3>
-        <p>Puedes sumar fotografías Fine Art a cualquier colección por <b>$15.000 cada una</b>. Se entregan en digital, en alta resolución.</p>
+        <h3>Fotografías adicionales</h3>
+        <p>Puedes agregar fotografías con edición detallada a cualquier colección por <b>$15.000 cada una</b>. Se entregan en formato digital, en alta resolución y listas para imprimir.</p>
       </div>
       <div class="extra">
-        <h3>Sube de colección cuando quieras</h3>
-        <p>Si al ver tu galería quieres más, pasas a la colección siguiente <b>pagando solo la diferencia</b>.</p>
+        <h3>Cambiar a una colección superior</h3>
+        <p>Si después de recibir tu galería quieres más fotografías o agregar impresiones, puedes cambiar a una colección superior <b>pagando solamente la diferencia</b> de precio.</p>
       </div>
       <div class="extra">
-        <h3>¿Quieres tu libro?</h3>
-        <p>El Libro de familia necesita al menos 35 fotos para contar su historia. Si lo quieres, pasas a esa colección pagando la diferencia.</p>
+        <h3>¿Quieres el Libro de familia?</h3>
+        <p>Si después de tu sesión decides que prefieres conservar tus fotografías en un photobook, puedes cambiar a la colección Libro de familia <b>pagando la diferencia</b> correspondiente.</p>
       </div>
     </div>
   </div>
@@ -498,8 +517,9 @@
     </div>
     <div>
       <span class="eyebrow">Al reservar recibes</span>
-      <h2>Tu guía de bienvenida, <em>para llegar tranquilos</em></h2>
-      <p>Apenas reservas te envío mi guía con todo lo que necesitas para prepararse. Así llegan a la sesión sabiendo qué esperar, cómo vestirse y sin estrés.</p>
+      <h2>La preparación también es parte <em>de la experiencia</em></h2>
+      <p>Antes de nuestra sesión recibirás una guía de bienvenida con recomendaciones para preparar cada detalle.</p>
+      <p>Encontrarás ideas de vestuario, combinaciones de colores y sugerencias para que todos lleguen tranquilos y podamos conseguir fotografías armónicas y naturales.</p>
       <ul class="gb-lista">
         <li>Qué esperar de tu sesión</li>
         <li>Qué ropa usar</li>
@@ -556,15 +576,17 @@
 <section id="edicion">
   <div class="envoltura edicion">
     <div>
-      <span class="eyebrow">Edición Fine Art</span>
-      <h2>Cada detalle, <em>cuidado</em></h2>
-      <p>Todas las fotos de tu galería van editadas en luz y color. Las que eliges como favoritas reciben además la edición Fine Art: las trabajo una a una, sin filtros automáticos, para que toda la serie se vea armoniosa y cada foto esté lista para imprimir y durar en el tiempo.</p>
+      <span class="eyebrow">El cuidado detrás de cada fotografía</span>
+      <h2>Fotografías cuidadas <em>hasta el último detalle</em></h2>
+      <p>Todas las fotografías de tu galería reciben una edición de luz y color, manteniendo mi estilo natural.</p>
+      <p>Las que eliges para el trabajo final reciben una <strong>edición individual mucho más detallada</strong>. Dedico tiempo a cuidar la piel sin perder su textura, armonizar los colores, trabajar la luz y eliminar pequeños elementos que puedan distraer.</p>
+      <p>El objetivo no es transformar a las personas ni cambiar cómo se ven. Es cuidar cada detalle para conseguir fotografías naturales, armónicas y con un acabado impecable. Estas imágenes se entregan en alta resolución, listas para imprimir y conservar.</p>
     </div>
     <ul class="cuidados">
-      <li><span>i.</span><div><b>Piel natural</b><p>Suavizo lo justo, sin perder textura ni expresión.</p></div></li>
-      <li><span>ii.</span><div><b>Color armonioso</b><p>Ajusto los tonos para que toda la serie tenga la misma luz y calidez.</p></div></li>
-      <li><span>iii.</span><div><b>Sin distracciones</b><p>Quito lo que sobra: un cable, una mancha, un objeto que roba la atención.</p></div></li>
-      <li><span>iv.</span><div><b>Atmósfera de pintura</b><p>Trabajo la luz y la profundidad para darle a cada imagen esa atmósfera suave, casi pintada, propia del Fine Art.</p></div></li>
+      <li><span>i.</span><div><b>Piel natural</b><p>Cuido la piel respetando su textura, expresión y características naturales.</p></div></li>
+      <li><span>ii.</span><div><b>Colores cuidados</b><p>Trabajo los tonos y matices para conseguir una imagen armónica y coherente.</p></div></li>
+      <li><span>iii.</span><div><b>Luz y profundidad</b><p>Refino la luz para destacar a las personas y dar equilibrio a la composición.</p></div></li>
+      <li><span>iv.</span><div><b>Detalles sin distracciones</b><p>Retiro pequeños elementos que puedan quitar protagonismo a la imagen.</p></div></li>
     </ul>
   </div>
 </section>
@@ -592,7 +614,8 @@
     <div>
       <span class="eyebrow">Impresiones Fine Art</span>
       <h2>Fotografías para tocar, <em>no solo para mirar</em></h2>
-      <p>Mis impresiones se hacen en <strong>papel 100% de algodón de 300 gramos</strong>, con acabado <strong>mate y opaco</strong>: sin brillos ni reflejos, con una textura suave que se siente al tacto y colores profundos que se ven como una pintura.</p>
+      <p>Una fotografía merece algo más que quedarse en una pantalla.</p>
+      <p>Mis impresiones se realizan en <strong>papel 100% de algodón de 300 gramos</strong>, con <strong>acabado mate y sin reflejos</strong>. Su textura, profundidad de color y calidad están pensadas para dar a cada imagen una presentación especial y conservarla durante muchos años.</p>
       <ul class="impresion-datos">
         <li><b>100%</b><span>algodón</span></li>
         <li><b>300 g</b><span>papel grueso</span></li>
@@ -608,9 +631,9 @@
   <div class="envoltura libro-in">
     <div>
       <span class="eyebrow">Photobook Fine Art</span>
-      <h2>Su historia, <em>en un libro para heredar</em></h2>
-      <p>El Libro de familia es un <strong>photobook de 30 × 30 cm</strong>, con <strong>foto en la tapa y en la contratapa</strong>, impreso en papel <strong>mate y opaco</strong>, igual que mis impresiones.</p>
-      <p>Es <strong>layflat</strong>: se abre completamente plano, sin curva en el centro, así cada fotografía ocupa la página completa e incluso puede cruzar las dos páginas sin perder ningún detalle.</p>
+      <h2>Un libro <em>para volver a tus recuerdos</em></h2>
+      <p>El Libro de familia es un <strong>photobook Fine Art de 30 × 30 cm</strong>, diseñado para reunir los momentos más especiales de tu sesión.</p>
+      <p>Tiene <strong>tapa y contratapa fotográficas</strong> y páginas impresas en <strong>papel mate</strong>. Su encuadernación <strong>layflat</strong> permite que el libro se abra completamente plano, sin curva en el centro, para disfrutar cada fotografía incluso a doble página.</p>
       <ul class="impresion-datos">
         <li><b>30×30</b><span>centímetros</span></li>
         <li><b>Layflat</b><span>abre plano</span></li>
@@ -647,10 +670,10 @@
 <section>
   <div class="envoltura reserva">
     <div class="caja">
-      <span class="eyebrow">Reserva</span>
+      <span class="eyebrow">Reserva tu sesión</span>
       <h2>Próximas fechas libres</h2>
       <div class="agenda-fechas compacta"></div>
-      <p class="reserva-nota">Aseguras tu fecha abonando el 50% de tu colección. Si necesitas cambiarla, conversemos: soy flexible y buscamos juntos otro día.</p>
+      <p class="reserva-nota">Para reservar tu fecha, abonas <strong>el 50% del valor</strong> de la colección elegida. Si necesitas cambiar la fecha por algún imprevisto, conversemos y buscamos una nueva alternativa.</p>
       <a class="boton claro" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20de%20las%20fechas%20disponibles" target="_blank" rel="noopener">Reservar mi fecha</a>
     </div>
     <div class="caja oscura" id="regalo">
@@ -673,31 +696,28 @@
     <h2>Antes de reservar</h2>
 
     <details><summary>Nunca he tenido una sesión, ¿cómo me preparo?</summary>
-      <p>Al reservar te envío una guía de bienvenida con todo lo que necesitas: ideas de vestuario, qué llevar y cómo preparar a los niños. Durante la sesión yo los guío, así que no necesitan experiencia frente a la cámara.</p></details>
+      <p>Al reservar recibirás mi guía de bienvenida con recomendaciones de vestuario, combinaciones de colores y consejos para preparar a los niños. Durante la sesión yo los guío, así que no necesitan experiencia frente a la cámara.</p></details>
 
-    <details><summary>¿Cómo elijo mis fotos?</summary>
-      <p>Después de la sesión te envío una galería privada con una vista previa de las mejores fotos. Ahí eliges tus favoritas según tu colección, y esas las edito una a una con mi estilo Fine Art y te las entrego en alta resolución, listas para imprimir.</p></details>
+    <details><summary>¿Cómo elijo mis fotografías?</summary>
+      <p>Dentro de una semana después de la sesión recibirás una galería privada con las mejores fotografías, editadas en luz y color. Desde allí eliges tus favoritas según la cantidad incluida en tu colección. Esas fotografías reciben un trabajo individual más detallado y se entregan en alta resolución, listas para imprimir.</p></details>
 
     <details><summary>¿Qué colección me conviene?</summary>
-      <p>Si son pocas personas y quieren sus fotos en digital, Sesión es perfecta. Si quieren más fotos y tenerlas en papel, Sesión con impresiones es la que más eligen mis familias. Si quieren guardar su historia completa, el Libro de familia es la mejor manera. Si tienes dudas, escríbeme y lo vemos juntos.</p></details>
+      <p>Si buscas una sesión más breve y fotografías digitales, la colección Sesión es una excelente alternativa. Si quieres más fotografías y además tener recuerdos impresos, puedes elegir Sesión con impresiones. Y si quieres conservar tu historia familiar en un libro, la colección Libro de familia incluye un photobook Fine Art.</p></details>
 
     <details><summary>¿Pueden hacer la sesión en mi casa?</summary>
-      <p>Sí, con las colecciones Sesión con impresiones y Sesión con Libro de familia. La colección Sesión se realiza solo en exteriores de Santiago o en mi estudio en Lo Barnechea, y no incluye sesiones a domicilio.</p></details>
+      <p>Sí. Las sesiones a domicilio están disponibles en las colecciones Sesión con impresiones y Sesión con Libro de familia.</p></details>
 
-    <details><summary>¿Qué pasa si no podemos ir el día de la sesión?</summary>
-      <p>Soy muy flexible. Si hay un imprevisto, avísame y buscamos otra fecha juntos.</p></details>
-
-    <details><summary>¿Hacen sesiones de pareja o de embarazo?</summary>
-      <p>Sí, claro. Para parejas y maternidad, la colección Sesión suele ser ideal.</p></details>
+    <details><summary>¿Qué pasa si necesitamos cambiar la fecha?</summary>
+      <p>Si surge algún imprevisto, avísame con anticipación y buscaremos otra fecha disponible.</p></details>
 
     <details><summary>¿Podemos llevar a nuestra mascota?</summary>
-      <p>¡Sí! Las mascotas son parte de la familia y son bienvenidas en la sesión.</p></details>
+      <p>¡Por supuesto! Las mascotas son parte de la familia y son bienvenidas.</p></details>
 
-    <details><summary>¿Puedo pedir más fotos o impresiones después?</summary>
-      <p>Sí. Puedes sumar fotografías Fine Art por $15.000 cada una, o pasar a la colección siguiente pagando la diferencia. Si quieres más impresiones, escríbeme y te cotizo.</p></details>
+    <details><summary>¿Puedo agregar más fotografías o impresiones?</summary>
+      <p>Sí. Puedes agregar fotografías con edición detallada por $15.000 cada una. También puedes solicitar impresiones adicionales, que se cotizan por separado.</p></details>
 
     <details><summary>¿Haces sesiones fuera de Santiago?</summary>
-      <p>Sí, con las colecciones Sesión con impresiones y Sesión con Libro de familia. El costo del traslado se cobra aparte y lo conversamos según el lugar. La colección Sesión es solo dentro de Santiago.</p></details>
+      <p>Sí, con las colecciones Sesión con impresiones y Sesión con Libro de familia. Los traslados se cotizan por separado según la ubicación. La colección Sesión está disponible dentro de Santiago.</p></details>
   </div>
 </section>
 
