@@ -244,30 +244,6 @@
     .cols-tarjetas .col-boton{padding:12px 18px}
   }
   @media (max-width:980px){.extras-titulo{margin:60px 0 -40px}}
-  /* Diagrama: qué es la fotografía Fine Art */
-  .que-es-fa{background:var(--lino)}
-  .que-es-fa .intro{margin-bottom:56px}
-  .fa-lema{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.45;color:var(--tinta);max-width:40em;margin:6px auto 0}
-  .fa-pasos{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:26px 18px;text-align:center;counter-reset:none}
-  .fa-pasos li{position:relative}
-  .fa-pasos li:not(:last-child)::after{content:"";position:absolute;top:46px;left:calc(50% + 56px);width:calc(100% - 112px + 18px);height:1px;background:rgba(147,70,47,.3)}
-  .fa-circulo{display:flex;align-items:center;justify-content:center;width:92px;height:92px;margin:0 auto 18px;border-radius:50%;background:var(--papel)}
-  .fa-circulo svg{width:44px;height:44px;fill:none;stroke:var(--tinta);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
-  .fa-pasos h3{font-family:"Playfair Display",serif;font-style:italic;font-weight:400;font-size:1.3rem;margin-bottom:8px}
-  .fa-pasos p{font-size:.88rem;line-height:1.55;color:var(--tinta-suave);max-width:15em;margin:0 auto}
-  .fa-resultado{display:flex;align-items:center;gap:30px;max-width:900px;margin:56px auto 0;background:var(--papel);border-radius:12px;padding:26px 36px}
-  .fa-resultado-titulo{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.6rem,2.6vw,2.1rem);white-space:nowrap;padding-right:30px;border-right:1px solid rgba(147,70,47,.35);color:var(--tinta)}
-  .fa-resultado p:last-child{color:var(--tinta-suave);font-size:1rem}
-  @media (max-width:980px){.fa-pasos{grid-template-columns:repeat(3,1fr)}.fa-pasos li::after{display:none}}
-  @media (max-width:620px){
-    .fa-pasos{grid-template-columns:1fr 1fr;gap:30px 14px}
-    .fa-circulo{width:76px;height:76px;margin-bottom:12px}
-    .fa-circulo svg{width:36px;height:36px}
-    .fa-pasos h3{font-size:1.15rem}
-    .fa-pasos p{font-size:.84rem}
-    .fa-resultado{flex-direction:column;align-items:flex-start;gap:10px;padding:22px 22px;margin-top:40px}
-    .fa-resultado-titulo{border-right:0;padding-right:0}
-  }
 </style>
 </head>
 <body>
@@ -342,98 +318,6 @@
       <li><b>Luz natural y lugares lindos</b><span>Exteriores con la luz suave de la tarde, o mi estudio en Lo Barnechea.</span></li>
       <li><b>Todos en la foto</b><span>Retratos de cada uno, en grupo y muchos momentos espontáneos. La mamá también aparece.</span></li>
     </ul>
-  </div>
-</section>
-
-<!-- QUÉ ES LA FOTOGRAFÍA FINE ART -->
-<section class="que-es-fa">
-  <div class="envoltura">
-    <div class="intro">
-      <span class="eyebrow">Paso a paso</span>
-      <h2>¿Qué es la fotografía <em>Fine Art</em>?</h2>
-      <p class="fa-lema">Es una forma de crear fotografías pensada en cada detalle, para que el resultado sea atemporal, armonioso y con un valor emocional que perdure.</p>
-    </div>
-    <ol class="fa-pasos">
-      <li>
-        <span class="fa-circulo"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="10" width="22" height="30" rx="2"/><path d="M19 10v-2h10v2M18 20l2 2 4-4M27 20h5M18 29l2 2 4-4M27 29h5"/></svg></span>
-        <h3>Preparación</h3>
-        <p>Te envío mi guía de bienvenida para que todos lleguen tranquilos.</p>
-      </li>
-      <li>
-        <span class="fa-circulo"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 17v-2a3 3 0 1 1 3-3M24 17L7 31a2 2 0 0 0 1 3h32a2 2 0 0 0 1-3L24 17z"/></svg></span>
-        <h3>Vestuario</h3>
-        <p>Te ayudo a elegir colores y prendas que armonicen entre sí.</p>
-      </li>
-      <li>
-        <span class="fa-circulo"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="7"/><path d="M24 9v4M24 35v4M9 24h4M35 24h4M13.4 13.4l2.8 2.8M31.8 31.8l2.8 2.8M13.4 34.6l2.8-2.8M31.8 16.2l2.8-2.8"/></svg></span>
-        <h3>Luz</h3>
-        <p>La luz suave de la tarde, al aire libre o en mi estudio.</p>
-      </li>
-      <li>
-        <span class="fa-circulo"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 37s-12-7.2-12-16a6.5 6.5 0 0 1 12-3.5A6.5 6.5 0 0 1 36 21c0 8.8-12 16-12 16z"/></svg></span>
-        <h3>Momentos</h3>
-        <p>Juegos y conversación, sin poses rígidas: todos disfrutan.</p>
-      </li>
-      <li>
-        <span class="fa-circulo"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="12" width="30" height="20" rx="2"/><path d="M6 36h36M13 28l7-7 5 5 4-3 6 5"/><circle cx="31" cy="18" r="2"/></svg></span>
-        <h3>Edición</h3>
-        <p>Edito una a una, con colores suaves y armónicos.</p>
-      </li>
-      <li>
-        <span class="fa-circulo"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="15" width="22" height="22" rx="1"/><rect x="14" y="19" width="14" height="12"/><path d="M17 11h21v21"/></svg></span>
-        <h3>Impresión</h3>
-        <p>Papel de algodón Fine Art, para que duren generaciones.</p>
-      </li>
-    </ol>
-    <div class="fa-resultado">
-      <p class="fa-resultado-titulo">El resultado</p>
-      <p>Fotografías que no solo registran un momento: cuentan la historia de tu familia con una mirada estética, sensible y alegre.</p>
-    </div>
-  </div>
-</section>
-
-<!-- PAUSA: SESIONES RELAJADAS -->
-<section class="pausa pausa-ref">
-  <img src="img/pausa-sesiones.jpg" alt="Tres hermanos sentados sobre hojas de otoño lanzándolas al aire entre risas" loading="lazy" style="object-position:center 70%">
-  <div class="pausa-texto">
-    <p class="pr-titulo">Sesiones relajadas</p>
-    <p class="pr-script">donde los niños juegan</p>
-    <p class="pr-sub">La familia se ríe y yo capturo lo que pasa de verdad</p>
-  </div>
-</section>
-
-<!-- CÓMO FUNCIONA LA ENTREGA -->
-<section id="entrega">
-  <div class="envoltura">
-    <div class="intro">
-      <span class="eyebrow">Cómo funciona</span>
-      <h2>De tu sesión <em>a tus fotografías terminadas</em></h2>
-      <p>Un proceso simple y acompañado, de principio a fin.</p>
-    </div>
-
-    <div class="pasos-bloque" style="margin-top:0">
-      <img src="img/entrega-nino.jpg" alt="Niño asomándose detrás de un árbol con un avión de juguete, sonriendo" loading="lazy">
-      <ol class="pasos">
-        <li>
-          <h3>Reservas tu sesión</h3>
-          <p>Conversamos por WhatsApp, elegimos fecha y lugar, y reservas con el 50% del valor de tu colección. Te envío una guía de bienvenida con ideas de vestuario, colores y recomendaciones para preparar la sesión.</p>
-        </li>
-        <li>
-          <h3>Disfrutas la sesión</h3>
-          <p>Nos encontramos en el lugar elegido. Yo me encargo de guiar a la familia, trabajar con la luz y capturar retratos y momentos espontáneos. Las mascotas también son bienvenidas.</p>
-        </li>
-        <li>
-          <h3>Eliges tus fotografías favoritas</h3>
-          <p>Recibes una galería privada con las mejores fotografías de tu sesión, todas editadas en luz y color. Desde esa galería eliges la cantidad de fotografías que incluye tu colección para recibir el trabajo de edición detallada.</p>
-          <span class="plazo">Dentro de una semana</span>
-        </li>
-        <li>
-          <h3>Recibes tus fotografías</h3>
-          <p>Trabajo cada imagen seleccionada individualmente, cuidando la piel, los colores, la luz y los pequeños detalles. Las recibes en alta resolución, listas para imprimir, junto con las impresiones o el photobook cuando estén incluidos en tu colección.</p>
-          <span class="plazo">Una semana después de elegir</span>
-        </li>
-      </ol>
-    </div>
   </div>
 </section>
 
@@ -516,6 +400,51 @@
         <h3>¿Quieres el Libro de familia?</h3>
         <p>Si después de tu sesión decides que prefieres conservar tus fotografías en un photobook, puedes cambiar a la colección Libro de familia <b>pagando la diferencia</b> correspondiente.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAUSA: SESIONES RELAJADAS -->
+<section class="pausa pausa-ref">
+  <img src="img/pausa-sesiones.jpg" alt="Tres hermanos sentados sobre hojas de otoño lanzándolas al aire entre risas" loading="lazy" style="object-position:center 70%">
+  <div class="pausa-texto">
+    <p class="pr-titulo">Sesiones relajadas</p>
+    <p class="pr-script">donde los niños juegan</p>
+    <p class="pr-sub">La familia se ríe y yo capturo lo que pasa de verdad</p>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA LA ENTREGA -->
+<section id="entrega">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>De tu sesión <em>a tus fotografías terminadas</em></h2>
+      <p>Un proceso simple y acompañado, de principio a fin.</p>
+    </div>
+
+    <div class="pasos-bloque" style="margin-top:0">
+      <img src="img/entrega-nino.jpg" alt="Niño asomándose detrás de un árbol con un avión de juguete, sonriendo" loading="lazy">
+      <ol class="pasos">
+        <li>
+          <h3>Reservas tu sesión</h3>
+          <p>Conversamos por WhatsApp, elegimos fecha y lugar, y reservas con el 50% del valor de tu colección. Te envío una guía de bienvenida con ideas de vestuario, colores y recomendaciones para preparar la sesión.</p>
+        </li>
+        <li>
+          <h3>Disfrutas la sesión</h3>
+          <p>Nos encontramos en el lugar elegido. Yo me encargo de guiar a la familia, trabajar con la luz y capturar retratos y momentos espontáneos. Las mascotas también son bienvenidas.</p>
+        </li>
+        <li>
+          <h3>Eliges tus fotografías favoritas</h3>
+          <p>Recibes una galería privada con las mejores fotografías de tu sesión, todas editadas en luz y color. Desde esa galería eliges la cantidad de fotografías que incluye tu colección para recibir el trabajo de edición detallada.</p>
+          <span class="plazo">Dentro de una semana</span>
+        </li>
+        <li>
+          <h3>Recibes tus fotografías</h3>
+          <p>Trabajo cada imagen seleccionada individualmente, cuidando la piel, los colores, la luz y los pequeños detalles. Las recibes en alta resolución, listas para imprimir, junto con las impresiones o el photobook cuando estén incluidos en tu colección.</p>
+          <span class="plazo">Una semana después de elegir</span>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
