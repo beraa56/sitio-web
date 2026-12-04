@@ -118,7 +118,11 @@
   .libro-in img{width:100%;height:auto;border-radius:6px}
   .libro-in h2{margin:14px 0 20px}
   .libro-in p{color:var(--tinta-suave);margin-bottom:14px}
-  @media (max-width:900px){.libro-in{grid-template-columns:1fr;gap:36px;margin-top:60px}}
+  .libro-in:has(.libros-dos){grid-template-columns:.8fr 1.5fr;gap:56px}
+  .libros-dos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .libros-dos figure{margin:0}
+  .libros-dos figcaption{margin-top:10px;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:1.05rem;color:var(--tinta)}
+  @media (max-width:900px){.libro-in,.libro-in:has(.libros-dos){grid-template-columns:1fr;gap:36px;margin-top:60px}}
 
   #incluye{background:var(--lino)}
   .oferta{display:grid;grid-template-columns:1fr 1.1fr;background:var(--papel);border:1px solid var(--acento);box-shadow:0 30px 60px -40px rgba(110,69,41,.5)}
@@ -426,9 +430,13 @@
         <span class="eyebrow">Photobook · opcional, aparte</span>
         <h2>Toda la familia, <em>en un libro</em></h2>
         <p>Si quieres, puedo diseñar un <strong>photobook de 30 × 30 cm</strong> con las fotos de la sesión: toda la familia y cada una de sus combinaciones, en un libro para mirar juntos y heredar.</p>
+        <p>Puedes elegirlo con <strong>tu foto favorita en la tapa</strong>, que cubre también el lomo, o con <strong>tapa entera de lino</strong>, más clásica, que tiene un valor mayor.</p>
         <p>El photobook <strong>no está incluido</strong> en la sesión: es un extra opcional. Escríbeme y te cuento el valor.</p>
       </div>
-      <img src="img/fc-libro.jpg" alt="Photobook con una foto de familia numerosa en la tapa, de pie sobre una mesa de lino" loading="lazy" width="1254" height="1254">
+      <div class="libros-dos">
+        <figure><img src="img/fc-libro-foto.jpg" alt="Photobook con la foto de una familia numerosa que cubre la tapa y el lomo" loading="lazy" width="1254" height="1254"><figcaption>Tapa con tu foto</figcaption></figure>
+        <figure><img src="img/fc-libro-lino.jpg" alt="Photobook con tapa entera de lino natural" loading="lazy" width="1254" height="1254"><figcaption>Tapa de lino</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
