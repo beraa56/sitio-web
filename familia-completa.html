@@ -134,7 +134,7 @@
   #incluye .col-ancha{border:1px solid rgba(147,70,47,.35)}
   /* Tarjeta de Familia completa */
   #incluye .col-ancha{max-width:780px;grid-template-columns:1fr}
-  #incluye .col-ancha .col-foto{aspect-ratio:1800/1286;min-height:0}
+  #incluye .col-ancha .col-foto{aspect-ratio:1800/1250;min-height:0}
   .fc-tarjeta{padding:44px 44px 38px !important;background:#fbf8f3}
   .fc-tarjeta h3{font-size:clamp(2rem,3.4vw,2.9rem);line-height:1.05;margin:0}
   .fc-frase{font-family:"Playfair Display",serif;font-style:italic;font-size:1.12rem;color:var(--tinta-suave);margin:8px 0 22px}
@@ -160,7 +160,7 @@
   /* Escritorio: tarjeta en dos columnas para que quepa en la pantalla */
   @media (min-width:861px){
     #incluye .col-ancha{max-width:1160px;grid-template-columns:.85fr 1.15fr;grid-template-areas:"foto a" "b a" "b c";grid-template-rows:auto 1fr auto;column-gap:0;padding:10px;background:#fbf8f3}
-    #incluye .col-ancha .col-foto{grid-area:foto;aspect-ratio:1800/1286}
+    #incluye .col-ancha .col-foto{grid-area:foto;aspect-ratio:1800/1250}
     #incluye .fc-tarjeta{display:contents}
     #incluye .fc-a{grid-area:a;padding:26px 34px 0 40px}
     #incluye .fc-b{grid-area:b;padding:24px 14px 6px 14px}
@@ -266,7 +266,7 @@
       <h2>La foto de todos juntos, <em>por fin</em></h2>
     </div>
     <article class="col col-ancha">
-      <figure class="col-foto"><img src="img/fc-tarjeta.jpg" alt="Papás con sus cinco hijos jóvenes sentados en el pasto al atardecer" loading="lazy"></figure>
+      <figure class="col-foto"><img src="img/fc-tarjeta-grande.jpg" alt="Familia de tres generaciones riendo y jugando en un jardín, con los bisabuelos al centro" loading="lazy"></figure>
       <div class="col-cuerpo fc-tarjeta">
         <div class="fc-a">
         <h3>Familia completa</h3>
@@ -340,7 +340,7 @@
         <img style="flex-grow:1.404" src="img/fcg-03.jpg" alt="Sesión de familia completa" loading="lazy">
       </div>
       <div class="fila">
-        <img style="flex-grow:1.440" src="img/fcg-04.jpg" alt="Sesión de familia completa" loading="lazy">
+        <img style="flex-grow:1.400" src="img/fc-tarjeta.jpg" alt="Sesión de familia completa" loading="lazy">
         <img style="flex-grow:1.423" src="img/fcg-05.jpg" alt="Sesión de familia completa" loading="lazy">
       </div>
       <div class="fila">
