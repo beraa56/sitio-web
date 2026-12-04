@@ -272,7 +272,7 @@
   .col-lista strong{font-weight:700}
   .col-nota{font-size:.8rem;line-height:1.5;color:var(--tinta-suave);margin-bottom:18px}
   .col-nota.aviso{color:var(--boton)}
-  .col-boton{margin-top:auto;display:block;text-align:center;text-decoration:none;padding:14px 18px;border-radius:40px;border:1px solid var(--tinta);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;transition:background .25s,color .25s}
+  .col-boton{margin-top:auto;display:block;text-align:center;text-decoration:none;padding:14px 18px;border-radius:var(--radio);border:1px solid var(--tinta);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;transition:background .25s,color .25s}
   .col-boton:hover{background:var(--tinta);color:#fff}
   .col.destacada{background:#E4E0DA;transform:translateY(-10px);box-shadow:0 0 0 1px #d6d0c7,0 28px 50px -28px rgba(70,60,50,.45)}
   .col.destacada .col-frase,.col.destacada .col-precio span,.col.destacada .col-nota{color:#3d3733}
