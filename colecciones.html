@@ -26,11 +26,15 @@
   .gb-lista li{padding-left:24px;position:relative;font-size:.95rem}
   .gb-lista li::before{content:"";position:absolute;left:2px;top:11px;width:8px;height:8px;border-radius:50%;border:1px solid var(--acento)}
   .gb-mockup{position:relative;height:540px;background:var(--lino);border-radius:2px}
-  .gb-mockup img{position:absolute;width:42%;height:auto;box-shadow:0 26px 40px -20px rgba(50,30,15,.55),0 1px 4px rgba(0,0,0,.1)}
-  .gb-p1{left:4%;top:16%;transform:rotate(-8deg)}
-  .gb-p2{right:4%;top:12%;transform:rotate(7deg)}
-  .gb-p3{right:16%;bottom:6%;transform:rotate(-3deg)}
-  .gb-portada{left:27%;top:7%;width:46% !important;z-index:3;transform:rotate(1deg)}
+  /* Guía como revista: revista abierta atrás (sin que se lea) y la tapa adelante */
+  .gb-revista{overflow:hidden;perspective:1400px}
+  .rv-abierta{position:absolute;left:3%;top:38%;width:86%;display:flex;transform:rotate(-7deg) rotateX(14deg);transform-origin:center;box-shadow:0 34px 50px -24px rgba(50,30,15,.5)}
+  .rv-abierta img{width:50%;height:auto;display:block;filter:blur(2.2px) saturate(.9);opacity:.92}
+  .rv-abierta::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,0) 40%,rgba(60,40,25,.28) 49.5%,rgba(255,255,255,.25) 50.5%,rgba(0,0,0,0) 60%);pointer-events:none}
+  .rv-tapa{position:absolute;right:9%;top:9%;width:54%;margin:0;transform:rotate(5deg);z-index:2}
+  .rv-tapa img{display:block;width:100%;height:auto;border-radius:1px 3px 3px 1px;box-shadow:1px 1px 0 #f4f1ec,2px 2px 0 #e7e2da,3px 3px 0 #f4f1ec,4px 4px 0 #ddd7ce,5px 5px 0 #f2eee8,6px 6px 0 #d8d1c7,0 40px 50px -22px rgba(50,30,15,.6)}
+  .rv-tapa::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7%;background:linear-gradient(90deg,rgba(0,0,0,.22),rgba(255,255,255,.18) 40%,rgba(0,0,0,0));z-index:1;pointer-events:none}
+  .rv-tapa::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.18) 0%,rgba(255,255,255,0) 35%);pointer-events:none}
   @media (max-width:900px){.gb{grid-template-columns:1fr;gap:40px}.gb-mockup{height:420px;order:-1}.gb-lista{grid-template-columns:1fr}}
   .estilo{padding:80px 0}
   .estilo-in{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
@@ -176,6 +180,12 @@
   .lb-cerrado3d::after{content:"";position:absolute;inset:4% -2% -6% 4%;background:rgba(60,40,20,.35);filter:blur(14px);transform:translateZ(-1px);z-index:-1}
   /* --- Mockup fotográfico del libro --- */
   .libro-foto{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(60,40,20,.45)}
+  .libro-in:has(.libros-dos){grid-template-columns:1fr 1.25fr;gap:56px}
+  .libros-dos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .libros-dos figure{margin:0}
+  .libros-dos img{display:block;width:100%;height:auto;border-radius:6px}
+  .libros-dos figcaption{margin-top:10px;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:1.05rem;color:var(--tinta)}
+  @media (max-width:900px){.libro-in:has(.libros-dos){grid-template-columns:1fr}.libros-dos{order:-1}}
   .libro-foto img{display:block;width:100%;height:auto}
   @media (max-width:900px){.libro-foto{order:-1}}
   .reserva-nota{font-size:.85rem;line-height:1.6;color:var(--tinta-suave);margin:4px 0 0}
@@ -452,11 +462,12 @@
 <!-- GUÍA DE BIENVENIDA -->
 <section class="guia-bienvenida">
   <div class="envoltura gb">
-    <div class="gb-mockup">
-      <img class="gb-p1" src="img/guia-p05.jpg" alt="Página de la guía con combinaciones de colores que se fotografían bien juntos" loading="lazy">
-      <img class="gb-p2" src="img/guia-p07.jpg" alt="Página de la guía con ideas de vestuario para sesiones de otoño e invierno" loading="lazy">
-      <img class="gb-p3" src="img/guia-p11.jpg" alt="Página de la guía con fotos de cómo se ven otras clientas" loading="lazy">
-      <img class="gb-portada" src="img/guia-p01.jpg" alt="Portada de la guía: Bienvenida y tips para tu sesión, con una familia y su perro" loading="lazy">
+    <div class="gb-mockup gb-revista">
+      <div class="rv-abierta" aria-hidden="true">
+        <img src="img/guia-p05.jpg" alt="">
+        <img src="img/guia-p07.jpg" alt="">
+      </div>
+      <figure class="rv-tapa"><img src="img/guia-p01.jpg" alt="Portada de la guía de bienvenida: Bienvenida y tips para tu sesión, con una familia y su perro" loading="lazy"></figure>
     </div>
     <div>
       <span class="eyebrow">Al reservar recibes</span>
@@ -576,16 +587,20 @@
       <span class="eyebrow">Photobook Fine Art</span>
       <h2>Un libro <em>para volver a tus recuerdos</em></h2>
       <p>El Libro de familia es un <strong>photobook Fine Art de 30 × 30 cm</strong>, diseñado para reunir los momentos más especiales de tu sesión.</p>
-      <p>Tiene <strong>tapa y contratapa fotográficas</strong> y páginas impresas en <strong>papel mate</strong>. Su encuadernación <strong>layflat</strong> permite que el libro se abra completamente plano, sin curva en el centro, para disfrutar cada fotografía incluso a doble página.</p>
+      <p>Sus páginas van impresas en <strong>papel mate</strong>. Su encuadernación <strong>layflat</strong> permite que el libro se abra completamente plano, sin curva en el centro, para disfrutar cada fotografía incluso a doble página.</p>
       <ul class="impresion-datos">
         <li><b>30×30</b><span>centímetros</span></li>
         <li><b>Layflat</b><span>abre plano</span></li>
         <li><b>Mate</b><span>sin reflejos</span></li>
-        <li><b>Foto</b><span>tapa y contratapa</span></li>
+        <li><b>Foto o lino</b><span>en la tapa</span></li>
       </ul>
+      <p>Puedes elegirlo con <strong>tu foto favorita en la tapa</strong> o con <strong>tapa entera de lino</strong>, más clásica, que tiene un valor mayor.</p>
       <p class="libro-nota">Incluido en la colección Sesión con Libro de familia y en la opción con libro de la <a href="caballos.html">sesión con caballos</a>.</p>
     </div>
-    <figure class="libro-foto"><img src="img/libro-mockup.jpg" alt="Libro de familia de 30 × 30 cm con una foto de familia sentada en el pasto en la tapa, de pie sobre una mesa" loading="lazy" width="1254" height="1254"></figure>
+    <div class="libros-dos">
+      <figure><img src="img/libro-mockup.jpg" alt="Libro de familia de 30 × 30 cm con una foto de familia sentada en el pasto en la tapa" loading="lazy" width="1254" height="1254"><figcaption>Tapa con tu foto</figcaption></figure>
+      <figure><img src="img/fc-libro-lino.jpg" alt="Libro de familia con tapa entera de lino natural" loading="lazy" width="1254" height="1254"><figcaption>Tapa de lino</figcaption></figure>
+    </div>
   </div>
 </section>
 
