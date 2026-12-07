@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
 <meta property="og:title" content="Colecciones · Bernardita Aguirre Fotografía Fine Art">
-<meta property="og:description" content="Una sesión familiar Fine Art completa y tu colección de 10, 20 o 35 fotografías Fine Art. Desde $190.000.">
+<meta property="og:description" content="Una sesión familiar Fine Art completa y tu colección de 10, 20 o 35 fotografías con edición detallada. Desde $190.000.">
 <meta property="og:image" content="https://www.bernarditaaguirre.com/img/col-impresiones.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -273,6 +273,19 @@
   @media (max-width:980px){.cols-tarjetas .col.destacada{order:0}}
   @media (max-width:980px){.porque{grid-template-columns:1fr 1fr}}
   @media (max-width:820px){.gf-dos{grid-template-columns:1fr}.porque{grid-template-columns:1fr}}
+  #edicion .cuidados li{grid-template-columns:1fr}
+  /* Otras sesiones al final de la página */
+  .os-dos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .os-card{position:relative;display:block;aspect-ratio:4/3;border-radius:6px;overflow:hidden;color:#fff;text-decoration:none}
+  .os-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+  .os-card:hover img{transform:scale(1.04)}
+  .os-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(25,18,12,.45) 0%,rgba(25,18,12,0) 22%,rgba(25,18,12,0) 55%,rgba(25,18,12,.62) 100%)}
+  .os-txt{position:absolute;left:0;right:0;top:0;z-index:1;padding:28px 32px}
+  .os-eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#fbe6d0;margin-bottom:6px}
+  .os-txt h3{color:#fff;font-size:clamp(1.7rem,2.6vw,2.3rem);margin-bottom:6px}
+  .os-txt p{color:#f3ece4;font-size:.95rem}
+  .os-ver{position:absolute;left:32px;bottom:26px;z-index:1;display:inline-block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;border-bottom:1px solid rgba(255,255,255,.7);padding-bottom:3px}
+  @media (max-width:820px){.os-dos{grid-template-columns:1fr}.os-txt{padding:22px 22px}}
 </style>
 </head>
 <body>
@@ -354,8 +367,7 @@
 <section id="colecciones" class="sec-colecciones">
   <div class="envoltura">
     <div class="intro">
-      <span class="eyebrow">La sesión</span>
-      <h2>Una sola sesión, <em>siempre completa</em></h2>
+      <h2>Tu <em>sesión</em></h2>
       <p>Todas las familias viven la misma experiencia: la misma preparación, el mismo tiempo, la misma dedicación y el mismo cuidado en cada detalle. <strong>La sesión es siempre la mejor que puedo hacer</strong>, sin importar cuántas fotografías elijas después.</p>
     </div>
 
@@ -369,7 +381,7 @@
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="12" height="16" rx="1"/><path d="M9 8h6M9 11h6M9 14h4"/></svg><span><strong>Asesoría previa</strong> y guía de bienvenida</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span><strong>Alrededor de una hora</strong> de sesión, en exteriores de Santiago o en mi estudio en Lo Barnechea</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1"/><path d="M4 16l5-5 4 4 2-2 5 5"/><circle cx="15.5" cy="9" r="1.3"/></svg><span><strong>Galería privada</strong> con alrededor de 120 fotografías con ajustes de luz y color, para ver y descargar en baja resolución</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>10 fotografías Fine Art</strong> terminadas, en alta resolución</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>10 fotografías con edición detallada</strong>, en alta resolución</span></li>
         </ul>
         <p class="col-nota">¿Vienen abuelos, tíos y primos? Mira la sesión <a href="familia-completa.html">Toda la familia</a>.</p>
         <a class="col-boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20familiar" target="_blank" rel="noopener">Reservar mi sesión</a>
@@ -378,8 +390,8 @@
 
     <div class="gf">
       <div class="intro">
-        <span class="eyebrow">Primero vivimos la experiencia</span>
-        <h2>Después eliges <em>cómo conservarla</em></h2>
+        <span class="eyebrow">Qué recibes</span>
+        <h2>Tu galería <em>y tus fotografías terminadas</em></h2>
       </div>
       <div class="gf-dos">
         <div class="gf-caja">
@@ -389,29 +401,29 @@
         </div>
         <div class="gf-caja gf-fa">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg>
-          <h3>Tus fotografías Fine Art</h3>
+          <h3>Tus fotografías con edición detallada</h3>
           <p>Las que eliges para conservar. Cada una recibe una <a href="#edicion">edición individual y detallada</a> de la luz, el color, la piel y los pequeños detalles. Te las entrego en <strong>alta resolución</strong>, listas para imprimir.</p>
         </div>
       </div>
-      <p class="gf-frase">La galería te permite revivir tu sesión. Las fotografías Fine Art son las que imprimes, enmarcas y guardas para siempre.</p>
+      <p class="gf-frase">La galería te permite revivir tu sesión. Las fotografías con edición detallada son las que imprimes, enmarcas y guardas para siempre.</p>
     </div>
 
     <div class="intro" style="margin-top:96px">
       <span class="eyebrow">Colecciones</span>
-      <h2>Elige tu colección <em>Fine Art</em></h2>
-      <p>Tú decides cuántos recuerdos quieres convertir en fotografías Fine Art. Lo eliges después de ver tu galería.</p>
+      <h2>Elige tu <em>colección</em></h2>
+      <p>Después de ver tu galería eliges cuántas fotografías quieres recibir con edición detallada, en alta resolución y listas para imprimir.</p>
     </div>
 
     <div class="cols cols-tarjetas">
       <article class="col">
         <figure class="col-foto"><img src="img/col-sesion.jpg" alt="Pareja embarazada sentada en una roca entre pastos dorados junto a su pastor alemán" loading="lazy"></figure>
         <div class="col-cuerpo">
-          <h3 class="ct-nombre">Fine Art 10</h3>
-          <p class="ct-frase">Lo esencial de tu sesión, terminado en Fine Art.</p>
+          <h3 class="ct-nombre">Colección 10</h3>
+          <p class="ct-frase">Lo esencial de tu sesión, terminado con edición detallada.</p>
           <p class="ct-precio"><b>$190.000</b><span>Saldo de $95.000 al elegir tus fotos</span></p>
           <ul class="ct-lista">
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Sesión completa y galería de alrededor de 120 fotos</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>10 fotografías Fine Art</strong> en alta resolución</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>10 fotografías con edición detallada</strong>, en alta resolución</span></li>
           </ul>
         </div>
       </article>
@@ -419,12 +431,12 @@
       <article class="col">
         <figure class="col-foto"><img src="img/col-impresiones.jpg" alt="Mamá sentada en el pasto bajo los árboles con sus dos hijas" loading="lazy"></figure>
         <div class="col-cuerpo">
-          <h3 class="ct-nombre">Fine Art 20</h3>
+          <h3 class="ct-nombre">Colección 20</h3>
           <p class="ct-frase">Más momentos y dos recuerdos impresos.</p>
           <p class="ct-precio"><b>$280.000</b><span>Saldo de $185.000 al elegir tus fotos</span></p>
           <ul class="ct-lista">
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Sesión completa y galería de alrededor de 120 fotos</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>20 fotografías Fine Art</strong> en alta resolución</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>20 fotografías con edición detallada</strong>, en alta resolución</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="13" height="12"/><rect x="6.5" y="10.5" width="8" height="7"/><path d="M7 5h13v12"/></svg><span><strong>2 impresiones Fine Art</strong> de 20 × 30 cm</span></li>
           </ul>
         </div>
@@ -433,12 +445,12 @@
       <article class="col destacada">
         <figure class="col-foto"><img src="img/inicio-familia-arbol.jpg" alt="Familia sentada bajo un árbol" loading="lazy"><span class="col-sello">La más completa</span></figure>
         <div class="col-cuerpo">
-          <h3 class="ct-nombre">Fine Art 35</h3>
+          <h3 class="ct-nombre">Colección 35</h3>
           <p class="ct-frase">La historia completa de tu sesión.</p>
           <p class="ct-precio"><b>$380.000</b><span>Saldo de $285.000 al elegir tus fotos</span></p>
           <ul class="ct-lista">
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Sesión completa y galería de alrededor de 120 fotos</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>35 fotografías Fine Art</strong> en alta resolución</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg><span><strong>35 fotografías con edición detallada</strong>, en alta resolución</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="13" height="12"/><rect x="6.5" y="10.5" width="8" height="7"/><path d="M7 5h13v12"/></svg><span><strong>2 impresiones Fine Art</strong> de 30 × 40 cm</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2.5-1.5-5.5-1.5-8.5-1v12c3-.5 6-.5 8.5 1 2.5-1.5 5.5-1.5 8.5-1V6c-3-.5-6-.5-8.5 1zM12 7v12"/></svg><span>Opción de <a href="#photobook">photobook</a> desde $140.000</span></li>
           </ul>
@@ -448,7 +460,7 @@
     </div>
 
     <div class="pago">
-      <p><strong>Cómo se paga:</strong> reservas tu fecha con <strong>$95.000</strong>. Después de la sesión recibes tu galería y tienes <strong>una semana</strong> para elegir tu colección; el saldo lo pagas al elegir. Si no recibo tu selección, te escribo para recordártelo, y si pasa más tiempo, la colección queda en Fine Art 10.</p>
+      <p><strong>Cómo se paga:</strong> reservas tu fecha con <strong>$95.000</strong>. Después de la sesión recibes tu galería y tienes <strong>una semana</strong> para elegir tu colección; el saldo lo pagas al elegir. Si no recibo tu selección, te escribo para recordártelo, y si pasa más tiempo, la colección queda en la Colección 10.</p>
       <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20familiar" target="_blank" rel="noopener">Reservar mi sesión</a>
     </div>
 
@@ -464,7 +476,7 @@
       </div>
       <div class="extra">
         <h3>Cada foto vale menos</h3>
-        <p>Con 10, cada fotografía Fine Art vale $19.000; con 20, $14.000; con 35, menos de $11.000. Además, las de 20 y 35 incluyen impresiones.</p>
+        <p>Con 10, cada fotografía con edición detallada vale $19.000; con 20, $14.000; con 35, menos de $11.000. Además, las de 20 y 35 incluyen impresiones.</p>
       </div>
       <div class="extra">
         <h3>Alcanzan para un libro</h3>
@@ -475,16 +487,16 @@
     <h3 class="extras-titulo">¿Quieres agregar algo?</h3>
     <div class="extras">
       <div class="extra">
-        <h3>Fotografías Fine Art adicionales</h3>
-        <p>Puedes sumar fotografías a cualquier colección por <b>$10.000 cada una</b>, en alta resolución y listas para imprimir.</p>
+        <h3>Fotografías adicionales</h3>
+        <p>Puedes sumar fotografías con edición detallada a cualquier colección por <b>$10.000 cada una</b>, en alta resolución y listas para imprimir.</p>
       </div>
       <div class="extra">
         <h3>Impresiones</h3>
-        <p>Impresiones en papel Fine Art de algodón <b>desde $10.000</b>. Se imprimen solo fotografías Fine Art en alta resolución.</p>
+        <p>Impresiones en papel Fine Art de algodón <b>desde $10.000</b>. Se imprimen solo fotografías con edición detallada, en alta resolución.</p>
       </div>
       <div class="extra">
         <h3>Photobook</h3>
-        <p>Con la colección Fine Art 35 puedes sumar un <a href="#photobook">photobook de 30 × 30 cm</a> <b>desde $140.000</b>, con tapa de foto o de lino.</p>
+        <p>Con la Colección 35 puedes sumar un <a href="#photobook">photobook de 30 × 30 cm</a> <b>desde $140.000</b>, con tapa de foto o de lino.</p>
       </div>
     </div>
   </div>
@@ -522,11 +534,11 @@
         </li>
         <li>
           <h3>Recibes tu galería y eliges</h3>
-          <p>Recibes una galería privada con alrededor de 120 fotografías con ajustes de luz y color. Tienes una semana para marcar tus favoritas y elegir tu colección: 10, 20 o 35 fotografías Fine Art. Al elegir, pagas el saldo.</p>
+          <p>Recibes una galería privada con alrededor de 120 fotografías con ajustes de luz y color. Tienes una semana para marcar tus favoritas y elegir tu colección: 10, 20 o 35 fotografías con edición detallada. Al elegir, pagas el saldo.</p>
           <span class="plazo">Dentro de una semana</span>
         </li>
         <li>
-          <h3>Recibes tus fotografías Fine Art</h3>
+          <h3>Recibes tus fotografías</h3>
           <p>Trabajo cada imagen que elegiste individualmente, cuidando la piel, los colores, la luz y los pequeños detalles. Las recibes en alta resolución, listas para imprimir, junto con tus impresiones si tu colección las incluye.</p>
           <span class="plazo">Una semana después de elegir</span>
         </li>
@@ -568,8 +580,7 @@
 <section class="testimonios" style="background:var(--papel)">
   <div class="envoltura">
     <div class="intro">
-      <span class="eyebrow">Mensajes que me mandan mis clientas</span>
-      <h2>Lo que sienten <em>al ver sus fotos</em></h2>
+      <h2>Mensajes que me mandan <em>mis familias</em></h2>
     </div>
     <div class="citas">
       <figure>
@@ -609,27 +620,15 @@
       <span class="eyebrow">El cuidado detrás de cada fotografía</span>
       <h2>Fotografías cuidadas <em>hasta el último detalle</em></h2>
       <p>Todas las fotografías de tu galería reciben una edición de luz y color, manteniendo mi estilo natural.</p>
-      <p>Las que eliges como <strong>fotografías Fine Art</strong> reciben una edición individual mucho más detallada. Dedico tiempo a cuidar la piel sin perder su textura, armonizar los colores, trabajar la luz y eliminar pequeños elementos que puedan distraer.</p>
+      <p>Las que eliges para tu colección reciben una <strong>edición individual mucho más detallada</strong>. Dedico tiempo a cuidar la piel sin perder su textura, armonizar los colores, trabajar la luz y eliminar pequeños elementos que puedan distraer.</p>
       <p>El objetivo no es transformar a las personas ni cambiar cómo se ven. Es cuidar cada detalle para conseguir fotografías naturales, armónicas y con un acabado impecable. Estas imágenes se entregan en alta resolución, listas para imprimir y conservar.</p>
     </div>
     <ul class="cuidados">
-      <li><span>i.</span><div><b>Piel natural</b><p>Cuido la piel respetando su textura, expresión y características naturales.</p></div></li>
-      <li><span>ii.</span><div><b>Colores cuidados</b><p>Trabajo los tonos y matices para conseguir una imagen armónica y coherente.</p></div></li>
-      <li><span>iii.</span><div><b>Luz y profundidad</b><p>Refino la luz para destacar a las personas y dar equilibrio a la composición.</p></div></li>
-      <li><span>iv.</span><div><b>Detalles sin distracciones</b><p>Retiro pequeños elementos que puedan quitar protagonismo a la imagen.</p></div></li>
+      <li><div><b>Piel natural</b><p>Cuido la piel respetando su textura, expresión y características naturales.</p></div></li>
+      <li><div><b>Colores cuidados</b><p>Trabajo los tonos y matices para conseguir una imagen armónica y coherente.</p></div></li>
+      <li><div><b>Luz y profundidad</b><p>Refino la luz para destacar a las personas y dar equilibrio a la composición.</p></div></li>
+      <li><div><b>Detalles sin distracciones</b><p>Retiro pequeños elementos que puedan quitar protagonismo a la imagen.</p></div></li>
     </ul>
-  </div>
-</section>
-
-<!-- SESIÓN CON CABALLOS -->
-<section class="pausa pausa-ref pausa-clara">
-  <img src="img/pausa-caballos.jpg" alt="Joven con vestido rojo y sombrero sonriendo junto a un caballo que pasta en un campo dorado al atardecer" loading="lazy" width="2400" height="1663">
-  <div class="pausa-texto">
-    <p class="pr-eyebrow">Una experiencia especial</p>
-    <p class="pr-titulo">Sesión con caballos</p>
-    <p class="pr-script">una tarde de campo en Lo Barnechea</p>
-    <p class="pr-sub">Una experiencia única en Chile · con o sin photobook · solo 2 sesiones al mes</p>
-    <a class="boton pr-boton" href="caballos.html">Conocer la sesión</a>
   </div>
 </section>
 
@@ -642,11 +641,10 @@
       <span class="etiqueta-papel">Papel de algodón · 300 g · mate</span>
     </div>
     <div>
-      <span class="eyebrow">Impresiones Fine Art</span>
-      <h2>Fotografías para tocar, <em>no solo para mirar</em></h2>
+      <h2>Impresiones <em>Fine Art</em></h2>
       <p>Una fotografía merece algo más que quedarse en una pantalla.</p>
       <p>Mis impresiones se realizan en <strong>papel 100% de algodón de 300 gramos</strong>, con <strong>acabado mate y sin reflejos</strong>. Su textura, profundidad de color y calidad están pensadas para dar a cada imagen una presentación especial y conservarla durante muchos años.</p>
-      <p>Las colecciones Fine Art 20 y 35 incluyen 2 impresiones. Si quieres más, las impresiones parten <strong>desde $10.000</strong>.</p>
+      <p>Las colecciones 20 y 35 incluyen 2 impresiones. Si quieres más, las impresiones parten <strong>desde $10.000</strong>.</p>
       <ul class="impresion-datos">
         <li><b>100%</b><span>algodón</span></li>
         <li><b>300 g</b><span>papel grueso</span></li>
@@ -672,7 +670,7 @@
         <li><b>Foto o lino</b><span>en la tapa</span></li>
       </ul>
       <p>Puedes elegirlo con <strong>tu foto favorita en la tapa</strong> o con <strong>tapa entera de lino</strong>, más clásica, que tiene un valor mayor.</p>
-      <p class="libro-nota">Disponible con la colección <strong>Fine Art 35, desde $140.000</strong>, porque se arma con tus fotografías Fine Art en alta resolución. También en la opción con libro de la <a href="caballos.html">sesión con caballos</a>.</p>
+      <p class="libro-nota">Disponible con la <strong>Colección 35, desde $140.000</strong>, porque se arma con tus fotografías con edición detallada, en alta resolución. También en la opción con libro de la <a href="caballos.html">sesión con caballos</a>.</p>
     </div>
     <div class="libros-dos">
       <figure><img src="img/libro-mockup.jpg" alt="Libro de familia de 30 × 30 cm con una foto de familia sentada en el pasto en la tapa" loading="lazy" width="1254" height="1254"><figcaption>Tapa con tu foto</figcaption></figure>
@@ -736,17 +734,17 @@
     <details><summary>¿Cuánto dura la sesión?</summary>
       <p>Alrededor de una hora, porque los niños (¡y a veces aún más los adultos!) se cansan. Yo me aseguro de tener todas las fotos que necesitamos en ese tiempo. La sesión es la misma, elijas la colección que elijas.</p></details>
 
-    <details><summary>¿Cuál es la diferencia entre la galería y las fotografías Fine Art?</summary>
-      <p>La galería tiene alrededor de 120 fotografías con ajustes de luz y color, en baja resolución, para mirarlas y compartirlas. Las fotografías Fine Art son las que eliges: cada una recibe una edición individual y detallada, y te las entrego en alta resolución, listas para imprimir.</p></details>
+    <details><summary>¿Cuál es la diferencia entre la galería y las fotografías con edición detallada?</summary>
+      <p>La galería tiene alrededor de 120 fotografías con ajustes de luz y color, en baja resolución, para mirarlas y compartirlas. Las fotografías con edición detallada son las que eliges: cada una recibe una edición individual y detallada, y te las entrego en alta resolución, listas para imprimir.</p></details>
 
     <details><summary>¿Puedo imprimir las fotos de la galería?</summary>
-      <p>No. Están en baja resolución (1048 px), pensadas para el celular, el computador y las redes. Para imprimir, enmarcar o armar un photobook se usan solo las fotografías Fine Art en alta resolución.</p></details>
+      <p>No. Están en baja resolución (1048 px), pensadas para el celular, el computador y las redes. Para imprimir, enmarcar o armar un photobook se usan solo las fotografías con edición detallada, en alta resolución.</p></details>
 
     <details><summary>¿Cuándo elijo mi colección y cuándo pago?</summary>
-      <p>Reservas con $95.000. Después de ver tu galería tienes una semana para elegir tu colección: 10, 20 o 35 fotografías Fine Art. El saldo lo pagas al elegir, y ahí empiezo la edición.</p></details>
+      <p>Reservas con $95.000. Después de ver tu galería tienes una semana para elegir tu colección: 10, 20 o 35 fotografías con edición detallada. El saldo lo pagas al elegir, y ahí empiezo la edición.</p></details>
 
     <details><summary>¿Qué colección me conviene?</summary>
-      <p>Si quieres lo esencial, Fine Art 10 es perfecta. Si quieres más momentos y tenerlos también en papel, Fine Art 20 incluye 2 impresiones. Y si quieres guardar la historia completa o hacer un photobook, Fine Art 35 es la mejor opción. Si tienes dudas, escríbeme y lo vemos juntos.</p></details>
+      <p>Si quieres lo esencial, la Colección 10 es perfecta. Si quieres más momentos y tenerlos también en papel, la Colección 20 incluye 2 impresiones. Y si quieres guardar la historia completa o hacer un photobook, la Colección 35 es la mejor opción. Si tienes dudas, escríbeme y lo vemos juntos.</p></details>
 
     <details><summary>¿Cuántas personas pueden participar?</summary>
       <p>Hasta 6 personas de una misma familia. Si vienen abuelos, tíos y primos, revisa la sesión <a href="familia-completa.html">Toda la familia</a>.</p></details>
@@ -761,7 +759,37 @@
       <p>¡Por supuesto! Las mascotas son parte de la familia y son bienvenidas.</p></details>
 
     <details><summary>¿Puedo agregar más fotografías o impresiones?</summary>
-      <p>Sí. Puedes sumar fotografías Fine Art por $10.000 cada una, e impresiones desde $10.000.</p></details>
+      <p>Sí. Puedes sumar fotografías con edición detallada por $10.000 cada una, e impresiones desde $10.000.</p></details>
+  </div>
+</section>
+
+<!-- OTRAS SESIONES -->
+<section class="otras-ses">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Otras sesiones</span>
+      <h2>¿Buscas algo <em>distinto?</em></h2>
+    </div>
+    <div class="os-dos">
+      <a class="os-card" href="caballos.html">
+        <img src="img/pausa-caballos.jpg" alt="Joven con vestido rojo y sombrero junto a un caballo en un campo dorado al atardecer" loading="lazy" style="object-position:40% center">
+        <div class="os-txt">
+          <p class="os-eyebrow">Una experiencia única en Chile</p>
+          <h3>Sesión con caballos</h3>
+          <p>Una tarde de campo en Lo Barnechea · solo 2 sesiones al mes</p>
+        </div>
+        <span class="os-ver">Conocer la sesión →</span>
+      </a>
+      <a class="os-card" href="familia-completa.html">
+        <img src="img/fc-portada-abuela.jpg" alt="Abuela con sus hijos y nietos pequeños sentados en un pastizal dorado" loading="lazy" style="object-position:center 75%">
+        <div class="os-txt">
+          <p class="os-eyebrow">Para grupos grandes</p>
+          <h3>Toda la familia</h3>
+          <p>Abuelos, hijos, nietos, primos y padrinos, en una misma sesión</p>
+        </div>
+        <span class="os-ver">Conocer la sesión →</span>
+      </a>
+    </div>
   </div>
 </section>
 
