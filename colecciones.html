@@ -266,9 +266,6 @@
   .gf-caja p strong{color:var(--tinta)}
   .gf-fa{border-color:rgba(147,70,47,.45)}
   .gf-frase{max-width:720px;margin:34px auto 0;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:1.25rem;line-height:1.5;color:var(--tinta)}
-  .pago{max-width:820px;margin:40px auto 0;text-align:center}
-  .pago p{color:var(--tinta-suave);margin-bottom:20px}
-  .pago p strong{color:var(--tinta)}
   .porque{grid-template-columns:repeat(4,1fr)}
   @media (max-width:980px){.cols-tarjetas .col.destacada{order:0}}
   @media (max-width:980px){.porque{grid-template-columns:1fr 1fr}}
@@ -294,6 +291,22 @@
   @keyframes cinta{to{transform:translateX(-50%)}}
   @media (max-width:720px){.cinta-pista img{height:200px}.cinta-pista{animation-duration:50s}}
   @media (prefers-reduced-motion:reduce){.cinta{overflow-x:auto}.cinta-pista{animation:none}}
+  /* Cómo se paga */
+  .pago{max-width:1060px;margin:56px auto 0;background:#fbf8f3;border:1px solid var(--linea);border-radius:16px;padding:44px 48px;text-align:left}
+  .pago-titulo{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(1.6rem,2.4vw,2rem);text-align:center;margin-bottom:30px}
+  .pago-titulo em{color:var(--acento)}
+  .pago-pasos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:26px}
+  .pago-pasos span{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--acento);color:var(--acento);font-family:"Playfair Display",serif;margin-bottom:12px}
+  .pago-pasos h4{font-family:"Playfair Display",serif;font-weight:400;font-size:1.2rem;margin-bottom:6px}
+  .pago-pasos p{font-size:.88rem;line-height:1.55;color:var(--tinta-suave)}
+  .pago-pasos strong{color:var(--tinta)}
+  .pago-claves{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:22px}
+  .pago-claves p{background:#efe7dc;border-radius:12px;padding:16px 20px;font-size:.92rem;line-height:1.55;color:var(--tinta-suave)}
+  .pago-claves strong{color:var(--tinta)}
+  .pago-cierre{text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:1.08rem;color:var(--tinta);margin-bottom:22px}
+  .pago .boton{display:table;margin:0 auto}
+  @media (max-width:900px){.pago{padding:32px 22px}.pago-pasos{grid-template-columns:1fr 1fr}.pago-claves{grid-template-columns:1fr}}
+  @media (max-width:560px){.pago-pasos{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -473,7 +486,18 @@
     </div>
 
     <div class="pago">
-      <p><strong>Cómo se paga:</strong> reservas tu fecha con <strong>$95.000</strong>. Después de la sesión recibes tu galería y tienes <strong>una semana</strong> para elegir tu colección; el saldo lo pagas al elegir. Si no recibo tu selección, te escribo para recordártelo, y si pasa más tiempo, la colección queda en la Colección 10.</p>
+      <h3 class="pago-titulo">¿Cómo reservo y cómo <em>funciona el pago?</em></h3>
+      <ol class="pago-pasos">
+        <li><span>1</span><h4>Reserva tu fecha</h4><p>Para reservar tu sesión realizas un abono de <strong>$95.000</strong>. El saldo se paga después de la sesión, una vez que hayas elegido tu colección.</p></li>
+        <li><span>2</span><h4>Recibe tu galería</h4><p>Después de la sesión recibes una galería privada con una selección amplia de fotografías, todas con ajustes de luz y color. Puedes verlas y descargarlas en baja resolución para compartirlas y conservarlas como recuerdo de ese día.</p></li>
+        <li><span>3</span><h4>Elige tus favoritas</h4><p>Tienes una semana para revisar tu galería y elegir tu colección: 10, 20 o 35 fotografías. ¡Es muy fácil! Marcas con un corazón tus favoritas en la galería y se genera una lista que yo puedo revisar.</p></li>
+        <li><span>4</span><h4>Confirma tu colección</h4><p>Me avisas cuántas fotografías elegiste y te indico el saldo pendiente según tu colección. Una vez confirmado el pago, comienzo la edición individual de tus fotografías.</p></li>
+      </ol>
+      <div class="pago-claves">
+        <p><strong>Los $95.000 son un abono al valor total de tu colección</strong>, no un costo adicional. Por ejemplo, si eliges la Colección 20 ($280.000), al elegir pagas $185.000.</p>
+        <p><strong>La semana es el plazo para elegir tu colección</strong>, no el plazo de entrega. Tus fotografías terminadas las recibes alrededor de una semana después de confirmar el pago.</p>
+      </div>
+      <p class="pago-cierre">Así puedes disfrutar primero de todas tus imágenes y decidir con tranquilidad cuáles quieres conservar en su versión final.</p>
       <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20familiar" target="_blank" rel="noopener">Reservar mi sesión</a>
     </div>
 
@@ -719,7 +743,7 @@
       <span class="eyebrow">Reserva tu sesión</span>
       <h2>Próximas fechas libres</h2>
       <div class="agenda-fechas compacta"></div>
-      <p class="reserva-nota">Para reservar tu fecha abonas <strong>$95.000</strong>. El saldo lo pagas cuando eliges tus fotografías, según tu colección. Si necesitas cambiar la fecha por algún imprevisto, conversemos y buscamos una nueva alternativa.</p>
+      <p class="reserva-nota">Para reservar tu fecha abonas <strong>$95.000</strong>, que se descuentan del valor total de tu colección. El saldo lo pagas cuando eliges tus fotografías. Si necesitas cambiar la fecha por algún imprevisto, conversemos y buscamos una nueva alternativa.</p>
       <a class="boton claro" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20de%20las%20fechas%20disponibles" target="_blank" rel="noopener">Reservar mi fecha</a>
     </div>
     <div class="caja oscura" id="regalo">
@@ -754,7 +778,7 @@
       <p>No. Están en baja resolución (1048 px), pensadas para el celular, el computador y las redes. Para imprimir, enmarcar o armar un photobook se usan solo las fotografías con edición detallada, en alta resolución.</p></details>
 
     <details><summary>¿Cuándo elijo mi colección y cuándo pago?</summary>
-      <p>Reservas con $95.000. Después de ver tu galería tienes una semana para elegir tu colección: 10, 20 o 35 fotografías con edición detallada. El saldo lo pagas al elegir, y ahí empiezo la edición.</p></details>
+      <p>Reservas con un abono de $95.000, que se descuenta del valor total, no es un costo adicional. Después de la sesión tienes una semana para elegir tu colección: 10, 20 o 35 fotografías con edición detallada. Al elegir pagas el saldo, y ahí comienzo la edición. Tus fotografías terminadas las recibes alrededor de una semana después.</p></details>
 
     <details><summary>¿Qué colección me conviene?</summary>
       <p>Si quieres lo esencial, la Colección 10 es perfecta. Si quieres más momentos y tenerlos también en papel, la Colección 20 incluye 2 impresiones. Y si quieres guardar la historia completa o hacer un photobook, la Colección 35 es la mejor opción. Si tienes dudas, escríbeme y lo vemos juntos.</p></details>
