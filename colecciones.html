@@ -286,6 +286,14 @@
   .os-txt p{color:#f3ece4;font-size:.95rem}
   .os-ver{position:absolute;left:32px;bottom:26px;z-index:1;display:inline-block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;border-bottom:1px solid rgba(255,255,255,.7);padding-bottom:3px}
   @media (max-width:820px){.os-dos{grid-template-columns:1fr}.os-txt{padding:22px 22px}}
+  /* Galería en movimiento continuo antes de "Tu sesión" */
+  .cinta{overflow:hidden;padding:72px 0 0;background:var(--lino)}
+  .cinta-pista{display:flex;gap:10px;padding-right:10px;width:max-content;animation:cinta 70s linear infinite}
+  .cinta-pista img{height:300px;width:auto;display:block;border-radius:3px}
+  .cinta:hover .cinta-pista{animation-play-state:paused}
+  @keyframes cinta{to{transform:translateX(-50%)}}
+  @media (max-width:720px){.cinta-pista img{height:200px}.cinta-pista{animation-duration:50s}}
+  @media (prefers-reduced-motion:reduce){.cinta{overflow-x:auto}.cinta-pista{animation:none}}
 </style>
 </head>
 <body>
@@ -362,6 +370,11 @@
     </ul>
   </div>
 </section>
+
+<!-- GALERÍA EN MOVIMIENTO -->
+<div class="cinta" aria-label="Fotografías de sesiones familiares">
+  <div class="cinta-pista"><img src="img/g-flores.jpg" alt="Dos hermanas con ramos de flores silvestres" loading="lazy"><img src="img/g-hojas-mama.jpg" alt="Mamá e hija riendo entre hojas de otoño al atardecer" loading="lazy"><img src="img/g-hermanos.jpg" alt="Dos hermanos pequeños sentados bajo los árboles" loading="lazy"><img src="img/g-perro.jpg" alt="Niña con su perro blanco en el pasto" loading="lazy"><img src="img/g-mama.jpg" alt="Mamá con su hija en brazos en un campo dorado" loading="lazy"><img src="img/gc-familia.jpg" alt="Papás con su hijo sentados en el pasto" loading="lazy"><img src="img/entrega-risas.jpg" alt="Tres hermanas riendo juntas" loading="lazy"><img src="img/g-ninos.jpg" alt="Cuatro hermanos sentados en el pasto con su perro" loading="lazy"><img src="img/g-hojas.jpg" alt="Tres hermanos sentados entre hojas de otoño" loading="lazy"><img src="img/g-estudio.jpg" alt="Mamá con sus dos hijas en el estudio" loading="lazy"><img src="img/g-flores.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/g-hojas-mama.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/g-hermanos.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/g-perro.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/g-mama.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/gc-familia.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/entrega-risas.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/g-ninos.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/g-hojas.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/g-estudio.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+</div>
 
 <!-- COLECCIONES -->
 <section id="colecciones" class="sec-colecciones">
