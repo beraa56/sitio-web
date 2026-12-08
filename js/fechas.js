@@ -6,11 +6,17 @@
    "lugar": "Santiago" o el nombre del otro lugar.
    Para la sesión con caballos usa lugar: "Caballos"
    (esas fechas solo aparecen en la página de caballos).
+   Para mostrar una fecha tachada (ya reservada) agrega: ocupada: true
    Las fechas que ya pasaron se ocultan solas.
    ========================================================= */
 window.FECHAS_DISPONIBLES = [
   { fecha: "2026-12-10", hora: "6 PM", lugar: "Santiago" },
-  { fecha: "2026-12-16", hora: "6 PM", lugar: "Santiago" },
+  { fecha: "2026-12-16", hora: "6 PM", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-18", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-19", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-20", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-21", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-22", lugar: "Santiago", ocupada: true },
   { fecha: "2026-12-27", hora: "6 PM", lugar: "Santiago" },
   { fecha: "2027-01-27", hora: "6:30 PM", lugar: "Las Brisas de Santo Domingo" },
   { fecha: "2027-01-29", hora: "6:30 PM", lugar: "Las Brisas de Santo Domingo" },

@@ -40,7 +40,7 @@
     contenedores.forEach(function(cont){
       var solo=cont.getAttribute('data-lugar');
       var lista=solo?todas.filter(function(x){return x.lugar===solo;}):todas.filter(function(x){return x.lugar!=='Caballos';});
-      if(!lista.length){
+      if(!lista.filter(function(x){return !x.ocupada;}).length && !lista.length){
         cont.innerHTML='<p class="agenda-vacia">Escríbeme y te cuento las fechas libres de este mes.</p>';
         var t=cont.closest('.agenda'); if(t){var q=t.querySelector('.agenda-txt p'); if(q) q.textContent='Trabajo con pocas familias al mes, así que conviene reservar con tiempo.';}
         return;
@@ -50,7 +50,7 @@
       orden.sort(function(a,b){return (a==='Santiago'?-1:0)-(b==='Santiago'?-1:0);});
       cont.innerHTML=orden.map(function(l){
         var chips=grupos[l].map(function(x){
-          return '<span class="fecha"><small>'+dias[x.d.getDay()]+'</small><b>'+x.d.getDate()+'</b><small>'+meses[x.d.getMonth()]+'</small>'+(x.hora?'<em>'+esc(x.hora)+'</em>':'')+'</span>';
+          return '<span class="fecha'+(x.ocupada?' ocupada':'')+'"'+(x.ocupada?' title="Reservada"':'')+'><small>'+dias[x.d.getDay()]+'</small><b>'+x.d.getDate()+'</b><small>'+meses[x.d.getMonth()]+'</small>'+(x.ocupada?'<em>Reservada</em>':(x.hora?'<em>'+esc(x.hora)+'</em>':''))+'</span>';
         }).join('');
         var titulo=solo?'':'<p class="lugar">'+esc(l)+(l==='Santiago'?'':' <span class="lugar-nota">· fuera de Santiago</span>')+'</p>';
         return '<div class="agenda-grupo">'+titulo+'<div class="agenda-chips">'+chips+'</div></div>';
@@ -61,7 +61,7 @@
   function respaldo(){
     dibujar((window.FECHAS_DISPONIBLES||[]).map(function(x){
       if(typeof x==='string') x={fecha:x};
-      return {d:leerFecha(x.fecha),hora:x.hora||'',lugar:x.lugar||'Santiago'};
+      return {d:leerFecha(x.fecha),hora:x.hora||'',lugar:x.lugar||'Santiago',ocupada:!!x.ocupada};
     }));
   }
 
@@ -76,10 +76,10 @@
       if(/^\s*</.test(txt)) throw 0;               /* respuesta HTML = planilla no publicada */
       var filas=leerCSV(txt); if(filas.length<2) throw 0;
       var cab=filas[0].map(function(h){return h.trim().toLowerCase();});
-      var iF=cab.indexOf('fecha'),iH=cab.indexOf('hora'),iL=cab.indexOf('lugar');
+      var iF=cab.indexOf('fecha'),iH=cab.indexOf('hora'),iL=cab.indexOf('lugar'),iE=cab.indexOf('estado');
       if(iF<0) throw 0;
       var datos=filas.slice(1).map(function(f){
-        return {d:leerFecha(f[iF]),hora:iH>=0?(f[iH]||'').trim():'',lugar:iL>=0&&(f[iL]||'').trim()?f[iL].trim():'Santiago'};
+        return {d:leerFecha(f[iF]),hora:iH>=0?(f[iH]||'').trim():'',lugar:iL>=0&&(f[iL]||'').trim()?f[iL].trim():'Santiago',ocupada:iE>=0&&/ocupad|reservad/i.test(f[iE]||'')};
       }).filter(function(x){return x.d;});
       dibujar(datos);
     })
