@@ -313,6 +313,20 @@
   .cols-tarjetas .ct-nombre{margin-bottom:12px}
   .impresos-nota{max-width:900px;margin:30px auto 0;text-align:center;font-size:.95rem;color:var(--tinta-suave)}
   .impresos-nota strong{color:var(--tinta)}
+  /* Antes y después */
+  #edicion .envoltura.edicion{row-gap:0}
+  #edicion .edicion p{margin-bottom:14px}
+  .ba-fila{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;width:100%}
+  .ba-comp{position:relative;margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:6px;user-select:none;touch-action:pan-y;background:#e9e2d8}
+  .ba-comp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .ba-despues{clip-path:inset(0 0 0 var(--pos))}
+  .ba-linea{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.35);pointer-events:none}
+  .ba-linea::after{content:"↔";position:absolute;top:50%;left:50%;width:40px;height:40px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;color:var(--tinta);display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  .ba-comp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+  .ba-et{position:absolute;top:12px;padding:4px 10px;background:rgba(30,27,25,.55);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;pointer-events:none;border-radius:3px}
+  .ba-et-a{left:12px}.ba-et-d{right:12px}
+  .ba-nota{grid-column:1 / -1;text-align:center;margin-top:14px;font-size:.88rem;color:var(--tinta-suave);font-style:italic;width:100%}
+  @media (max-width:820px){.ba-fila{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}}
 </style>
 </head>
 <body>
@@ -434,7 +448,7 @@
         <div class="gf-caja gf-fa">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg>
           <h3>Tus fotografías con edición Fine Art</h3>
-          <p>Las que eliges para conservar. Cada una recibe una <a href="#edicion">edición Fine Art individual</a> de la luz, el color, la piel y los pequeños detalles. Te las entrego en <strong>alta resolución</strong>, listas para imprimir.</p>
+          <p>Las que eliges para conservar. Las trabajo una a una, cuidando la luz, el color, la piel y los pequeños detalles, y te las entrego en <strong>alta resolución</strong>, listas para imprimir. <a href="#edicion">Mira el antes y el después</a>.</p>
         </div>
       </div>
       <p class="gf-frase">La galería te permite revivir tu sesión. Las fotografías con edición Fine Art individual son las que imprimes, enmarcas y guardas para siempre.</p>
@@ -661,7 +675,7 @@
       <span class="eyebrow">El cuidado detrás de cada fotografía</span>
       <h2>Fotografías cuidadas <em>hasta el último detalle</em></h2>
       <p>Todas las fotografías de tu galería reciben una edición de luz y color, manteniendo mi estilo natural.</p>
-      <p>Las que eliges para tu colección reciben una <strong>edición individual mucho más detallada</strong>. Dedico tiempo a cuidar la piel sin perder su textura, armonizar los colores, trabajar la luz y eliminar pequeños elementos que puedan distraer.</p>
+      <p>Las que eliges para tu colección <strong>las trabajo una a una, con mucho más detalle</strong>. Dedico tiempo a cuidar la piel sin perder su textura, armonizar los colores, trabajar la luz y eliminar pequeños elementos que puedan distraer.</p>
       <p>El objetivo no es transformar a las personas ni cambiar cómo se ven. Es cuidar cada detalle para conseguir fotografías naturales, armónicas y con un acabado impecable. Estas imágenes se entregan en alta resolución, listas para imprimir y conservar.</p>
     </div>
     <ul class="cuidados">
@@ -670,6 +684,30 @@
       <li><div><b>Luz y profundidad</b><p>Refino la luz para destacar a las personas y dar equilibrio a la composición.</p></div></li>
       <li><div><b>Detalles sin distracciones</b><p>Retiro pequeños elementos que puedan quitar protagonismo a la imagen.</p></div></li>
     </ul>
+    <div class="ba-fila">
+      <figure class="ba-comp" style="--pos:50%">
+        <img src="img/ba-caballo-antes.jpg" alt="Joven abrazada a un caballo blanco, antes de la edición" loading="lazy">
+        <img class="ba-despues" src="img/ba-caballo-despues.jpg" alt="Joven abrazada a un caballo blanco, después de la edición" loading="lazy">
+        <span class="ba-et ba-et-a">Antes</span><span class="ba-et ba-et-d">Después</span>
+        <span class="ba-linea" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
+      </figure>
+      <figure class="ba-comp" style="--pos:50%">
+        <img src="img/ba-flores-antes.jpg" alt="Niña con un ramo de flores silvestres, antes de la edición" loading="lazy">
+        <img class="ba-despues" src="img/ba-flores-despues.jpg" alt="Niña con un ramo de flores silvestres, después de la edición" loading="lazy">
+        <span class="ba-et ba-et-a">Antes</span><span class="ba-et ba-et-d">Después</span>
+        <span class="ba-linea" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
+      </figure>
+      <figure class="ba-comp" style="--pos:50%">
+        <img src="img/ba-pasto-antes.jpg" alt="Niña sentada en el pasto seco al atardecer, antes de la edición" loading="lazy">
+        <img class="ba-despues" src="img/ba-pasto-despues.jpg" alt="Niña sentada en el pasto seco al atardecer, después de la edición" loading="lazy">
+        <span class="ba-et ba-et-a">Antes</span><span class="ba-et ba-et-d">Después</span>
+        <span class="ba-linea" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
+      </figure>
+    </div>
+    <p class="ba-nota">Desliza cada foto para ver el antes y el después.</p>
   </div>
 </section>
 
@@ -907,5 +945,10 @@
 <script src="js/agenda.js?v=202612041200"></script>
 <script src="js/menu.js?v=202612041200"></script>
 <script src="js/efectos.js?v=202612041200"></script>
+<script>
+document.querySelectorAll('.ba-comp input').forEach(function(r){
+  r.addEventListener('input',function(){r.parentNode.style.setProperty('--pos',r.value+'%');});
+});
+</script>
 </body>
 </html>
