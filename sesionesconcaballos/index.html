@@ -1,8 +1,387 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8">
-<title>Bernardita Aguirre</title>
-<link rel="canonical" href="https://www.bernarditaaguirre.com/caballos.html">
-<meta http-equiv="refresh" content="0; url=/caballos.html">
-<meta name="robots" content="noindex">
-<script>location.replace("/caballos.html")</script>
-</head><body><p>Esta página cambió de lugar: <a href="/caballos.html">ir a la página nueva</a>.</p></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://www.bernarditaaguirre.com/sesionesconcaballos/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión de fotos con caballos en Santiago, Chile | Bernardita Aguirre</title>
+<meta name="description" content="Sesión de fotos familiar con caballos en Lo Barnechea, Santiago: una tarde de campo única en Chile, con nuestros caballos, sombreros y photobook opcional. Solo 2 sesiones al mes.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Sesión con caballos · Bernardita Aguirre">
+<meta property="og:description" content="Una tarde de campo con nuestros caballos en Lo Barnechea. Solo 2 sesiones al mes.">
+<meta property="og:image" content="https://www.bernarditaaguirre.com/img/caballos-portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/estilos.css?v=202612041200">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<style>
+  /* --- Propio de esta página --- */
+  .cupos{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--salvia);margin-bottom:30px}
+  .cupos::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--salvia)}
+  .acciones{display:flex;gap:14px;flex-wrap:wrap}
+
+  .experiencia{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center}
+  .experiencia img{width:100%;aspect-ratio:7/5;object-fit:cover}
+  .experiencia h2{margin:14px 0 22px}
+  .experiencia p{color:var(--tinta-suave);margin-bottom:16px}
+  .puntos{list-style:none;margin-top:26px;display:grid;gap:12px}
+  .puntos li{padding-left:28px;position:relative}
+  .puntos li::before{content:"";position:absolute;left:4px;top:11px;width:8px;height:8px;border-radius:50%;border:1px solid var(--acento)}
+  @media (max-width:900px){.experiencia{grid-template-columns:1fr;gap:40px}}
+
+  /* Galería en filas: cada foto completa, misma altura por fila */
+  .mosaico .fila{display:flex;gap:12px;margin-bottom:12px}
+  .mosaico .fila img{flex-basis:0;width:0;min-width:0;height:auto;display:block}
+  @media (max-width:620px){.mosaico .fila{gap:6px;margin-bottom:6px}}
+
+  #incluye{background:var(--lino)}
+  .oferta{display:grid;grid-template-columns:1fr 1.1fr;background:var(--papel);border:1px solid var(--acento);box-shadow:0 30px 60px -40px rgba(110,69,41,.5)}
+  .oferta figure{position:relative;min-height:100%}
+  .oferta figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .oferta-cuerpo{padding:52px 52px 56px}
+  .oferta h2{font-size:clamp(2rem,3.4vw,2.7rem);margin:12px 0 6px}
+  .oferta .frase{font-family:"Playfair Display",serif;font-style:italic;font-size:1.08rem;color:var(--tinta-suave);margin-bottom:26px}
+  .oferta .incluye{margin-bottom:30px}
+  .oferta .precio b{font-size:2.8rem}
+  .oferta .boton{display:inline-block;margin-top:4px}
+  @media (max-width:900px){.oferta{grid-template-columns:1fr}.oferta figure{aspect-ratio:4/3}.oferta-cuerpo{padding:34px 26px 40px}}
+
+  .otras{text-align:center;margin-top:48px;color:var(--tinta-suave)}
+  .otras a{color:var(--acento);text-underline-offset:4px}
+
+  /* Portada a pantalla completa, texto sobre el cielo */
+  .cab-heroe{position:relative;padding:0;overflow:hidden;background:#e9d6bd}
+  .cab-heroe > img{display:block;width:100%;height:auto}
+  .cab-heroe::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,240,225,.35) 0%,rgba(250,240,225,.1) 30%,rgba(250,240,225,0) 48%);pointer-events:none}
+  .cab-heroe-texto{position:absolute;z-index:1;top:clamp(26px,4.5vw,70px);left:50%;transform:translateX(-50%);width:100%;max-width:1000px;padding:0 24px;text-align:center}
+  .cab-heroe .pr-eyebrow{font-family:"Lato",sans-serif;font-size:.95rem;font-weight:700;letter-spacing:.03em;color:var(--boton);margin-bottom:10px}
+  .cab-heroe h1{margin:0;font-size:clamp(2.1rem,4.6vw,3.9rem);line-height:1.05;color:var(--tinta);text-shadow:0 1px 18px rgba(255,245,230,.6)}
+  .cab-heroe h1 em{display:block}
+  .cab-heroe-sub{margin-top:14px;font-size:clamp(.9rem,1.15vw,1.05rem);color:var(--tinta);text-shadow:0 1px 14px rgba(255,245,230,.6)}
+  .cab-heroe .acciones{justify-content:center;margin-top:22px}
+  .cab-heroe .boton{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .cab-heroe .boton.claro{background:rgba(255,250,242,.5);color:var(--tinta)}
+  @media (max-width:720px){
+    .cab-heroe{display:flex;flex-direction:column;background:linear-gradient(180deg,#efe3d2,#e9d6bd)}
+    .cab-heroe::after{display:none}
+    .cab-heroe > img{order:2}
+    .cab-heroe-texto{order:1;position:static;transform:none;padding:36px 20px 24px}
+    .cab-heroe h1{font-size:1.9rem}
+  }
+  .experiencia img{aspect-ratio:auto;height:auto;border-radius:4px;max-width:440px;justify-self:center}
+
+  /* Todo incluido */
+  .incluido{background:var(--lino)}
+  .incluido-lista{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+  .incluido-lista li{background:var(--papel);border:1px solid var(--linea);padding:26px 22px;text-align:center}
+  .incluido-lista b{display:block;font-family:"Playfair Display",serif;font-weight:400;font-size:1.35rem;margin-bottom:8px}
+  .incluido-lista span{font-size:.88rem;color:var(--tinta-suave);line-height:1.5}
+  @media (max-width:1000px){.incluido-lista{grid-template-columns:repeat(2,1fr)}.incluido-lista li:last-child{grid-column:span 2}}
+  @media (max-width:560px){.incluido-lista{grid-template-columns:1fr}.incluido-lista li:last-child{grid-column:auto}}
+
+  /* Dos opciones */
+  .cols-dos{grid-template-columns:repeat(2,1fr);max-width:880px;margin:0 auto}
+  @media (max-width:860px){.cols-dos{grid-template-columns:1fr;max-width:480px}.cols-dos .col.destacada{transform:none;order:-1}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="envoltura cabecera">
+    <a class="logo" href="/" aria-label="Bernardita Aguirre, ir al inicio"><img class="logo-b" src="/img/logo-b.png" alt=""><img class="logo-texto" src="/img/logo-texto.png" alt="Bernardita Aguirre"></a>
+    <nav id="menu-principal" aria-label="Principal">
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li class="desplegable"><a href="/sesiones/" aria-current="page" aria-haspopup="true">Sesiones</a>
+          <ul class="submenu">
+            <li><a href="/sesiones/">Familiares</a></li>
+            <li><a href="/familia-completa/">Toda la familia</a></li>
+        <li><a href="/recien-nacidos/">Recién nacidos</a></li>
+            <li><a href="/sesionesconcaballos/" class="actual">Con caballos</a></li>
+            <li><a href="/recien-nacidos/">Recién nacidos</a></li>
+          </ul>
+        </li>
+        <li class="desplegable"><a href="/curso-inicial/" aria-haspopup="true">Formación</a>
+          <ul class="submenu">
+            <li><a href="/curso-inicial/">Curso inicial</a></li>
+            <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+          </ul>
+        </li>
+        <li><a href="/sobremi/">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton" href="#incluye">Reservar</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+<section class="cab-heroe">
+  <img src="/img/pausa-caballos.jpg" alt="Joven con vestido rojo y sombrero sonriendo junto a un caballo que pasta en un campo dorado al atardecer" width="2400" height="1663">
+  <div class="cab-heroe-texto">
+    <p class="pr-eyebrow">Una experiencia única en Chile</p>
+    <h1>Una tarde de campo, <em>con nuestros caballos</em></h1>
+    <p class="cab-heroe-sub">Sesión familiar Fine Art en el cerro de Lo Barnechea · solo 2 sesiones al mes</p>
+    <div class="acciones">
+      <a class="boton" href="#incluye">Ver opciones</a>
+      <a class="boton claro" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20me%20interesa%20la%20sesi%C3%B3n%20con%20caballos" target="_blank" rel="noopener">Escríbeme</a>
+    </div>
+  </div>
+</section>
+
+<!-- DETRÁS DE CADA SESIÓN -->
+<section>
+  <div class="envoltura experiencia">
+    <img src="/img/cab-familia-montada.jpg" alt="Papás junto a dos caballos con sus hijos montados, en el campo" loading="lazy">
+    <div>
+      <span class="eyebrow">Detrás de cada sesión</span>
+      <h2>Mucho más que <em>una sesión de fotos</em></h2>
+      <p>Para cada sesión, mi marido baja nuestros caballos del cerro y nos acompaña toda la tarde. Son sus caballos: mansos, cariñosos y acostumbrados a los niños, y él está siempre a su lado para que todo salga tranquilo.</p>
+      <p>Mientras tanto, yo me ocupo de los niños: los entusiasmo, los acompaño a conocer a los caballos y, si quieren, se suben a dar un paseo. Ustedes solo tienen que disfrutar su tarde de campo.</p>
+      <p>Es la sesión que más me exige, y por eso hago solo dos al mes. Pero el resultado es único: imágenes con la luz dorada del cerro que no se pueden repetir en ningún otro lugar.</p>
+      <ul class="puntos">
+        <li>Caballos mansos y acostumbrados a los niños</li>
+        <li>Los niños pueden montar un ratito, siempre acompañados</li>
+        <li>Si son solo adultos, también hacemos retratos más posados</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TODO INCLUIDO -->
+<section class="incluido">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Todo está listo para ustedes</span>
+      <h2>Ustedes llegan, <em>nosotros ponemos el resto</em></h2>
+      <p>En otros lugares del mundo, los caballos y el lugar se arriendan aparte. Aquí todo está incluido.</p>
+    </div>
+    <ul class="incluido-lista">
+      <li><b>Los caballos</b><span>Nuestros caballos, mansos y acostumbrados a los niños</span></li>
+      <li><b>Quien los cuida</b><span>Mi marido los baja del cerro y está con ustedes toda la tarde</span></li>
+      <li><b>El lugar</b><span>Un rincón de campo en Lo Barnechea, de fácil acceso</span></li>
+      <li><b>Sombreros</b><span>Tengo dos para prestarles, para darle el toque final a las fotos</span></li>
+      <li><b>Tu guía</b><span>Ideas de vestuario y colores para llegar tranquilos</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section style="padding-top:0">
+  <div class="envoltura">
+    <div class="mosaico" aria-label="Fotografías de sesiones con caballos">
+      <div class="fila">
+        <img style="flex-grow:1.401" src="/img/cg-c33.jpg" alt="Dos hermanas frente a un caballo a contraluz, al atardecer" loading="lazy">
+        <img style="flex-grow:0.912" src="/img/cg-c23.jpg" alt="Mujer de vestido rosado abrazando a un caballo oscuro" loading="lazy">
+        <img style="flex-grow:0.800" src="/img/cg-c24.jpg" alt="Joven con sombrero sonriendo junto a un caballo blanco" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:0.800" src="/img/cg-c27.jpg" alt="Joven de pelo crespo abrazando a un caballo blanco" loading="lazy">
+        <img style="flex-grow:1.401" src="/img/cg-c52.jpg" alt="Familia con sus hijos montados en dos caballos" loading="lazy">
+        <img style="flex-grow:0.800" src="/img/cg-c62.jpg" alt="Niña de vestido blanco junto a un caballo a contraluz dorado" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:0.892" src="/img/cg-c25.jpg" alt="Niña de pelo crespo con bufanda mostaza junto a un caballo oscuro" loading="lazy">
+        <img style="flex-grow:0.800" src="/img/cg-c29.jpg" alt="Mujer con sombrero besando a su caballo alazán" loading="lazy">
+        <img style="flex-grow:1.250" src="/img/cg-c2.jpg" alt="Joven sentada en el pasto junto a un caballo bayo" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:1.227" src="/img/cg-c61.jpg" alt="Niña de vestido lila acariciando a un caballo oscuro" loading="lazy">
+        <img style="flex-grow:0.955" src="/img/cg-c64.jpg" alt="Niña acariciando la frente de un caballo oscuro" loading="lazy">
+        <img style="flex-grow:0.800" src="/img/cg-c26.jpg" alt="Niña rubia junto a un caballo entre pastos dorados" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:0.800" src="/img/cg-c65.jpg" alt="Mujer de vestido rojo y sombrero junto a un caballo, al atardecer" loading="lazy">
+        <img style="flex-grow:1.401" src="/img/cg-c22.jpg" alt="Joven de vestido oscuro junto a un caballo blanco con manchas" loading="lazy">
+        <img style="flex-grow:0.800" src="/img/cg-c39.jpg" alt="Niña de vestido durazno caminando junto a un caballo que pasta" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:0.800" src="/img/cg-c6.jpg" alt="Tres hermanas con un caballo, una de ellas montada" loading="lazy">
+        <img style="flex-grow:1.401" src="/img/cg-c28.jpg" alt="Niña caminando junto a un caballo en el valle" loading="lazy">
+        <img style="flex-grow:0.714" src="/img/cg-c53.jpg" alt="Papá junto a dos caballos en el campo" loading="lazy">
+        <img style="flex-grow:0.800" src="/img/cg-c77.jpg" alt="Niña de vestido largo junto a un caballo oscuro en un camino" loading="lazy">
+      </div>
+      <div class="fila">
+        <img style="flex-grow:0.800" src="/img/cg-c66.jpg" alt="Mujer de vestido rojo acariciando a un caballo al atardecer" loading="lazy">
+        <img style="flex-grow:1.294" src="/img/cg-c78.jpg" alt="Niños caminando junto a un caballo en un prado verde" loading="lazy">
+        <img style="flex-grow:0.984" src="/img/cg-c20.jpg" alt="Mujer con su perro junto a un caballo en el campo" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ RECIBES -->
+<section id="incluye">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Qué recibes</span>
+      <h2>Una tarde de campo, <em>para guardar para siempre</em></h2>
+      <p>En las dos opciones recibes una galería con las mejores fotografías de tu tarde, editadas en luz y color. Además, eliges tus favoritas para recibir una edición Fine Art individual, en alta resolución y listas para imprimir.</p>
+    </div>
+    <div class="cols cols-dos">
+      <article class="col">
+        <figure class="col-foto"><img src="/img/cab-familia-campo.jpg" alt="Familia con sus hijos y dos caballos en el campo" loading="lazy"></figure>
+        <div class="col-cuerpo">
+          <h3>Sesión con caballos</h3>
+          <p class="col-frase">Su tarde de campo, en fotografías</p>
+          <p class="col-precio"><b>$450.000</b><span>Reserva con $225.000</span></p>
+          <ul class="col-lista">
+            <li>Una tarde con <strong>nuestros caballos</strong> y quien los cuida</li>
+            <li><strong>+100 fotos</strong> editadas en luz y color</li>
+            <li><strong>25 fotografías</strong> con edición Fine Art individual, en alta resolución</li>
+            <li><strong>Guía de bienvenida</strong> y sombreros para prestar</li>
+          </ul>
+          <p class="col-nota">Lo Barnechea · solo 2 sesiones al mes.</p>
+          <a class="col-boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20la%20sesi%C3%B3n%20con%20caballos" target="_blank" rel="noopener">Reservar mi fecha</a>
+        </div>
+      </article>
+      <article class="col destacada">
+        <figure class="col-foto"><img src="/img/caballos-familia.jpg" alt="Familia con sus hijos montados en dos caballos en el campo" loading="lazy"><span class="col-sello">La más completa</span></figure>
+        <div class="col-cuerpo">
+          <h3>Caballos + Photobook</h3>
+          <p class="col-frase">Su tarde de campo, contada en un libro</p>
+          <p class="col-precio"><b>$560.000</b><span>Reserva con $280.000</span></p>
+          <ul class="col-lista">
+            <li>Una tarde con <strong>nuestros caballos</strong> y quien los cuida</li>
+            <li><strong>+100 fotos</strong> editadas en luz y color</li>
+            <li><strong>35 fotografías</strong> con edición Fine Art individual, en alta resolución</li>
+            <li><strong>Photobook Fine Art</strong> de 30 páginas con su historia</li>
+            <li><strong>Guía de bienvenida</strong> y sombreros para prestar</li>
+          </ul>
+          <p class="col-nota">La opción para heredar: un libro que van a mirar juntos por años.</p>
+          <a class="col-boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20la%20sesi%C3%B3n%20con%20caballos%20y%20libro" target="_blank" rel="noopener">Reservar mi fecha</a>
+        </div>
+      </article>
+    </div>
+    <p class="otras">¿Buscas una sesión sin caballos? Revisa las <a href="/sesiones/">colecciones para sesiones familiares</a>.</p>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="proceso">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Paso a paso</span>
+      <h2>Cómo funciona <em>tu tarde</em></h2>
+    </div>
+    <div class="pasos-bloque" style="margin-top:0">
+      <img src="/img/cab-rosa.jpg" alt="Mujer de vestido rosado sonriendo junto a su caballo" loading="lazy">
+      <ol class="pasos">
+        <li>
+          <h3>Reservas tu fecha</h3>
+          <p>Como hago solo dos sesiones con caballos al mes, conviene reservar con tiempo. Aseguras tu fecha con el 50% y te envío la guía de bienvenida.</p>
+        </li>
+        <li>
+          <h3>Vivimos la tarde en el cerro</h3>
+          <p>Con la mejor luz del día. Mi marido baja los caballos y yo me ocupo de que todos lo pasen bien. Les recomiendo venir con botas o botines para caminar por el campo.</p>
+        </li>
+        <li>
+          <h3>Eliges tus favoritas</h3>
+          <p>Te envío una galería privada con las mejores fotografías, editadas en luz y color. Desde ahí eliges con calma las que recibirán la edición Fine Art individual.</p>
+          <span class="plazo">Dentro de una semana</span>
+        </li>
+        <li>
+          <h3>Recibes tus fotografías</h3>
+          <p>Trabajo individualmente cada fotografía que elegiste, cuidando la piel, los colores, la luz y los pequeños detalles. Las recibes en alta resolución, listas para imprimir y, si elegiste el libro, lo diseño con su historia.</p>
+          <span class="plazo">Una semana después de elegir</span>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section>
+  <div class="envoltura faq">
+    <span class="eyebrow" style="display:block;text-align:center">Preguntas frecuentes</span>
+    <h2>Antes de reservar</h2>
+
+    <details><summary>¿Necesitamos saber andar a caballo?</summary>
+      <p>No. Los caballos son mansos y mi marido está siempre con ellos. Los niños se suben solo si quieren, y siempre acompañados.</p></details>
+
+    <details><summary>¿Y si a mis hijos les dan miedo los caballos?</summary>
+      <p>Es muy normal al principio, porque son grandes. Los caballos son muy tranquilos y pacientes, y yo me preocupo de acompañar y entusiasmar a los niños para que se acerquen a su ritmo. Casi siempre terminan sin querer irse.</p></details>
+
+    <details><summary>¿Dónde es la sesión?</summary>
+      <p>En el cerro, en Lo Barnechea, donde viven nuestros caballos. Es muy campestre pero de fácil acceso. Al reservar te envío la ubicación por WhatsApp.</p></details>
+
+    <details><summary>¿Qué ropa nos ponemos?</summary>
+      <p>En la guía de bienvenida te doy ideas de vestuario y colores que se ven lindos en el campo. Recomiendo botas o botines, y tengo dos sombreros para prestarles.</p></details>
+
+    <details><summary>¿Podemos hacer una sesión de pareja, embarazo o solo adultos?</summary>
+      <p>¡Sí! Con adultos podemos hacer también retratos más posados. Escríbeme y la preparamos para ustedes.</p></details>
+
+    <details><summary>¿Puedo agregar más fotografías, impresiones o cuadros?</summary>
+      <p>Sí. Puedes agregar fotografías con edición Fine Art individual por $15.000 cada una, y también imprimir en papel Fine Art o hacer cuadros con marco de madera. Te cotizo según la medida. No hay obligación de comprar nada más allá de tu sesión.</p></details>
+
+    <details><summary>¿Qué pasa si no podemos ir ese día?</summary>
+      <p>Soy muy flexible. Si hay un imprevisto, avísame y buscamos otra fecha juntos.</p></details>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="cierre">
+  <div class="envoltura">
+    <span class="eyebrow">Solo 2 sesiones al mes</span>
+    <h2>Regálales una tarde <em>que no van a olvidar</em></h2>
+    <p>Hago solo dos sesiones con caballos al mes, así que conviene reservar con tiempo. Estas son las próximas fechas disponibles:</p>
+    <div class="agenda-fechas compacta agenda-centro" data-lugar="Caballos"></div>
+    <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20%C2%BFqu%C3%A9%20fechas%20tienes%20para%20la%20sesi%C3%B3n%20con%20caballos%3F" target="_blank" rel="noopener">Reservar mi fecha</a>
+  </div>
+</section>
+
+</main>
+
+<footer id="contacto">
+  <div class="envoltura pie">
+    <div class="pie-marca">
+      <img class="logo-pie" src="/img/logo-completo.png" alt="Bernardita Aguirre">
+      <p>Fotografía familiar Fine Art en Santiago de Chile, y formación para fotógrafas.</p>
+    </div>
+    <div>
+      <h4>Sesiones</h4>
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/sesiones/">Colecciones</a></li>
+        <li><a href="/familia-completa/">Familia completa</a></li>
+        <li><a href="/sesionesconcaballos/">Sesión con caballos</a></li>
+        <li><a href="/giftcard/">Gift Card</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Aprende conmigo</h4>
+      <ul>
+        <li><a href="/curso-inicial/">Curso inicial de fotografía</a></li>
+        <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+        <li><a href="https://guia.bernarditaaguirre.com" target="_blank" rel="noopener">Guía Sony Alpha</a></li>
+        <li><a href="/sobremi/">Sobre mí</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://wa.me/56992388751" target="_blank" rel="noopener">WhatsApp +56 9 9238 8751</a></li>
+        <li><a href="mailto:beraguirre@gmail.com">beraguirre@gmail.com</a></li>
+        <li><a href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Instagram @bernarditaaguirre</a></li>
+        <li><a href="https://cl.pinterest.com/Bernarditaaguirrefotografia/" target="_blank" rel="noopener">Pinterest</a></li>
+        <li>Lo Barnechea · Santiago, Chile</li>
+      </ul>
+    </div>
+  </div>
+  <div class="envoltura pie-legal">© 2015–2026 Bernardita Aguirre Servicios Fotográficos</div>
+</footer>
+
+<a class="boton flotante" href="#incluye">Ver opciones</a>
+
+<script src="/js/fechas.js?v=202612041200"></script>
+<script src="/js/agenda.js?v=202612041200"></script>
+<script src="/js/menu.js?v=202612041200"></script>
+<script src="/js/efectos.js?v=202612041200"></script>
+</body>
+</html>

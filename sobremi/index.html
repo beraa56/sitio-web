@@ -1,8 +1,324 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8">
-<title>Bernardita Aguirre</title>
-<link rel="canonical" href="https://www.bernarditaaguirre.com/sobremi.html">
-<meta http-equiv="refresh" content="0; url=/sobremi.html">
-<meta name="robots" content="noindex">
-<script>location.replace("/sobremi.html")</script>
-</head><body><p>Esta página cambió de lugar: <a href="/sobremi.html">ir a la página nueva</a>.</p></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://www.bernarditaaguirre.com/sobremi/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre mí · Bernardita Aguirre, fotógrafa familiar Fine Art en Santiago</title>
+<meta name="description" content="Soy Bernardita Aguirre, Berni: fotógrafa familiar Fine Art en Santiago de Chile, Sony Alpha Partner Latam y profesora de fotografía. Mamá de cinco y más de 1.200 familias fotografiadas.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Sobre mí · Bernardita Aguirre">
+<meta property="og:description" content="Fotógrafa familiar Fine Art en Santiago, Sony Alpha Partner Latam, mamá de cinco y abuela de cuatro.">
+<meta property="og:image" content="https://www.bernarditaaguirre.com/img/inicio-berni.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/estilos.css?v=202612041200">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<style>
+  .portada-foto img{object-position:center 25%}
+  .portada-texto p+p{margin-top:14px}
+
+  .cita{text-align:center;max-width:860px;margin:0 auto}
+  .cita blockquote{font-family:"Playfair Display",serif;font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1.25;margin:18px 0 28px}
+  .cita blockquote em{color:var(--acento)}
+  .cita p{color:var(--tinta-suave);max-width:40em;margin:0 auto 14px}
+
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .dos img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .dos h2{margin:14px 0 22px}
+  .dos p{color:var(--tinta-suave);margin-bottom:16px}
+  .dos .nota{border-left:2px solid var(--acento);padding:4px 0 4px 18px;font-family:"Playfair Display",serif;font-style:italic;color:var(--tinta);font-size:1.08rem}
+  @media (max-width:900px){.dos{grid-template-columns:1fr;gap:40px}.dos.invertido img{order:-1}}
+
+  #sony{background:var(--lino)}
+  .datos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:36px 0;padding:26px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
+  .datos b{display:block;font-family:"Playfair Display",serif;font-weight:400;font-size:2.2rem;line-height:1}
+  .datos small{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-suave)}
+  .acciones{display:flex;gap:14px;flex-wrap:wrap}
+  @media (max-width:900px){.datos{grid-template-columns:1fr 1fr}}
+
+  .final{display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;background:var(--tinta);color:#f3ece4}
+  .final > div{padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+  .final blockquote{font-family:"Playfair Display",serif;font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.25}
+  .final blockquote em{color:#d9a982}
+  .final p{color:#d8cfc4;margin:26px 0 30px;max-width:30em}
+  .final .boton{background:#fff;color:var(--tinta)}
+  .final .boton.claro{background:transparent;color:#fff;border-color:#fff}
+  .final img{width:100%;height:100%;object-fit:cover;min-height:520px}
+  @media (max-width:900px){.final{grid-template-columns:1fr}.final > div{padding:48px 26px}.final img{min-height:0;aspect-ratio:4/5}}
+  .pausa-texto{background:var(--lino)}
+  .cosmos-letras{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 30px}
+  .cosmos-letras li{border:1px solid var(--linea);padding:12px 14px;font-size:.92rem;background:var(--papel)}
+  .cosmos-letras b{font-family:"Playfair Display",serif;font-weight:400;font-size:1.6rem;color:var(--acento);margin-right:10px;vertical-align:-3px}
+  .trayectoria{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:10px}
+  .trayectoria h3{font-size:1.5rem;margin-bottom:10px;padding-top:18px;border-top:1px solid var(--tinta)}
+  .trayectoria p{color:var(--tinta-suave);font-size:.96rem}
+  .inspiracion{text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:1.15rem;margin:56px auto 26px;max-width:36em}
+  @media (max-width:900px){.trayectoria{grid-template-columns:1fr;gap:28px}.cosmos-letras{grid-template-columns:1fr 1fr}}
+  /* Medios */
+  .medios{background:var(--lino)}
+  .medios-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+  .medios-grid .medio{flex:0 1 calc((100% - 36px)/3)}
+  @media (max-width:900px){.medios-grid .medio{flex-basis:calc((100% - 18px)/2)}}
+  @media (max-width:600px){.medios-grid .medio{flex-basis:100%}}
+  .medio{display:flex;flex-direction:column;background:var(--papel);border:1px solid var(--linea);padding:28px 28px 26px;text-decoration:none;color:inherit;transition:transform .3s,box-shadow .3s,border-color .3s}
+  .medio:hover{transform:translateY(-4px);border-color:var(--acento);box-shadow:0 24px 40px -30px rgba(60,40,20,.5)}
+  .medio-tipo{font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acento)}
+  .medio h3{font-size:1.3rem;line-height:1.3;margin:12px 0 10px;flex:1}
+  .medio-fuente{font-size:.85rem;color:var(--tinta-suave)}
+  .medio-ver{margin-top:16px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tinta)}
+  .redes{text-align:center;margin-top:40px;color:var(--tinta-suave)}
+  .redes a{color:var(--tinta);text-decoration:underline;text-decoration-color:var(--acento);text-underline-offset:4px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="envoltura cabecera">
+    <a class="logo" href="/" aria-label="Bernardita Aguirre, ir al inicio"><img class="logo-b" src="/img/logo-b.png" alt=""><img class="logo-texto" src="/img/logo-texto.png" alt="Bernardita Aguirre"></a>
+    <nav id="menu-principal" aria-label="Principal">
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li class="desplegable"><a href="/sesiones/" aria-haspopup="true">Sesiones</a>
+          <ul class="submenu">
+            <li><a href="/sesiones/">Familiares</a></li>
+            <li><a href="/familia-completa/">Toda la familia</a></li>
+        <li><a href="/recien-nacidos/">Recién nacidos</a></li>
+            <li><a href="/sesionesconcaballos/">Con caballos</a></li>
+            <li><a href="/recien-nacidos/">Recién nacidos</a></li>
+          </ul>
+        </li>
+        <li class="desplegable"><a href="/curso-inicial/" aria-haspopup="true">Formación</a>
+          <ul class="submenu">
+            <li><a href="/curso-inicial/">Curso inicial</a></li>
+            <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+          </ul>
+        </li>
+        <li><a href="/sobremi/" aria-current="page">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20agendar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">Reservar</a>
+    <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+<section class="portada">
+  <div class="portada-texto">
+    <span class="eyebrow">¡Muchas gracias por estar aquí!</span>
+    <h1>Me llamo Bernardita, <em>pero todos me dicen Berni</em></h1>
+    <p>Soy fotógrafa chilena, mamá de cinco y abuela de cuatro, así que sé lo importante que es guardar los momentos más preciados de una familia. Mi trabajo se divide entre las sesiones familiares y la enseñanza.</p>
+    <p>Estudié pedagogía, pero casi toda mi vida la he dedicado al arte: pintando cuadros, haciendo cerámica, decorando y, por supuesto, tomando fotos. Estudié fotografía para hacer más prolijo mi hobby, los paisajes, y ahí descubrí lo que más me apasiona: fotografiar niños y familias en la naturaleza. Así pude unir mis dos vocaciones: enseñar y fotografiar.</p>
+  </div>
+  <div class="portada-foto">
+    <img src="/img/inicio-berni.jpg" alt="Bernardita Aguirre sonriendo con su cámara Sony">
+  </div>
+</section>
+
+<!-- CITA -->
+<section>
+  <div class="envoltura cita">
+    <span class="eyebrow">Mi forma de ver la fotografía familiar</span>
+    <blockquote>Muchas veces es la mamá quien registra la historia de la familia… <em>pero rara vez aparece en ella.</em></blockquote>
+    <p>Hoy tenemos miles de fotos en el teléfono que casi nunca volvemos a mirar. Pero hay fotos que merecen pensarse, cuidarse y crearse con intención: fotos que representen una etapa de la vida y donde todos estén presentes.</p>
+    <p>Para mí, una sesión familiar es devolverle a la mamá su lugar en la memoria visual de su familia. No busco solo fotos bonitas, sino imágenes que se conviertan en recuerdos.</p>
+  </div>
+</section>
+
+<!-- MI HISTORIA -->
+<section style="padding-top:0">
+  <div class="envoltura dos">
+    <img src="/img/sm-infancia.jpg" alt="Niña con gorro de lana tejido caminando por un sendero de hojas de otoño" loading="lazy">
+    <div>
+      <span class="eyebrow">Mi historia</span>
+      <h2>Inspirada en <em>mi infancia en el campo</em></h2>
+      <p>Empecé a preparar el vestuario de cada familia pensando en el lugar, en el tipo de foto y en la luz que había elegido. Los colores combinaban entre sí, con el lugar y con el look que iba a tener cada foto: campo, playa o estudio.</p>
+      <p class="nota">Mi mamá, que siempre cosió muy bien, me hizo vestidos; una de mis hermanas tejió gorros, y yo hice coronitas y accesorios. Todo de materiales nobles, texturas naturales y colores suaves, que nunca le robaran protagonismo a los retratados.</p>
+      <p>Con los años también sumé a mis sesiones a los animales que tanto me gustan: conejos, perros, caballos… y la conexión de los niños con ellos se volvió parte de mi sello.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LA FOTO QUE NO SE PARECE A NINGUNA -->
+<section class="pausa-texto">
+  <div class="envoltura cita">
+    <blockquote>Las familias empezaron a buscarme porque querían su foto: <em>esa que no se parecía a ninguna otra.</em></blockquote>
+    <p>Las fotos se veían naturales, pero tan cuidadas y armónicas que cada una era única. Me empezaron a llamar de muchas partes, incluso de Estados Unidos, para fotografiar así.</p>
+    <p>Ahí descubrí que a eso le llamaban Fine Art. Yo creía que el Fine Art era solo en estudio, oscuro y algo triste, pero lo adapté a mi forma de ser: me gusta mostrar el lado más alegre de la infancia y de las familias, con luz cálida y colores armónicos.</p>
+  </div>
+</section>
+
+<!-- COSMOS -->
+<section>
+  <div class="envoltura dos invertido">
+    <div>
+      <span class="eyebrow">Así nació mi método</span>
+      <h2>Lo que parecía intuición <em>tenía un orden</em></h2>
+      <p>Cuando empecé a dar charlas en congresos pasó algo que no esperaba: otras fotógrafas comenzaron a preguntarme cómo lo hacía. Para responder, tuve que mirar mi propio trabajo desde afuera: qué observaba antes de llegar, qué decidía, qué dejaba fuera, cómo trabajaba los colores y cómo editaba de forma sencilla. Si la foto sale bien, la edición es solo una terminación.</p>
+      <p>Ordené esos pasos en seis principios, y con sus iniciales nació <strong>COSMOS</strong>. Cosmos significa orden: por eso sirve para cualquier tipo de fotografía y ayuda a tener un sello propio. Para mí, es el corazón de mi trabajo.</p>
+      <ol class="cosmos-letras">
+        <li><b>C</b>Creatividad</li>
+        <li><b>O</b>Observación</li>
+        <li><b>S</b>Simplicidad</li>
+        <li><b>M</b>Metodología</li>
+        <li><b>O</b>Objetivos</li>
+        <li><b>S</b>Sublime</li>
+      </ol>
+      <a class="boton" href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">Conocer la escuela COSMOS</a>
+    </div>
+    <img src="/img/sm-trabajando.jpg" alt="Bernardita sentada en el pasto con su cámara, riendo junto a dos niñas con gorros de lana entre hojas de otoño" loading="lazy" style="aspect-ratio:3/2;object-position:center">
+  </div>
+</section>
+
+<!-- TRAYECTORIA -->
+<section id="sony">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">Trayectoria</span>
+      <h2>Más de 11 años <em>fotografiando y enseñando</em></h2>
+    </div>
+    <div class="datos">
+      <div><b>+11</b><small>años</small></div>
+      <div><b>+1.200</b><small>familias</small></div>
+      <div><b>+1.000</b><small>alumnas en el mundo</small></div>
+      <div><b>5 años</b><small><a href="https://www.sony.cl/alphauniverse/ambassadors/bernardita-aguirre" target="_blank" rel="noopener">Sony Alpha Partner Latam ↗</a></small></div>
+    </div>
+    <div class="trayectoria">
+      <div>
+        <h3>Premios</h3>
+        <p>Fui parte del <a href="https://worldphotographiccup.org/wp-content/galleries/all-entries-2022.html" target="_blank" rel="noopener">equipo de Chile en la Copa Mundial de Fotografía (WPC)</a> dos veces, y fui reconocida entre los 35 mejores fotógrafos de fotografía infantil del mundo en los <a href="https://35awards.com/author/bernardita/awards" target="_blank" rel="noopener">35 Awards</a>. Mis fotos también han sido premiadas en <a href="https://www.viewbug.com/member/beraguirre#/Beraguirre/awards" target="_blank" rel="noopener">Viewbug</a>.</p>
+      </div>
+      <div>
+        <h3>Congresos</h3>
+        <p>He dado charlas en los principales congresos de fotografía infantil, como LIFE, Baby&amp;Kids, Magia, Masterclass Photographers y Photolab, y he sido jurado en concursos importantes.</p>
+      </div>
+      <div>
+        <h3>Enseñanza</h3>
+        <p>Más de 1.000 alumnas de distintas partes del mundo han aprendido conmigo, y muchas hoy son fotógrafas profesionales. Para mí es un gran orgullo. Y sigo aprendiendo: cada año tomo nuevos cursos.</p>
+      </div>
+    </div>
+    <p class="inspiracion">Mi gran inspiración son las fotógrafas rusas Elena Shumilova y Julia Zarkh, que influyeron profundamente en mi desarrollo artístico.</p>
+    <div class="acciones" style="justify-content:center">
+      <a class="boton claro" href="https://guia.bernarditaaguirre.com" target="_blank" rel="noopener">Ver mi guía Sony Alpha</a>
+    </div>
+  </div>
+</section>
+
+<div class="grilla" aria-label="Fotos de mis cursos y workshops">
+  <img src="/img/sm-alumnos-caballo.jpg" alt="Grupo de alumnos de un workshop posando con un caballo en los cerros de Santiago al atardecer" loading="lazy">
+  <img src="/img/sm-workshop-lago.jpg" alt="Alumnos de un workshop riendo con sus cámaras junto a un lago en otoño" loading="lazy">
+</div>
+
+<!-- MEDIOS -->
+<section class="medios">
+  <div class="envoltura">
+    <div class="intro">
+      <span class="eyebrow">En los medios</span>
+      <h2>Entrevistas <em>y conversaciones</em></h2>
+    </div>
+    <div class="medios-grid">
+      <a class="medio" href="https://costamagazine.cl/bernardita-aguirre-fotografia-fine-art/" target="_blank" rel="noopener">
+        <span class="medio-tipo">Revista</span>
+        <h3>Bernardita Aguirre. Retratos con alma</h3>
+        <span class="medio-fuente">Costa Magazine</span>
+        <span class="medio-ver">Leer →</span>
+      </a>
+      <a class="medio" href="https://www.sony.com.ar/alphauniverse/stories/bernardita-aguirre-la-fotografia-fine-art-es-una-forma-de-arte-que-viene-del-corazon" target="_blank" rel="noopener">
+        <span class="medio-tipo">Entrevista</span>
+        <h3>“La fotografía Fine Art es una forma de arte que viene del corazón”</h3>
+        <span class="medio-fuente">Sony Alpha Universe</span>
+        <span class="medio-ver">Leer →</span>
+      </a>
+      <a class="medio" href="https://www.sony.com.ar/alphauniverse/ambassadors/bernardita-aguirre" target="_blank" rel="noopener">
+        <span class="medio-tipo">Perfil</span>
+        <h3>Embajadora Sony Alpha Latinoamérica</h3>
+        <span class="medio-fuente">Sony Alpha Universe</span>
+        <span class="medio-ver">Ver perfil →</span>
+      </a>
+      <a class="medio" href="https://open.spotify.com/episode/7uHWMQ30NjTcNrY4jBP0hy" target="_blank" rel="noopener">
+        <span class="medio-tipo">Podcast</span>
+        <h3>La mirada de Bernardita Aguirre: el arte de fotografiar familias</h3>
+        <span class="medio-fuente">Episodio 42 · Spotify</span>
+        <span class="medio-ver">Escuchar →</span>
+      </a>
+      <a class="medio" href="https://music.youtube.com/podcast/ERkrvFPL-UU" target="_blank" rel="noopener">
+        <span class="medio-tipo">Podcast</span>
+        <h3>Vivir de la fotografía con Bernardita Aguirre</h3>
+        <span class="medio-fuente">Conexión Creativa #80 · YouTube</span>
+        <span class="medio-ver">Escuchar →</span>
+      </a>
+    </div>
+    <p class="redes">Sígueme en <a href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Instagram</a> y <a href="https://cl.pinterest.com/Bernarditaaguirrefotografia/" target="_blank" rel="noopener">Pinterest</a></p>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section>
+  <div class="envoltura">
+    <div class="final">
+      <div>
+        <blockquote>Las fotos familiares no solo muestran cómo nos veíamos… <em>muestran cómo nos queríamos.</em></blockquote>
+        <p>Valoro mucho la amistad que he creado con mis clientas y alumnas. Espero contar también con la tuya, y que capturemos juntos la historia de tu familia.</p>
+        <div class="acciones">
+          <a class="boton" href="/sesiones/">Ver colecciones</a>
+          <a class="boton claro" href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Sígueme en Instagram</a>
+        </div>
+      </div>
+      <img src="/img/sm-cierre.jpg" alt="Familia de cinco con su perro bajo un árbol al atardecer" loading="lazy">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contacto">
+  <div class="envoltura pie">
+    <div class="pie-marca">
+      <img class="logo-pie" src="/img/logo-completo.png" alt="Bernardita Aguirre">
+      <p>Fotografía familiar Fine Art en Santiago de Chile, y formación para fotógrafas.</p>
+    </div>
+    <div>
+      <h4>Sesiones</h4>
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/sesiones/">Colecciones</a></li>
+        <li><a href="/familia-completa/">Familia completa</a></li>
+        <li><a href="/sesionesconcaballos/">Sesión con caballos</a></li>
+        <li><a href="/giftcard/">Gift Card</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Aprende conmigo</h4>
+      <ul>
+        <li><a href="/curso-inicial/">Curso inicial de fotografía</a></li>
+        <li><a href="https://beraa56.github.io/cosmos-escuela/#inicio" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
+        <li><a href="https://guia.bernarditaaguirre.com" target="_blank" rel="noopener">Guía Sony Alpha</a></li>
+        <li><a href="/sobremi/">Sobre mí</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://wa.me/56992388751" target="_blank" rel="noopener">WhatsApp +56 9 9238 8751</a></li>
+        <li><a href="mailto:beraguirre@gmail.com">beraguirre@gmail.com</a></li>
+        <li><a href="https://www.instagram.com/bernarditaaguirre/" target="_blank" rel="noopener">Instagram @bernarditaaguirre</a></li>
+        <li><a href="https://cl.pinterest.com/Bernarditaaguirrefotografia/" target="_blank" rel="noopener">Pinterest</a></li>
+        <li>Lo Barnechea · Santiago, Chile</li>
+      </ul>
+    </div>
+  </div>
+  <div class="envoltura pie-legal">© 2015–2026 Bernardita Aguirre Servicios Fotográficos</div>
+</footer>
+
+<a class="boton flotante" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20agendar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+
+<script src="/js/menu.js?v=202612041200"></script>
+<script src="/js/efectos.js?v=202612041200"></script>
+</body>
+</html>
