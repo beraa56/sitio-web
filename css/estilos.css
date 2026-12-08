@@ -309,7 +309,6 @@
   .agenda-fechas.compacta .fecha{background:#fff}
   .fecha.ocupada{opacity:.55;position:relative;background:transparent !important}
   .fecha.ocupada b{text-decoration:line-through;text-decoration-color:var(--boton);text-decoration-thickness:2px}
-  .fecha.ocupada::after{content:"";position:absolute;left:8px;right:8px;top:50%;border-top:1.5px solid var(--boton);transform:rotate(-28deg)}
   .fecha.ocupada em{color:var(--boton)}
   .agenda-centro .agenda-chips{justify-content:center}
   .agenda-centro{margin:0 0 30px}

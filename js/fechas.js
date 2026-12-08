@@ -10,8 +10,8 @@
    Las fechas que ya pasaron se ocultan solas.
    ========================================================= */
 window.FECHAS_DISPONIBLES = [
-  { fecha: "2026-12-10", hora: "6 PM", lugar: "Santiago" },
-  { fecha: "2026-12-16", hora: "6 PM", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-10", hora: "6 PM", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-16", hora: "6 PM", lugar: "Santiago" },
   { fecha: "2026-12-18", lugar: "Santiago", ocupada: true },
   { fecha: "2026-12-19", lugar: "Santiago", ocupada: true },
   { fecha: "2026-12-20", lugar: "Santiago", ocupada: true },
