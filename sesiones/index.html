@@ -325,6 +325,15 @@
   .no-antes{margin-top:40px!important}
   .pago-pasos.tres{grid-template-columns:repeat(3,1fr)}
   @media (max-width:900px){.pago-pasos.tres{grid-template-columns:1fr}}
+  .pp{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:10px 0 26px;position:relative}
+  .pp li{text-align:center;padding:0 10px;position:relative}
+  .pp li:not(:last-child)::after{content:"";position:absolute;top:17px;left:calc(50% + 26px);right:calc(-50% + 26px);border-top:1px solid #d9cbbb}
+  .pp-n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--acento);color:#fff;font-family:"Playfair Display",serif;margin-bottom:12px}
+  .pp-t{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tinta-suave);margin-bottom:4px}
+  .pp-v{font-family:"Playfair Display",serif;font-size:1.9rem;line-height:1.15;color:var(--tinta)}
+  .pp-d{font-size:.86rem;color:var(--tinta-suave);margin-top:4px;line-height:1.4}
+  .pp-nota{text-align:center;font-size:.9rem;color:var(--tinta-suave);margin-bottom:20px}
+  @media (max-width:760px){.pp{grid-template-columns:1fr 1fr;row-gap:28px}.pp li::after{display:none}}
   .no-antes{max-width:760px;margin:-8px auto 40px;text-align:center;background:var(--tinta);color:#fff;border-radius:14px;padding:22px 28px}
   .no-antes-t{font-family:"Playfair Display",serif;font-size:1.35rem;margin-bottom:6px;color:#fff}
   .no-antes p:last-child{color:#e9e2d9;font-size:.95rem}
@@ -699,19 +708,15 @@
       </article>
     </div>
 
-    <div class="no-antes">
-      <p class="no-antes-t">Tu galería es para elegir</p>
-      <p>La ves en línea y marcas tus favoritas con un corazón. Las fotografías que te llevas son las editadas en alta resolución: las 10 incluidas y las que sumes.</p>
-    </div>
-
     <div class="pago">
-      <h3 class="pago-titulo">¿Cómo <em>se paga?</em></h3>
-      <ol class="pago-pasos tres">
-        <li><span>1</span><h4>Al reservar</h4><p><strong>$95.000</strong>, el 50% de tu sesión.</p></li>
-        <li><span>2</span><h4>El día de la sesión</h4><p><strong>$95.000</strong> restantes. Tu sesión y tus 10 fotografías quedan pagadas.</p></li>
-        <li><span>3</span><h4>Al elegir tus fotos</h4><p>Tienes una semana. Si sumas fotos o un pack, <strong>pagas solo eso</strong>.</p></li>
+      <h3 class="pago-titulo">Paso <em>a paso</em></h3>
+      <ol class="pp">
+        <li><span class="pp-n">1</span><p class="pp-t">Reservas</p><p class="pp-v">$95.000</p><p class="pp-d">el 50%</p></li>
+        <li><span class="pp-n">2</span><p class="pp-t">Día de la sesión</p><p class="pp-v">$95.000</p><p class="pp-d">sesión y 10 fotos pagadas</p></li>
+        <li><span class="pp-n">3</span><p class="pp-t">Eliges en tu galería</p><p class="pp-v">10 fotos</p><p class="pp-d">tienes 1 semana; si sumas más, pagas solo eso</p></li>
+        <li><span class="pp-n">4</span><p class="pp-t">Recibes tus fotos</p><p class="pp-v">1 semana</p><p class="pp-d">después de elegir, en alta resolución</p></li>
       </ol>
-      <p class="pago-cierre">Tus fotografías terminadas llegan alrededor de una semana después de elegirlas.</p>
+      <p class="pp-nota">La galería es para ver y elegir: no se descarga.</p>
       <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20familiar" target="_blank" rel="noopener">Reservar mi sesión</a>
     </div>
 
