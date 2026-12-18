@@ -50,7 +50,7 @@
       orden.sort(function(a,b){return (a==='Santiago'?-1:0)-(b==='Santiago'?-1:0);});
       cont.innerHTML=orden.map(function(l){
         var chips=grupos[l].map(function(x){
-          return '<span class="fecha'+(x.ocupada?' ocupada':'')+'"'+(x.ocupada?' title="Reservada"':'')+'><small>'+dias[x.d.getDay()]+'</small><b>'+x.d.getDate()+'</b><small>'+meses[x.d.getMonth()]+'</small>'+(x.ocupada?'<em>Reservada</em>':(x.hora?'<em>'+esc(x.hora)+'</em>':''))+'</span>';
+          return '<span class="fecha'+(x.ocupada?' ocupada':'')+'"'+(x.ocupada?' title="Reservada"':'')+'><small>'+dias[x.d.getDay()]+'</small><b>'+x.d.getDate()+'</b><small>'+meses[x.d.getMonth()]+(x.d.getFullYear()!==hoy.getFullYear()?' '+x.d.getFullYear():'')+'</small>'+(x.ocupada?'<em>Reservada</em>':(x.hora?'<em>'+esc(x.hora)+'</em>':''))+'</span>';
         }).join('');
         var titulo=solo?'':'<p class="lugar">'+esc(l)+(l==='Santiago'?'':' <span class="lugar-nota">· fuera de Santiago</span>')+'</p>';
         return '<div class="agenda-grupo">'+titulo+'<div class="agenda-chips">'+chips+'</div></div>';
