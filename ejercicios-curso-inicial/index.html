@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ejercicios curso inicial</title>
+<meta name="claude:search" content="Cuaderno de ejercicios de fotografía para principiantes con cámara: luz natural, distancia focal, enfoque selectivo, apertura, velocidad, composición y retratos. Cada alumno marca los ejercicios que hizo, suma puntos y la foto de cada módulo se va revelando de blanco y negro a color; también hay retos rápidos al azar y un diploma final. Diseño editorial de libro de fotografía, con tira de película, hoja de contactos y una sección roja de cuarto oscuro.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="../img/favicon.png">
+<script>try{if(localStorage.getItem("bea-curso-ok")==="c4b3178a2ed2850a9e65a319c6ca185e89ce9eab9b16c9e5df5940b0f0795e57")document.documentElement.classList.add("abierta")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff,#171311);
+  --lino:light-dark(#F6F4F0,#211b18);
+  --ink:light-dark(#1E1B19,#f1ebe5);
+  --suave:light-dark(#5a534e,#c4b9af);
+  --linea:light-dark(#E3D9D0,#3a312c);
+  --acento:light-dark(#93462F,#e3a38c);
+  --boton:light-dark(#B3240C,#e85a40);
+  --pelicula:#1b1714;
+  --rojo:#5e140b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 "Lato",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(2.1rem,4.4vw,3.3rem)}
+em{font-family:"Playfair Display",Georgia,serif;font-style:italic}
+p{margin:0 0 1em}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--boton);outline-offset:3px}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.in{max-width:1220px;margin:0 auto}
+
+/* cabecera: tira de película */
+header{position:sticky;top:0;z-index:20;background:var(--pelicula);color:#efe6dc}
+.cab{display:flex;align-items:center;gap:16px;min-height:56px;padding-inline:max(5vw,16px);max-width:1320px;margin:0 auto}
+.logo{font:italic 400 1.15rem "Playfair Display",serif;text-decoration:none}
+.marcador{margin-left:auto;display:flex;align-items:baseline;gap:8px;font-size:.88rem;color:#b9ada2}
+.marcador b{font:italic 500 1.5rem "Playfair Display",serif;color:#fff}
+.sonido{font-size:.85rem;color:#b9ada2;min-height:44px;padding:0 4px 0 14px;text-decoration:underline;text-underline-offset:4px}
+.sonido[aria-pressed=false]{text-decoration:line-through}
+.ruta{position:relative;display:flex;overflow-x:auto;scrollbar-width:none;padding:13px max(5vw,16px);max-width:1320px;margin:0 auto}
+.ruta::before,.ruta::after{content:"";position:absolute;left:0;right:0;height:5px;background:repeating-linear-gradient(90deg,transparent 0 7px,#5a4f47 7px 15px,transparent 15px 22px)}
+.ruta::before{top:4px}.ruta::after{bottom:4px}
+.ruta a{flex:none;display:flex;align-items:baseline;gap:7px;text-decoration:none;font-size:.86rem;padding:6px 16px;border-inline:1px solid #3a322c;margin-left:-1px;color:#a99d92;min-height:36px}
+.ruta a i{font:italic 400 .95rem "Playfair Display",serif;color:#7d7168}
+.ruta a.lleno{color:#fff;background:#2b2420}
+.ruta a.lleno i{color:#e3a38c}
+
+/* portada a pantalla completa */
+.portada{position:relative;min-height:min(86vh,780px);display:flex;align-items:flex-end;color:#fff;background:#2b2420}
+.portada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,10,.82),rgba(20,14,10,.15) 55%,transparent)}
+.ptexto{position:relative;z-index:1;padding:clamp(28px,6vw,72px) max(5vw,16px);max-width:820px}
+.portada h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:1}
+.portada h1 em{display:block}
+.portada p{max-width:34em;color:#f1e7de;font-size:1.08rem;margin-top:18px}
+.firma{font:italic 400 1rem "Playfair Display",serif;color:#e8d9cc;margin-bottom:14px;display:block}
+
+/* contador y hoja de contactos */
+.contador{background:var(--lino)}
+.contador .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:start}
+.nombre label{display:block;font:italic 400 1.15rem "Playfair Display",serif;margin-bottom:8px}
+.nombre input{width:100%;max-width:380px;font:400 1.1rem "Lato",sans-serif;padding:8px 0;min-height:46px;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0}
+.nombre input:focus{outline:0;border-bottom:2px solid var(--boton)}
+.nivel{margin-top:30px}
+.nivel .gran{font:italic 400 clamp(3.2rem,7vw,4.6rem)/1 "Playfair Display",serif;color:var(--acento)}
+.nivel .gran small{font:300 1rem "Lato",sans-serif;color:var(--suave);font-style:normal;margin-left:8px}
+.nivel strong{display:block;font:400 1.5rem "Playfair Display",serif;margin-top:8px}
+.nivel p{color:var(--suave);font-size:.95rem;margin:4px 0 0}
+.hoja h3{font:italic 400 1.15rem "Playfair Display",serif;margin-bottom:12px}
+.contactos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:var(--pelicula);padding:10px}
+.contactos a{position:relative;display:block;text-decoration:none}
+.contactos img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:grayscale(1) brightness(.55)}
+.contactos a.si img{filter:none}
+.contactos span{position:absolute;left:6px;bottom:4px;font-size:.75rem;color:#fff;text-shadow:0 1px 3px #000}
+.contactos .diplo{display:grid;place-items:center;aspect-ratio:3/2;border:1px dashed #5a4f47;color:#a99d92;font:italic .95rem "Playfair Display",serif;text-align:center;padding:4px}
+.contactos .diplo.si{border:1px solid #e3a38c;color:#fff;background:var(--rojo)}
+.hoja p{color:var(--suave);font-size:.9rem;margin-top:10px}
+
+/* como funciona */
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+.pasos div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px}
+.pasos i{font:italic 400 3.4rem/0.9 "Playfair Display",serif;color:var(--acento);grid-row:span 2}
+.pasos b{font:400 1.2rem "Playfair Display",serif}
+.pasos p{color:var(--suave);font-size:.97rem;margin:4px 0 0}
+
+/* cuarto oscuro */
+.reto{background:var(--rojo);color:#f6e3dc}
+.reto .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.reto h2{color:#fff}
+.reto .luz{font:italic 400 1rem "Playfair Display",serif;color:#ff9b85;display:block;margin-bottom:10px}
+.copia{background:#fbf8f4;color:#1E1B19;padding:18px 18px 22px;box-shadow:0 30px 50px -28px rgba(0,0,0,.8);transform:rotate(-1.5deg)}
+.copia .img{background:#1b1714;color:#f4ece4;min-height:170px;padding:26px;display:flex;align-items:flex-end}
+.copia .t{font:italic 400 clamp(1.35rem,2.6vw,1.75rem)/1.25 "Playfair Display",serif}
+.copia .t.gira{animation:revela .9s ease}
+@keyframes revela{from{opacity:0}to{opacity:1}}
+.copia .pie{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}
+.copia small{font:italic .95rem "Playfair Display",serif;color:#6b625b}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:1px solid currentColor;font-size:.92rem;font-weight:400;text-decoration:none;letter-spacing:.02em}
+.btn.lleno{background:var(--boton);border-color:var(--boton);color:#fff}
+.copia .btn{color:#1E1B19}
+.copia .btn.lleno{background:#B3240C;border-color:#B3240C;color:#fff}
+.reto .hechos{color:#ffcfc2;font-size:.95rem}
+
+/* módulos: libro de fotografía */
+.modulo{border-top:1px solid var(--linea)}
+.mod{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:start}
+.foto{margin:0}
+.foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.foto figcaption{display:flex;justify-content:space-between;gap:12px;font-size:.85rem;color:var(--suave);margin-top:8px;flex-wrap:wrap}
+.foto figcaption b{font:italic 400 .95rem "Playfair Display",serif;color:var(--acento)}
+.num{display:block;font:italic 400 clamp(4rem,9vw,7rem)/.8 "Playfair Display",serif;color:var(--acento);margin-bottom:18px}
+.num small{font:300 .95rem "Lato",sans-serif;color:var(--suave);font-style:normal;margin-left:10px;vertical-align:middle}
+.mtexto h2{margin-bottom:16px}
+.idea{color:var(--suave);font-size:1.05rem}
+.clave{font:italic 400 1.18rem/1.45 "Playfair Display",serif;margin:22px 0 30px;padding-left:20px;border-left:1px solid var(--acento)}
+.lista{border-top:1px solid var(--ink)}
+details.ej{border-bottom:1px solid var(--linea)}
+details.ej summary{list-style:none;display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:18px 0;cursor:pointer}
+details.ej summary::-webkit-details-marker{display:none}
+.n{font:italic 400 1.6rem/1 "Playfair Display",serif;color:var(--suave)}
+.hecho .n{color:var(--acento)}
+summary h3{font-size:1.25rem;line-height:1.25}
+.hecho summary h3{text-decoration:line-through;text-decoration-color:var(--acento);text-decoration-thickness:1px}
+summary small{display:block;color:var(--suave);font-size:.9rem;margin-top:2px}
+.pts{font:italic .95rem "Playfair Display",serif;color:var(--acento);white-space:nowrap}
+.extra .pts::before{content:"Reto extra · ";font:300 .82rem "Lato",sans-serif;font-style:normal;color:var(--suave)}
+.hecho .pts::after{content:" ✓"}
+.cuerpo{padding:0 0 24px calc(2.2em + 14px);font-size:.98rem}
+.cuerpo ol,.cuerpo ul{margin:0 0 14px;padding-left:1.1em}
+.cuerpo li{margin-bottom:5px}
+.cuerpo h4{margin:14px 0 6px;font:italic 400 1.05rem "Playfair Display",serif;color:var(--acento)}
+.cuerpo figure{margin:8px 0 16px}
+.cuerpo figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.cuerpo figcaption{font:italic .9rem "Playfair Display",serif;color:var(--suave);margin-top:6px}
+.cuerpo label{font:italic 1rem "Playfair Display",serif;display:block;margin:10px 0 4px}
+.cuerpo textarea{width:100%;min-height:84px;font:400 16px/1.55 "Lato",sans-serif;padding:10px 12px;border:1px solid var(--linea);background:var(--lino);color:var(--ink);resize:vertical;border-radius:0}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.acciones .btn{color:var(--ink)}
+.hecho .marcar{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+/* diploma: copia con paspartú */
+.diploma{background:var(--lino)}
+.papel{max-width:780px;margin:0 auto;background:var(--bg);padding:clamp(18px,3vw,28px);box-shadow:0 30px 60px -40px rgba(0,0,0,.45)}
+.papel>div{border:1px solid var(--linea);padding:clamp(30px,6vw,64px);text-align:center}
+.papel h2{margin:4px 0 14px}
+.papel .quien{font:italic 400 clamp(2rem,5vw,3rem) "Playfair Display",serif;color:var(--acento);margin:8px 0 14px;border-bottom:1px solid var(--linea);display:inline-block;padding:0 24px 6px}
+.papel p{color:var(--suave)}
+.papel .falta{font:italic 1rem "Playfair Display",serif;color:var(--acento)}
+.papel.bloq{filter:grayscale(1);opacity:.7}
+
+footer{background:var(--pelicula);color:#b9ada2;padding:36px max(5vw,16px);text-align:center;font-size:.92rem}
+footer a{color:#fff}
+
+.aviso{position:fixed;left:50%;bottom:22px;transform:translate(-50%,160%);background:#fbf8f4;color:#1E1B19;padding:12px 22px 14px;z-index:40;font:italic 1.1rem "Playfair Display",serif;transition:transform .35s ease;max-width:calc(100vw - 32px);text-align:center;box-shadow:0 16px 34px -14px rgba(0,0,0,.55);border-bottom:3px solid #B3240C}
+.aviso.ver{transform:translate(-50%,0)}
+.confeti{position:fixed;inset:0;pointer-events:none;z-index:39;overflow:hidden}
+.confeti i{position:absolute;top:-20px;width:9px;height:14px;animation:cae 2.4s cubic-bezier(.3,.6,.5,1) forwards}
+@keyframes cae{to{transform:translate(var(--dx),110vh) rotate(var(--r));opacity:.9}}
+
+@media(min-width:901px){.foto{position:sticky;top:120px}}
+@media(max-width:900px){
+  .mod,.contador .in,.reto .in{grid-template-columns:1fr}
+  .foto img{aspect-ratio:3/2}
+  .pasos{grid-template-columns:1fr}
+}
+@media(max-width:520px){.marcador .txt{display:none}.contactos{grid-template-columns:repeat(2,minmax(0,1fr))}.cuerpo{padding-left:0}.copia{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* entrada con clave */
+html:not(.abierta) body>header,html:not(.abierta) main,html:not(.abierta) footer{display:none}
+html.abierta .puerta{display:none}
+.puerta{position:relative;min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:#1b1714;color:#fff}
+.puerta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.puerta form{position:relative;background:#fbf8f4;color:#1E1B19;padding:clamp(28px,5vw,48px);max-width:420px;width:100%;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.puerta .firma{color:#93462F}
+.puerta h1{font-size:clamp(2rem,6vw,2.6rem);margin-bottom:14px}
+.puerta p{color:#5a534e;font-size:.97rem}
+.puerta label{display:block;font:italic 1.05rem "Playfair Display",serif;margin:18px 0 6px}
+.puerta input{width:100%;font:400 16px "Lato",sans-serif;padding:10px 0;min-height:46px;border:0;border-bottom:1px solid #1E1B19;background:transparent;color:#1E1B19;border-radius:0}
+.puerta input:focus{outline:0;border-bottom:2px solid #B3240C}
+.puerta button{margin-top:22px;width:100%;min-height:48px;background:#B3240C;color:#fff;font-size:1rem}
+.puerta .error{color:#B3240C;font:italic 1rem "Playfair Display",serif;min-height:1.6em;margin:10px 0 0}
+</style>
+</head>
+<body>
+<section class="puerta" id="puerta">
+  <img src="img/sm-trabajando.jpg" alt="">
+  <form id="formClave">
+    <span class="firma">Curso inicial · Bernardita Aguirre</span>
+    <h1>Ejercicios del curso</h1>
+    <p>Este espacio es solo para mis alumnos. Escribe la clave que te di en clase.</p>
+    <label for="clave">Clave</label>
+    <input id="clave" type="password" autocomplete="current-password" required>
+    <button type="submit">Entrar</button>
+    <p class="error" id="claveError" role="alert"></p>
+  </form>
+</section>
+<script>
+{
+const H = "c4b3178a2ed2850a9e65a319c6ca185e89ce9eab9b16c9e5df5940b0f0795e57";
+async function hash(t){
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2,"0")).join("");
+}
+document.getElementById("formClave").addEventListener("submit", async e => {
+  e.preventDefault();
+  const err = document.getElementById("claveError");
+  try{
+    const h = await hash(document.getElementById("clave").value.trim().toLowerCase());
+    if(h === H){
+      try{ localStorage.setItem("bea-curso-ok", H); }catch(x){}
+      document.documentElement.classList.add("abierta");
+      scrollTo(0,0);
+    } else err.textContent = "Esa clave no es. Revisa y prueba otra vez.";
+  }catch(x){ err.textContent = "Tu navegador no pudo revisar la clave. Prueba con otro navegador."; }
+});
+}
+</script>
+<header>
+  <div class="cab">
+    <a class="logo" href="#inicio">Bernardita Aguirre</a>
+    <div class="marcador"><span class="txt">Puntos</span><b id="puntos">0</b>
+      <button id="sonido" class="sonido" aria-pressed="true">Sonido</button></div>
+  </div>
+  <nav class="ruta" id="ruta" aria-label="Módulos"></nav>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <img src="img/sm-trabajando.jpg" alt="Bernardita fotografiando a una niña con gorro entre hojas de otoño">
+  <div class="ptexto">
+    <span class="firma">Ejercicios del curso inicial · Bernardita Aguirre</span>
+    <h1>Aprende a mirar, <em>un ejercicio a la vez</em></h1>
+    <p>Siete módulos para practicar con tu cámara, de la luz al retrato. No hay fotos correctas: hay fotos que te enseñan algo.</p>
+  </div>
+</section>
+
+<section class="band contador">
+  <div class="in">
+    <div>
+      <div class="nombre">
+        <label for="nombre">¿Cómo te llamas?</label>
+        <input id="nombre" autocomplete="given-name" placeholder="Escribe tu nombre">
+      </div>
+      <div class="nivel" aria-live="polite">
+        <div class="gran"><span id="puntosGran">0</span><small>puntos</small></div>
+        <strong id="nivelNombre">Primer clic</strong>
+        <p id="nivelFalta"></p>
+        <p id="resumen"></p>
+      </div>
+    </div>
+    <div class="hoja">
+      <h3>Tu hoja de contactos</h3>
+      <div class="contactos" id="medallas"></div>
+      <p>Cada foto pasa a color cuando terminas su módulo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in pasos">
+    <div><i>1</i><b>Lee y sal a fotografiar</b><p>Abre un ejercicio, sigue los pasos y fíjate en lo que te pido observar. Ve en orden: cada módulo prepara el siguiente.</p></div>
+    <div><i>2</i><b>Marca lo que hiciste</b><p>Cada ejercicio suma 10 puntos y cada reto extra 15. Con cada uno, la foto del módulo se revela un poco más.</p></div>
+    <div><i>3</i><b>Mándame tu foto</b><p>Con el botón de WhatsApp me envías tu favorita. Tu avance se guarda en este celular o computador.</p></div>
+  </div>
+</section>
+
+<section class="band reto" id="reto">
+  <div class="in">
+    <div>
+      <span class="luz">En el cuarto oscuro</span>
+      <h2>¿Poco tiempo hoy?</h2>
+      <p>Pide un reto rápido al azar. Son de cinco minutos, para hacer donde estés. Cada uno que cumplas suma 5 puntos.</p>
+      <p class="hechos" id="retosHechos"></p>
+    </div>
+    <div class="copia">
+      <div class="img"><div class="t" id="retoTexto">Fotografía tu sombra de una forma que no se vea como sombra.</div></div>
+      <div class="pie">
+        <small id="retoTema">Luz</small>
+        <div class="btns">
+          <button class="btn" id="otroReto">Otro reto</button>
+          <button class="btn lleno" id="retoListo">¡Lo hice!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="modulos"></div>
+
+<section class="band diploma" id="diploma">
+  <div class="papel bloq" id="papel"><div>
+    <span class="firma" style="color:var(--acento)">Gran final</span>
+    <h2>Diploma de mirada propia</h2>
+    <p>Se entrega a</p>
+    <div class="quien" id="dipNombre">Tu nombre</div>
+    <p>por completar los siete módulos de ejercicios: luz, distancia focal, enfoque, apertura, velocidad, composición y retrato.</p>
+    <p class="falta" id="dipFalta"></p>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  Ejercicios creados por Bernardita Aguirre · <a href="https://www.instagram.com/bernarditaaguirre/">@bernarditaaguirre</a> · <a href="https://www.bernarditaaguirre.com">bernarditaaguirre.com</a>
+</footer>
+
+<div class="aviso" id="aviso" role="status"></div>
+<div class="confeti" id="confeti" aria-hidden="true"></div>
+
+<script>
+{
+const WA = "56992388751";
+
+const MODULOS = [
+{ id:"luz", nombre:"Luz natural", corto:"Luz", img:"cg-c33.jpg", pie:"Contraluz dorado al final de la tarde",
+  titulo:"Conocer la luz",
+  idea:"Antes de tocar un botón, aprende a ver la luz. Cada hora del día tiene su color, su cantidad y su sombra. Cuando la reconoces, eliges cuándo y dónde fotografiar.",
+  clave:"Hazte siempre cuatro preguntas: ¿de qué color es la luz? ¿Hay mucha o poca? ¿La sombra es dura o suave? ¿Desde dónde viene?",
+  ej:[
+  {t:"Un objeto, tres horarios", s:"El ejercicio base del módulo",
+   pasos:["Elige un objeto que no se mueva: una taza, una fruta, un juguete.","Déjalo siempre en el mismo lugar, cerca de una ventana o en el jardín.","Fotografíalo en la mañana, a mediodía y al final de la tarde, desde el mismo punto y con el mismo encuadre."],
+   fijate:["El color: ¿más cálido (amarillo, naranja) o más frío (azul)?","La cantidad: ¿hay mucha luz o poca?","La sombra: ¿es larga o corta? ¿Tiene el borde marcado o difuso?"]},
+  {t:"Luz cálida y luz fría", s:"El color de la luz",
+   pasos:["Para este ejercicio deja el balance de blancos en «Luz de día» (el solcito), así la cámara no corrige los colores.","Fotografía una misma escena al atardecer, con sol bajo.","Repítela en sombra un día de sol, en un día nublado o justo después de que se ponga el sol."],
+   fijate:["Cómo cambia la piel, el pasto, una pared blanca.","Qué sensación te da cada foto: abrigo, calma, frescura."]},
+  {t:"Luz dura y luz suave", s:"La calidad de la luz",
+   pasos:["Pon una fruta o un rostro al sol directo y fotografíalo.","Muévelo a la sombra de un árbol o de un alero y repite.","Si hay un día nublado, vuelve a hacerlo ese día."],
+   fijate:["El borde de la sombra: con luz dura es una línea; con luz suave se difumina.","Qué pasa con las texturas y con los ojos de una persona."]},
+  {t:"Mucha luz y poca luz", s:"La cantidad de luz",
+   pasos:["Dentro de tu casa, fotografía un objeto pegado a la ventana.","Aléjalo paso a paso hacia el fondo de la pieza y haz una foto en cada paso.","Mira las fotos en orden."],
+   fijate:["Qué tan rápido se pierde la luz cuando te alejas de la ventana.","Dónde se ve más bonito: muchas veces es a uno o dos pasos de la ventana, no pegado a ella."]},
+  {t:"La vuelta a la luz", s:"La dirección de la luz", img:"cg-c62.jpg", pie:"Contraluz: el sol detrás ilumina el pelo y el contorno",
+   pasos:["Pide a alguien que se quede quieto al aire libre (sirve un peluche).","Camina a su alrededor y haz una foto con la luz de frente, de lado, desde atrás (contraluz).","Para la luz cenital, fotografía a mediodía, con el sol arriba de la cabeza."],
+   fijate:["Frontal: todo se ve, pero queda plano.","Lateral: aparece volumen, mitad luz y mitad sombra.","Contraluz: brilla el contorno; la cara queda más oscura.","Cenital: sombras bajo los ojos y la nariz. Por eso a mediodía buscamos sombra."]},
+  {t:"Rebota la luz", s:"Rellenar sombras con una hoja blanca", extra:true,
+   pasos:["Con luz de ventana de lado, fotografía un rostro o un objeto.","Pon una cartulina o una hoja blanca al otro lado, frente a la sombra, y repite.","Prueba también con algo dorado o con una polera de color."],
+   fijate:["Cuánto se aclara la sombra.","Que el color del rebote tiñe la piel: lo blanco es lo más seguro."]},
+  {t:"Cazar luces y sombras", s:"Una semana con los ojos abiertos", extra:true,
+   pasos:["Durante una semana fotografía cinco luces especiales: luz entre hojas, un rayo en la pared, reflejos en el agua, una sombra larga, una ventana con cortina.","Elige tu favorita."],
+   fijate:["A qué hora del día encontraste más luces bonitas."]}
+  ]},
+{ id:"focal", nombre:"Distancia focal y perspectiva", corto:"Focal", img:"cg-c28.jpg", pie:"Un lugar amplio y la figura pequeña dentro del paisaje",
+  titulo:"Distancia focal y perspectiva",
+  idea:"La distancia focal (los milímetros de tu lente) cambia cuánto entra en la foto y cómo se ve el fondo. Haz estos ejercicios con el lente que tengas: si es un zoom, usa sus extremos; si es fijo, muévete tú.",
+  clave:"Un angular (número chico, como 18 o 24 mm) muestra mucho y aleja el fondo. Un tele (número grande, como 85 o 200 mm) muestra poco y acerca el fondo al sujeto.",
+  ej:[
+  {t:"Todas las focales desde un mismo punto", s:"Qué ve tu lente",
+   pasos:["Párate en un lugar fijo y no te muevas.","Haz una foto en cada número que tiene marcado tu lente, del más chico al más grande.","Si tu lente es fijo, haz la misma foto dando tres pasos adelante cada vez."],
+   fijate:["Cuánto entra en la foto con cada focal.","Qué focal se parece más a lo que ven tus ojos."]},
+  {t:"Mismo sujeto, distinto fondo", s:"La compresión",
+   pasos:["Pon a una persona o un objeto con un fondo lejano detrás: árboles, cerros, una casa.","Con la focal más corta, acércate hasta que el sujeto llene la mitad de la foto.","Con la focal más larga, aléjate hasta que el sujeto tenga el mismo tamaño."],
+   fijate:["El sujeto se ve igual, pero el fondo cambia mucho.","Con tele el fondo se ve más grande, más cerca y más simple."]},
+  {t:"Hormiga, persona y pájaro", s:"La altura de la cámara",
+   pasos:["Fotografía la misma escena desde el suelo, a la altura de tus ojos y desde arriba (subida a una silla o una escalera).","Repite con un niño o una mascota, a la altura de sus ojos."],
+   fijate:["Desde abajo el sujeto se ve grande e importante; desde arriba, pequeño.","A la altura de un niño se entra en su mundo."]},
+  {t:"El retrato y la nariz", s:"Por qué no usamos angular de cerca", extra:true,
+   pasos:["Con mucho cariño y permiso, haz un retrato muy de cerca con la focal más corta.","Aléjate y repítelo con la focal más larga, con la cara del mismo tamaño."],
+   fijate:["Con angular de cerca la nariz crece y las orejas se achican.","Para que todos estén bien en la foto, en retratos usamos focales de 50 mm hacia arriba."]}
+  ]},
+{ id:"enfoque", nombre:"Enfoque selectivo", corto:"Enfoque", img:"ci-corona.jpg", pie:"El enfoque en sus ojos; la flor de adelante, suave",
+  titulo:"Enfocar con intención",
+  idea:"El enfoque dice dónde mirar. Si tú no lo eliges, la cámara elige por ti, y casi siempre escoge lo más cercano o lo más contrastado.",
+  clave:"Cambia el autofoco a punto único (o zona pequeña) y muévelo tú con la ruedita o el joystick. Si tu cámara tiene enfoque al ojo, actívalo para los retratos.",
+  ej:[
+  {t:"Adelante o atrás", s:"Un punto de enfoque",
+   pasos:["Pon dos objetos en fila, uno cerca de ti y otro a dos o tres metros.","Usa la apertura más abierta de tu lente.","Haz una foto enfocando el de adelante y otra enfocando el de atrás, sin moverte."],
+   fijate:["Cómo cambia lo que importa en la foto solo con mover el punto."]},
+  {t:"Los ojos primero", s:"El enfoque en retrato",
+   pasos:["Haz un retrato con la cara un poco girada.","Enfoca el ojo más cercano a la cámara.","Repite enfocando la oreja o el pelo y compara."],
+   fijate:["Cuando el ojo está nítido, la foto se siente viva aunque lo demás esté suave."]},
+  {t:"Mirar a través", s:"Primer plano desenfocado",
+   pasos:["Busca hojas, flores, pasto alto o una reja.","Ponte detrás, muy cerca, y fotografía a alguien a través de ellas.","Enfoca a la persona, no a las hojas."],
+   fijate:["El primer plano se vuelve un velo de color que enmarca.","Cuanto más cerca de tu lente está la hoja, más suave se ve."]},
+  {t:"Tres historias", s:"Una escena, tres enfoques", extra:true,
+   pasos:["Pon tres objetos a distintas distancias.","Haz tres fotos enfocando cada uno.","Escribe en tus notas qué historia cuenta cada versión."],
+   fijate:["El mismo encuadre puede decir tres cosas distintas."]}
+  ]},
+{ id:"apertura", nombre:"Apertura", corto:"Apertura", img:"g-flores.jpg", pie:"Apertura abierta: las niñas nítidas y el fondo suave",
+  titulo:"Apertura y profundidad de campo",
+  idea:"La apertura es el agujero por donde entra la luz. Un número chico (f/1.8, f/2.8) es un agujero grande: poca zona nítida y fondo suave. Un número grande (f/8, f/11) deja casi todo nítido.",
+  clave:"Usa el modo A (o Av), prioridad de apertura: tú eliges la apertura y la cámara pone lo demás. Deja el ISO en automático.",
+  ej:[
+  {t:"La escalera de diafragmas", s:"El ejercicio base del módulo",
+   pasos:["Pon un sujeto a unos dos metros y un fondo lejos.","En modo A, haz una foto en cada apertura: la más abierta de tu lente, f/2.8, f/4, f/5.6, f/8, f/11 y f/16.","Pon las fotos una al lado de la otra."],
+   fijate:["Cuándo empieza a verse nítido el fondo.","Qué apertura te gusta más para un retrato y cuál para un paisaje."]},
+  {t:"Las tres distancias", s:"Lo que también desenfoca el fondo",
+   pasos:["Deja una sola apertura, la más abierta.","Fotografía a alguien pegado a una pared y luego a varios metros de ella.","Repite tú acercándote y alejándote del sujeto."],
+   fijate:["El fondo se desenfoca más cuando el sujeto está lejos del fondo y tú cerca del sujeto.","No todo depende del lente: también de dónde pones a las personas."]},
+  {t:"Distintos lentes, distintos mensajes", s:"Si tienes más de un lente",
+   pasos:["Haz el mismo retrato con cada lente que tengas, a su apertura más abierta.","Si tienes uno solo, hazlo en su focal más corta y en la más larga."],
+   fijate:["Qué lente aísla más a la persona.","Cuál cuenta más del lugar."]},
+  {t:"Luces de Navidad", s:"Bokeh de luces", extra:true,
+   pasos:["Pon un árbol o una guirnalda con luces varios metros detrás de alguien.","Usa la apertura más abierta y acércate a la persona.","Enfoca la cara y dispara."],
+   fijate:["Las luces se vuelven círculos suaves.","Con aperturas cerradas los círculos se achican."]},
+  {t:"Todo nítido", s:"Paisaje con f/11", extra:true,
+   pasos:["Busca un paisaje con algo cerca (una flor, una piedra) y algo lejos.","Usa f/8 a f/11 y enfoca a un tercio de la escena."],
+   fijate:["Que se vea nítido de adelante hasta atrás."]}
+  ]},
+{ id:"velocidad", nombre:"Velocidad", corto:"Velocidad", img:"m-4.jpg", pie:"Velocidad rápida: el polvo y los pies quedan congelados",
+  titulo:"Velocidad de obturación",
+  idea:"La velocidad es cuánto tiempo queda abierta la cámara. Rápida (1/1000) congela el movimiento. Lenta (1/30 o menos) lo deja como una estela. Aquí se aprende jugando.",
+  clave:"Usa el modo S (o Tv), prioridad de velocidad, con ISO automático. Para congelar, 1/1000 o más. Para estelas, apoya la cámara en algo firme.",
+  ej:[
+  {t:"Burbujas congeladas", s:"La velocidad más rápida",
+   pasos:["Sal al sol con un frasco de burbujas y alguien que sople.","Pon 1/1000 o más y la ráfaga.","Fotografía las burbujas en el aire y el momento en que revientan."],
+   fijate:["Los colores dentro de la burbuja.","Que con velocidades más lentas la burbuja se vuelve un borrón."]},
+  {t:"El agua que corre", s:"De congelada a seda",
+   pasos:["Abre una llave, una manguera o busca un río.","Fotografía el agua a 1/1000, a 1/60 y a 1/8 (con la cámara apoyada).","Compara las tres."],
+   fijate:["A 1/1000 ves cada gota; a 1/8 el agua parece seda."]},
+  {t:"El salto más alto", s:"Congelar personas",
+   pasos:["Pide a niños o amigos que salten.","Pon 1/1000, la ráfaga y el autofoco continuo (AF-C).","Dispara un poco antes de que salten y no sueltes hasta que aterricen."],
+   fijate:["El mejor momento suele ser arriba del todo, cuando parece que flotan."]},
+  {t:"Lluvia de hojas", s:"Movimiento con alegría", img:"m-3.jpg", pie:"Hojas en el aire, congeladas con velocidad rápida",
+   pasos:["Junta hojas secas, pétalos o confeti.","Que alguien las lance hacia arriba mientras tú disparas a 1/800 o más.","Prueba también a 1/60 y mira las estelas."],
+   fijate:["Que la luz detrás (contraluz) hace brillar las hojas."]},
+  {t:"Barrido", s:"Seguir el movimiento", extra:true,
+   pasos:["Busca a alguien en bicicleta, un perro corriendo o un auto.","Pon 1/30 y síguelo con la cámara mientras disparas, girando la cintura.","Haz muchas: es normal que solo salgan pocas."],
+   fijate:["El sujeto nítido y el fondo en líneas: da sensación de velocidad."]},
+  {t:"Pintar con luz", s:"De noche, con una linterna", extra:true,
+   pasos:["En la oscuridad, pon la cámara en un trípode o sobre una mesa.","Usa 5 segundos y el temporizador.","Mientras la cámara está abierta, dibuja en el aire con la linterna del celular."],
+   fijate:["Tu dibujo aparece en la foto y tú no."]}
+  ]},
+{ id:"composicion", nombre:"Composición", corto:"Composición", img:"blog-arbol-otono.jpg", pie:"Mucho espacio y un árbol que enmarca a la familia",
+  titulo:"Composición",
+  idea:"Componer es ordenar lo que entra en la foto para que la mirada vaya donde tú quieres. Son herramientas, no reglas fijas: pruébalas todas y quédate con las que van con tu forma de mirar.",
+  clave:"Activa la cuadrícula en la pantalla o en el visor. Antes de disparar, recorre los bordes de la foto con la mirada: ¿hay algo que sobre?",
+  ej:[
+  {t:"Los tercios", s:"Sacar al sujeto del centro",
+   pasos:["Con la cuadrícula activa, pon al sujeto en uno de los cruces de las líneas.","Haz la misma foto con el sujeto al centro.","Compáralas."],
+   fijate:["Qué versión se siente más viva y cuál más tranquila. Las dos sirven, según lo que quieras contar."]},
+  {t:"Dónde va el horizonte", s:"Cielo o tierra", img:"ci-portada.jpg", pie:"Horizonte bajo: el cielo del atardecer es el protagonista",
+   pasos:["Frente a un paisaje, haz una foto con el horizonte en la línea de abajo, otra en la de arriba y otra al medio.","Revisa que esté recto."],
+   fijate:["Horizonte abajo: manda el cielo. Arriba: manda el suelo.","Un horizonte torcido es lo primero que se nota."]},
+  {t:"Líneas que llevan", s:"Guiar la mirada", img:"cg-c78.jpg", pie:"El cerco lleva la mirada hacia ellos",
+   pasos:["Busca un camino, una vereda, un cerco, una fila de árboles.","Pon a una persona donde la línea termina o hacia donde apunta."],
+   fijate:["Que la mirada viaja por la línea hasta llegar al sujeto."]},
+  {t:"Un marco natural", s:"Encuadrar dentro del encuadre", img:"entrega-nino.jpg", pie:"El tronco del árbol enmarca al niño",
+   pasos:["Usa una puerta, una ventana, ramas o un arco para rodear al sujeto.","Prueba con el marco nítido y luego desenfocado."],
+   fijate:["El marco ordena y da profundidad."]},
+  {t:"Colores que conversan", s:"Armonía y punto de color",
+   pasos:["Haz una foto donde haya solo dos o tres colores de la misma familia (tierras, verdes, rosados).","Haz otra con un solo punto de color fuerte en un fondo tranquilo: un vestido rojo en el pasto, un paraguas amarillo."],
+   fijate:["Los colores armónicos dan calma; el punto de color atrae la mirada al tiro."]},
+  {t:"Menos es más", s:"Espacio vacío",
+   pasos:["Fotografía algo pequeño rodeado de mucho espacio: cielo, pared, pasto.","Saca todo lo que no aporte."],
+   fijate:["Que el espacio vacío también habla: da aire y protagonismo."]},
+  {t:"Capas", s:"Adelante, medio y fondo", extra:true,
+   pasos:["Arma una foto con algo en primer plano, el sujeto al medio y un fondo con interés.","Usa lo que aprendiste de enfoque y apertura."],
+   fijate:["La foto se siente más profunda, casi en tres dimensiones."]},
+  {t:"Repetición y simetría", s:"Patrones", extra:true,
+   pasos:["Busca cosas repetidas: sillas, ventanas, baldosas.","Haz una foto simétrica y otra donde algo rompa el patrón."],
+   fijate:["Lo que rompe el patrón se vuelve el protagonista."]}
+  ]},
+{ id:"retratos", nombre:"Retratos", corto:"Retratos", img:"ba-flores-despues.jpg", pie:"Luz suave, fondo tranquilo y la mirada a cámara",
+  titulo:"Retratos",
+  idea:"Aquí juntas todo lo anterior. Mi meta en un retrato es que la persona esté bien en la foto: buscar su mejor lado, su luz y un momento verdadero.",
+  clave:"Antes de disparar: busca la luz, elige el fondo, enfoca el ojo. Y después, conversa: las mejores fotos aparecen cuando la persona se olvida de la cámara.",
+  ej:[
+  {t:"Retrato de ventana", s:"Luz suave de lado", img:"blog-estudio.jpg", pie:"Luz suave que llega de un lado y modela la cara",
+   pasos:["Sienta a alguien cerca de una ventana, con la luz de lado.","Prueba con la cara mirando a la ventana, de frente a ti y dándole la espalda.","Usa lo que aprendiste rebotando la luz."],
+   fijate:["El brillo en los ojos (el punto de luz) hace que la mirada viva."]},
+  {t:"Sombra abierta", s:"Retrato a pleno día",
+   pasos:["En un día de sol, pon a la persona bajo un árbol o un alero, justo en el borde de la sombra.","Que mire hacia la parte iluminada."],
+   fijate:["La luz es suave y pareja, sin sombras duras ni ojos entrecerrados."]},
+  {t:"Contraluz dorado", s:"Al atardecer",
+   pasos:["Al final de la tarde, pon el sol detrás de la persona.","Expón para la cara: si queda oscura, sube la compensación de exposición (+1 o +2).","Busca que el sol quede tapado por la cabeza o entre las hojas."],
+   fijate:["El contorno brilla y el aire se ve dorado."]},
+  {t:"Su mejor lado", s:"Que esté bien en la foto",
+   pasos:["Haz tres retratos de la misma persona: de frente, con la cara un poco girada a la izquierda y un poco a la derecha.","Prueba también subiendo un poco la cámara.","Elige con ella cuál le gusta más."],
+   fijate:["Casi todos tenemos un lado favorito.","Una cámara un poco más arriba de los ojos suele favorecer."]},
+  {t:"Momento espontáneo", s:"Nada de «sonríe»", img:"entrega-risas.jpg", pie:"Una risa verdadera vale más que una pose",
+   pasos:["En vez de pedir una sonrisa, propón algo: que cuente un chiste, que sople una flor, que camine hacia ti, que abrace a alguien.","Dispara en ráfaga durante el juego, no después."],
+   fijate:["Las risas verdaderas cierran los ojos y arrugan la nariz: así se ven las personas felices."]},
+  {t:"Retrato con historia", s:"La persona en su lugar", extra:true,
+   pasos:["Fotografía a alguien donde pasa su tiempo: su cocina, su taller, su jardín.","Usa una focal más corta para que se vea el lugar."],
+   fijate:["El lugar cuenta quién es la persona."]},
+  {t:"El retrato final", s:"Todo lo aprendido en una foto", extra:true,
+   pasos:["Planifica un retrato: elige la hora y la luz, la focal, el enfoque al ojo, la apertura y la composición.","Escribe en tus notas por qué elegiste cada cosa.","Mándamelo: quiero verlo."],
+   fijate:["Ya no es una foto que pasó: es una foto que tú decidiste."]}
+  ]}
+];
+
+const RETOS = [
+ ["Fotografía tu sombra de una forma que no se vea como sombra.","Luz"],
+ ["Encuentra la luz más bonita de tu casa ahora mismo y fotografía algo en ella.","Luz"],
+ ["Haz una foto donde solo se vea un rayo de luz.","Luz"],
+ ["Fotografía algo rojo, algo amarillo y algo azul en menos de cinco minutos.","Composición"],
+ ["Haz una foto de tu desayuno desde arriba, bien ordenada.","Composición"],
+ ["Encuentra un marco natural en tu casa y pon algo dentro.","Composición"],
+ ["Fotografía una línea que lleve la mirada a algún lado.","Composición"],
+ ["Haz una foto con el horizonte en la línea de arriba de la cuadrícula.","Composición"],
+ ["Fotografía algo pequeño con muchísimo espacio vacío alrededor.","Composición"],
+ ["Congela una gota de agua cayendo de la llave.","Velocidad"],
+ ["Lanza una moneda o una fruta al aire y congélala.","Velocidad"],
+ ["Haz una foto movida a propósito que te guste.","Velocidad"],
+ ["Fotografía una flor a la apertura más abierta y luego a f/11.","Apertura"],
+ ["Haz una foto donde el fondo quede completamente suave.","Apertura"],
+ ["Enfoca algo en primer plano y deja al resto como un sueño.","Enfoque"],
+ ["Fotografía algo a través de un vaso de vidrio.","Enfoque"],
+ ["Fotografía un objeto desde el suelo, como lo vería una hormiga.","Perspectiva"],
+ ["Haz la misma foto con tu focal más corta y la más larga.","Perspectiva"],
+ ["Haz reír a alguien y fotografía la risa, no la pose.","Retrato"],
+ ["Fotografía solo las manos de alguien haciendo algo que le gusta.","Retrato"],
+ ["Haz un autorretrato con luz de ventana.","Retrato"],
+ ["Retrata a tu mascota a la altura de sus ojos.","Retrato"]
+];
+
+const NIVELES = [[0,"Primer clic"],[60,"Mirada curiosa"],[160,"Ojo atento"],[300,"Ojo entrenado"],[450,"Mirada propia"]];
+
+const ICONOS = {
+ luz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>',
+ focal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12l7-6v12zM21 12l-7-6v12z"/></svg>',
+ enfoque:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/><circle cx="12" cy="12" r="2.5"/></svg>',
+ apertura:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3l3 7M21 12l-7 3M12 21l-3-7M3 12l7-3"/></svg>',
+ velocidad:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="13" cy="13" r="8"/><path d="M13 9v4l3 2M10 2h6"/></svg>',
+ composicion:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>',
+ retratos:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="9" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>'
+};
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+
+/* ---------- estado ---------- */
+const CLAVE = "bea-ejercicios-v1";
+let E = {hechos:{}, notas:{}, nombre:"", retos:0, sonido:true, medallas:{}, reto:0};
+function cargar(base){
+  try{ const s = JSON.parse(localStorage.getItem(CLAVE)||"null"); if(s) Object.assign(E, s); }catch(e){}
+  if(base && base.hechos && !Object.keys(E.hechos).length) Object.assign(E, base);
+}
+function guardar(){ try{ localStorage.setItem(CLAVE, JSON.stringify(E)); }catch(e){} }
+
+const idEj = (m,i) => m.id + "-" + i;
+const valor = ej => ej.extra ? 15 : 10;
+function puntos(){
+  let p = E.retos*5;
+  MODULOS.forEach(m => m.ej.forEach((ej,i) => { if(E.hechos[idEj(m,i)]) p += valor(ej); }));
+  return p;
+}
+const hechosDe = m => m.ej.filter((ej,i) => E.hechos[idEj(m,i)]).length;
+const completo = m => hechosDe(m) === m.ej.length;
+
+/* ---------- dibujar ---------- */
+function dibujar(){
+  $("modulos").innerHTML = MODULOS.map((m,mi) => `
+  <section class="band modulo" id="${m.id}">
+   <div class="in mod">
+    <figure class="foto">
+     <img src="img/${m.img}" alt="${m.pie}" loading="lazy" data-revela="${m.id}">
+     <figcaption><span>${m.pie}</span><b data-mtxt="${m.id}"></b></figcaption>
+    </figure>
+    <div class="mtexto">
+     <span class="num">${mi+1}<small>de ${MODULOS.length}</small></span>
+     <h2>${m.titulo}</h2>
+     <p class="idea">${m.idea}</p>
+     <p class="clave">${m.clave}</p>
+     <div class="lista">
+     ${m.ej.map((ej,i) => { const k = idEj(m,i); return `
+     <details class="ej${ej.extra?' extra':''}" data-k="${k}">
+      <summary>
+       <span class="n">${i+1}</span>
+       <span><h3>${ej.t}</h3><small>${ej.s}</small></span>
+       <span class="pts">+${valor(ej)}</span>
+      </summary>
+      <div class="cuerpo">
+       ${ej.img?`<figure><img src="img/${ej.img}" alt="${ej.pie}" loading="lazy"><figcaption>${ej.pie}</figcaption></figure>`:''}
+       <h4>Qué haces</h4><ol>${ej.pasos.map(p=>`<li>${p}</li>`).join('')}</ol>
+       <h4>Fíjate en</h4><ul>${ej.fijate.map(p=>`<li>${p}</li>`).join('')}</ul>
+       <label for="nota-${k}">Mis notas</label>
+       <textarea id="nota-${k}" data-nota="${k}" placeholder="Qué descubriste, qué ajustes usaste…"></textarea>
+       <div class="acciones">
+        <button class="btn marcar" data-marcar="${k}"></button>
+        <a class="btn" data-wa="${k}" href="#">Enviar mi foto por WhatsApp</a>
+       </div>
+      </div>
+     </details>`; }).join('')}
+     </div>
+    </div>
+   </div>
+  </section>`).join('');
+
+  $("ruta").innerHTML = MODULOS.map((m,mi) => `<a href="#${m.id}" data-ruta="${m.id}"><i>${mi+1}</i>${m.corto}</a>`).join('') + `<a href="#diploma" data-ruta="diploma"><i>8</i>Diploma</a>`;
+  $("medallas").innerHTML = MODULOS.map(m => `<a href="#${m.id}" data-med="${m.id}"><img src="img/${m.img}" alt="Medalla de ${m.nombre}"><span>${m.corto}</span></a>`).join('') + `<a href="#diploma" class="diplo" id="miniDiploma">Diploma</a>`;
+
+  document.querySelectorAll("[data-nota]").forEach(t => t.value = E.notas[t.dataset.nota] || "");
+  $("nombre").value = E.nombre || "";
+}
+
+function nivel(p){
+  let i = 0; NIVELES.forEach((n,j) => { if(p >= n[0]) i = j; });
+  return i;
+}
+
+function actualizar(){
+  const p = puntos();
+  $("puntos").textContent = p;
+  $("puntosGran").textContent = p;
+  const i = nivel(p), sig = NIVELES[i+1];
+  $("nivelNombre").textContent = NIVELES[i][1];
+  $("nivelFalta").textContent = sig ? `Te faltan ${sig[0]-p} puntos para «${sig[1]}».` : "Llegaste al nivel más alto.";
+  const total = MODULOS.reduce((a,m)=>a+m.ej.length,0);
+  const hechos = MODULOS.reduce((a,m)=>a+hechosDe(m),0);
+  const meds = MODULOS.filter(completo).length;
+  $("resumen").textContent = `${hechos} de ${total} ejercicios hechos.`;
+
+  MODULOS.forEach(m => {
+    const h = hechosDe(m), c = completo(m), r = h/m.ej.length;
+    const img = document.querySelector(`[data-revela="${m.id}"]`);
+    img.style.filter = c ? "none" : `grayscale(${1-r}) contrast(${1.08-r*.08})`;
+    document.querySelector(`[data-mtxt="${m.id}"]`).textContent = c ? "Revelada: medalla ganada" : `Revelada ${h} de ${m.ej.length}`;
+    document.querySelector(`[data-ruta="${m.id}"]`).classList.toggle("lleno", c);
+    document.querySelector(`[data-med="${m.id}"]`).classList.toggle("si", c);
+    m.ej.forEach((ej,i) => {
+      const k = idEj(m,i), d = document.querySelector(`details[data-k="${k}"]`), si = !!E.hechos[k];
+      d.classList.toggle("hecho", si);
+      d.querySelector("[data-marcar]").textContent = si ? "Hecho (desmarcar)" : `Lo hice · +${valor(ej)}`;
+      d.querySelector("[data-wa]").href = linkWA(m, ej);
+    });
+  });
+
+  const todo = meds === MODULOS.length;
+  $("papel").classList.toggle("bloq", !todo);
+  $("miniDiploma").classList.toggle("si", todo);
+  document.querySelector('[data-ruta="diploma"]').classList.toggle("lleno", todo);
+  $("dipNombre").textContent = E.nombre || "Tu nombre";
+  $("dipFalta").textContent = todo ? "¡Felicitaciones! Haz una captura de pantalla de tu diploma y mándamela." : `Te faltan ${MODULOS.length-meds} módulos para revelarlo.`;
+  $("retosHechos").textContent = E.retos ? `Llevas ${E.retos} ${E.retos===1?'reto rápido':'retos rápidos'}.` : "";
+  $("sonido").setAttribute("aria-pressed", E.sonido);
+  $("sonido").textContent = E.sonido ? "Sonido" : "Sin sonido";
+}
+
+function linkWA(m, ej){
+  const quien = E.nombre ? `soy ${E.nombre}` : "soy tu alumno/a";
+  const txt = `Hola Bernardita, ${quien}. Te mando mi foto del ejercicio «${ej.t}» del módulo ${m.nombre}.`;
+  return `https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;
+}
+
+/* ---------- sonido ---------- */
+let ac;
+function audio(){ try{ ac = ac || new (window.AudioContext||window.webkitAudioContext)(); if(ac.state==="suspended") ac.resume(); return ac; }catch(e){ return null; } }
+function obturador(){
+  if(!E.sonido) return; const a = audio(); if(!a) return;
+  [0, .07].forEach(t => {
+    const b = a.createBuffer(1, a.sampleRate*.05, a.sampleRate), d = b.getChannelData(0);
+    for(let i=0;i<d.length;i++) d[i] = (Math.random()*2-1) * (1-i/d.length)**3;
+    const s = a.createBufferSource(), g = a.createGain(), f = a.createBiquadFilter();
+    f.type = "bandpass"; f.frequency.value = t ? 2400 : 1500; g.gain.value = .5;
+    s.buffer = b; s.connect(f); f.connect(g); g.connect(a.destination); s.start(a.currentTime + t);
+  });
+}
+function campana(notas){
+  if(!E.sonido) return; const a = audio(); if(!a) return;
+  notas.forEach((n,i) => {
+    const o = a.createOscillator(), g = a.createGain(), t = a.currentTime + i*.13;
+    o.type = "sine"; o.frequency.value = n;
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.22, t+.02); g.gain.exponentialRampToValueAtTime(.001, t+.9);
+    o.connect(g); g.connect(a.destination); o.start(t); o.stop(t+1);
+  });
+}
+
+/* ---------- celebración ---------- */
+let tAviso;
+function aviso(txt){ const a = $("aviso"); a.textContent = txt; a.classList.add("ver"); clearTimeout(tAviso); tAviso = setTimeout(()=>a.classList.remove("ver"), 3200); }
+function confeti(){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const c = $("confeti"), cols = ["#93462F","#B3240C","#E8C9A8","#6f7a63","#F2D7C9"];
+  c.innerHTML = Array.from({length:70}, () => `<i style="left:${Math.random()*100}%;background:${cols[Math.floor(Math.random()*cols.length)]};--dx:${(Math.random()-.5)*200}px;--r:${Math.random()*720}deg;animation-delay:${Math.random()*.4}s"></i>`).join('');
+  setTimeout(()=>c.innerHTML="", 3000);
+}
+
+function marcar(k){
+  const m = MODULOS.find(x => k.startsWith(x.id + "-"));
+  const antesNivel = nivel(puntos()), antesCompleto = completo(m);
+  if(E.hechos[k]) delete E.hechos[k]; else E.hechos[k] = Date.now();
+  guardar(); actualizar();
+  if(!E.hechos[k]) return;
+  obturador();
+  const ahoraNivel = nivel(puntos());
+  if(!antesCompleto && completo(m)){
+    setTimeout(()=>{ campana([523,659,784,1047]); confeti(); aviso(`¡Medalla de ${m.nombre}!`); }, 250);
+    if(MODULOS.every(completo)) setTimeout(()=>{ aviso("¡Desbloqueaste tu diploma!"); $("diploma").scrollIntoView({behavior:"smooth"}); }, 3400);
+  } else if(ahoraNivel > antesNivel){
+    setTimeout(()=>{ campana([659,880]); aviso(`Nuevo nivel: ${NIVELES[ahoraNivel][1]}`); }, 250);
+  } else {
+    const frases = ["¡Bien hecho!","Un clic más cerca","Así se aprende a mirar","¡Sigue así!"];
+    aviso(frases[Math.floor(Math.random()*frases.length)]);
+  }
+}
+
+function mostrarReto(animar){
+  const r = RETOS[E.reto % RETOS.length], t = $("retoTexto");
+  t.textContent = r[0]; $("retoTema").textContent = r[1];
+  if(animar){ t.classList.remove("gira"); void t.offsetWidth; t.classList.add("gira"); }
+}
+
+/* ---------- eventos ---------- */
+function iniciar(base){
+  cargar(base);
+  dibujar(); actualizar(); mostrarReto(false);
+
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-marcar]");
+    if(b){ marcar(b.dataset.marcar); }
+  });
+  document.addEventListener("input", e => {
+    const t = e.target;
+    if(t.dataset.nota){ E.notas[t.dataset.nota] = t.value; guardar(); }
+    if(t.id === "nombre"){ E.nombre = t.value.trim(); guardar(); actualizar(); }
+  });
+  $("sonido").addEventListener("click", () => { E.sonido = !E.sonido; guardar(); actualizar(); if(E.sonido) obturador(); });
+  $("otroReto").addEventListener("click", () => {
+    let n; do{ n = Math.floor(Math.random()*RETOS.length); } while(n === E.reto % RETOS.length);
+    E.reto = n; guardar(); mostrarReto(true);
+  });
+  $("retoListo").addEventListener("click", () => {
+    const antes = nivel(puntos());
+    E.retos++; E.reto = (E.reto + 1 + Math.floor(Math.random()*(RETOS.length-1))) % RETOS.length;
+    guardar(); actualizar(); mostrarReto(true); obturador();
+    const ahora = nivel(puntos());
+    if(ahora > antes){ campana([659,880]); aviso(`Nuevo nivel: ${NIVELES[ahora][1]}`); } else aviso("+5 puntos. ¡Aquí va otro!");
+  });
+
+  window.claude?.hot?.snapshot?.(() => E);
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(iniciar) : iniciar(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>
