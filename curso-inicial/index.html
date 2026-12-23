@@ -20,17 +20,6 @@
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <style>
   /* --- Propio de esta página --- */
-  /* Acceso alumnos a los ejercicios */
-  .franja-alumnos{display:block;background:var(--tinta);color:#f3ede7;text-align:center;padding:12px 20px;font-size:.95rem;text-decoration:none}
-  .franja-alumnos b{font-weight:400;color:#fff;border-bottom:1px solid currentColor;padding-bottom:1px}
-  .franja-alumnos:hover b{color:#f2c3b3}
-  .alumnos{background:var(--lino)}
-  .alumnos .envoltura{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-  .alumnos img{width:100%;aspect-ratio:4/3;object-fit:cover}
-  .alumnos h2{margin:12px 0 16px}
-  .alumnos p{color:var(--tinta-suave)}
-  .alumnos .nota{font-size:.92rem;margin-top:16px}
-  @media (max-width:760px){.alumnos .envoltura{grid-template-columns:1fr}}
   .acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
   /* Portada: foto completa con el texto abajo, sobre el campo */
   .ci-heroe{position:relative;padding:0;overflow:hidden;background:var(--lino)}
@@ -224,8 +213,6 @@
 
 <main>
 
-<a class="franja-alumnos" href="/ejercicios-curso-inicial/">¿Ya eres alumna o alumno del curso? <b>Entra a tus ejercicios</b></a>
-
 <!-- PORTADA -->
 <section class="ci-heroe">
   <img srcset="/img/r/ci-portada-700.jpg 700w, /img/r/ci-portada-1200.jpg 1200w, /img/ci-portada.jpg 2000w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/ci-portada.jpg" alt="Árbol solitario al atardecer con un rebaño de ovejas pastando en un campo seco" width="2000" height="1125">
@@ -352,20 +339,6 @@
 
     <details><summary>¿Y después del curso?</summary>
       <p>Si quieres seguir aprendiendo, en <a href="https://cosmos.bernarditaaguirre.com/" target="_blank" rel="noopener">COSMOS, mi escuela online</a>, tengo workshops y cursos de fotografía Fine Art. También puedes escribirme para clases a tu medida.</p></details>
-  </div>
-</section>
-
-<!-- PARA MIS ALUMNOS -->
-<section class="alumnos" id="alumnos">
-  <div class="envoltura">
-    <img src="/ejercicios-curso-inicial/img/cg-c33.jpg" alt="Contraluz dorado al final de la tarde" loading="lazy">
-    <div>
-      <span class="eyebrow">Para mis alumnos</span>
-      <h2>Ejercicios <em>del curso inicial</em></h2>
-      <p>Siete módulos para practicar entre clases: luz natural, distancia focal, enfoque, apertura, velocidad, composición y retrato. Marcas lo que vas haciendo, sumas puntos y me mandas tus fotos por WhatsApp.</p>
-      <a class="boton" href="/ejercicios-curso-inicial/">Entrar a los ejercicios</a>
-      <p class="nota">Necesitas la clave que te doy en clase.</p>
-    </div>
   </div>
 </section>
 
