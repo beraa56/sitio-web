@@ -17,12 +17,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/estilos.css?v=202612291200">
+<link rel="stylesheet" href="/css/estilos.css?v=202612301500">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <style>
   /* --- Portada a pantalla completa --- */
-  .heroe{position:relative;padding:0;color:#fff;text-align:center;overflow:hidden}
-  .heroe img{display:block;width:100%;height:auto}
+  .heroe{position:relative;padding:0;color:#fff;text-align:center;overflow:hidden;height:calc(100svh - 72px);min-height:560px;max-height:880px}
+  .heroe img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 65%}
   .heroe::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,22,15,.55) 0%,rgba(30,22,15,.25) 26%,rgba(30,22,15,0) 45%,rgba(30,22,15,0) 78%,rgba(30,22,15,.35) 100%)}
   .heroe-texto{position:absolute;z-index:1;top:clamp(28px,4.5vw,70px);left:50%;transform:translateX(-50%);width:100%;max-width:1000px;padding:0 24px}
   .heroe h1{margin:0;font-size:clamp(2.3rem,5.2vw,4.3rem);letter-spacing:0;line-height:1.05;text-shadow:0 2px 24px rgba(0,0,0,.4)}
@@ -83,7 +83,7 @@
   @media (max-width:900px){.sobre{grid-template-columns:1fr;gap:40px}.datos{grid-template-columns:1fr 1fr}}
 
   /* --- Formación --- */
-  .cosmos{position:relative;min-height:min(86svh,760px);display:flex;align-items:center;color:#fff;overflow:hidden;margin:110px 0}
+  .cosmos{position:relative;min-height:min(64svh,600px);display:flex;align-items:center;color:#fff;overflow:hidden;margin:0}
   .cosmos > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
   .cosmos::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,18,12,.7) 0%,rgba(25,18,12,.45) 40%,rgba(25,18,12,0) 68%)}
   .cosmos .envoltura{position:relative;z-index:1;width:100%}
@@ -129,6 +129,7 @@
   .gc-frente{right:0;bottom:4%;transform:rotate(3deg);z-index:2}
   @media (max-width:900px){.regalo-in{grid-template-columns:1fr;gap:20px}.regalo-mockup{height:300px}}
 
+  .regalo + .cierre{background:var(--papel)}
   .dato-enlace{text-decoration:none;display:block}
   .dato-enlace small{color:var(--acento)}
   @media (hover:hover) and (pointer:fine){.dato-enlace:hover b{color:var(--acento)}}
@@ -216,7 +217,7 @@
 
 <!-- PORTADA -->
 <section class="heroe">
-  <img srcset="/img/r/inicio-portada-700.jpg 700w, /img/r/inicio-portada-1200.jpg 1200w, /img/inicio-portada.jpg 2000w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/inicio-portada.jpg" alt="Mamá caminando de la mano con sus dos hijos bajo un árbol de otoño, sobre una alfombra de hojas" width="2400" height="1573">
+  <img srcset="/img/r/inicio-portada-700.jpg 700w, /img/r/inicio-portada-1200.jpg 1200w, /img/inicio-portada.jpg 2000w" sizes="100vw" src="/img/inicio-portada.jpg" alt="Mamá caminando de la mano con sus dos hijos bajo un árbol de otoño, sobre una alfombra de hojas" width="2400" height="1573">
   <div class="heroe-texto">
     <h1>Fotografía familiar <em>Fine Art</em></h1>
     <p class="heroe-frase">Todas las familias merecen su fotografía favorita</p>
@@ -366,7 +367,7 @@
   </div>
 </section>
 
-<!-- GIFT CARD NAVIDAD -->
+<!-- GIFT CARD -->
 <section class="regalo">
   <div class="envoltura regalo-in">
     <div class="regalo-mockup">
@@ -374,15 +375,25 @@
       <img srcset="/img/r/gift-frente-700.jpg 700w, /img/gift-frente.jpg 1100w" sizes="(max-width: 720px) 100vw, 60vw" class="gc-frente" src="/img/gift-frente.jpg" alt="Frente de la Gift Card con tres fotografías familiares y el logo de Bernardita Aguirre" loading="lazy">
     </div>
     <div>
-      <span class="eyebrow">Para regalar esta Navidad</span>
+      <span class="eyebrow">Para regalar</span>
       <h2>Regala una sesión, <em>regala un recuerdo</em></h2>
-      <p>Una Gift Card impresa con la colección que elijas, lista para poner bajo el árbol. Quien la recibe puede agendar su sesión hasta un año después.</p>
+      <p>Una Gift Card impresa con la colección que elijas, para un cumpleaños, el Día de la Madre o simplemente porque sí. Quien la recibe puede agendar su sesión hasta un año después.</p>
       <p>Un regalo que no se guarda en un cajón: se cuelga en la pared y se mira por años.</p>
       <div class="acciones">
         <a class="boton" href="/giftcard/">Quiero regalar una sesión</a>
         <a class="boton claro" href="/sesiones/">Ver colecciones</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="cierre">
+  <div class="envoltura">
+    <span class="eyebrow">¿Conversamos?</span>
+    <h2>Cuéntame de tu familia <em>y armemos su sesión</em></h2>
+    <p>Escríbeme por WhatsApp y te ayudo a elegir el tipo de sesión, el lugar y la fecha.</p>
+    <a class="boton reservar" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20saber%20m%C3%A1s%20sobre%20las%20sesiones" target="_blank" rel="noopener">Escribir por WhatsApp</a>
   </div>
 </section>
 
@@ -403,7 +414,7 @@
 </section>
 
 <!-- GUÍA SONY -->
-<section style="padding-top:0">
+<section>
   <div class="envoltura">
     <div class="sony">
       <figure><img srcset="/img/r/guia-mochila-700.jpg 700w, /img/guia-mochila.jpg 1000w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/guia-mochila.jpg" alt="Ilustración de una fotógrafa de espaldas con su mochila, trípode y cámara Sony" loading="lazy"></figure>
@@ -427,15 +438,6 @@
   </ul>
 </div>
 
-<!-- CIERRE -->
-<section class="cierre">
-  <div class="envoltura">
-    <span class="eyebrow">¿Conversamos?</span>
-    <h2>Cuéntame de tu familia <em>y armemos su sesión</em></h2>
-    <p>Escríbeme por WhatsApp y te ayudo a elegir el tipo de sesión, el lugar y la fecha.</p>
-    <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20saber%20m%C3%A1s%20sobre%20las%20sesiones" target="_blank" rel="noopener">Escribir por WhatsApp</a>
-  </div>
-</section>
 
 </main>
 

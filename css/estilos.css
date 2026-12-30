@@ -41,9 +41,9 @@
   nav a{text-decoration:none;color:var(--tinta-suave)}
   nav a[aria-current]{color:var(--tinta)}
   @media (hover:hover) and (pointer:fine){nav a:hover{color:var(--tinta)}}
-  nav a[aria-current]{color:var(--boton) !important;border-bottom:1px solid var(--boton);padding-bottom:6px}
-  .cabecera .boton{padding:13px 22px;font-size:.74rem;background:transparent;color:var(--boton);border:1px solid var(--boton)}
-  @media (hover:hover) and (pointer:fine){.cabecera .boton:hover{background:var(--boton);color:#fff}}
+  nav a[aria-current]{color:var(--tinta) !important;border-bottom:1px solid var(--acento);padding-bottom:6px}
+  .cabecera .boton{padding:13px 22px;font-size:.74rem;background:var(--boton);color:#fff;border:1px solid var(--boton)}
+  @media (hover:hover) and (pointer:fine){.cabecera .boton:hover{background:#951e0a;border-color:#951e0a}}
   /* Desplegable de Sesiones */
   nav .desplegable{position:relative}
   nav .desplegable > a::after{content:"";display:inline-block;width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-3px) rotate(45deg);margin-left:8px}
@@ -353,3 +353,7 @@
   .boton,.col-boton,.agenda-boton{-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;transition:background .25s,color .25s,border-color .25s,transform 120ms cubic-bezier(.23,1,.32,1)}
   .boton:active,.col-boton:active,.agenda-boton:active{transform:scale(.97)}
   @media (prefers-reduced-motion:reduce){.boton:active,.col-boton:active,.agenda-boton:active{transform:none}}
+
+  /* ---------- Rojo ladrillo: solo para reservar ---------- */
+  .boton.reservar,.boton.flotante{background:var(--boton);color:#fff;border:1px solid var(--boton)}
+  @media (hover:hover) and (pointer:fine){.boton.reservar:hover{background:#951e0a;border-color:#951e0a}}
