@@ -40,15 +40,17 @@
     contenedores.forEach(function(cont){
       var solo=cont.getAttribute('data-lugar');
       var lista=solo?todas.filter(function(x){return x.lugar===solo;}):todas.filter(function(x){return x.lugar!=='Caballos';});
-      if(!lista.filter(function(x){return !x.ocupada;}).length && !lista.length){
+      var libres=lista.filter(function(x){return !x.ocupada;}).length;
+      if(!lista.length){
         cont.innerHTML='<p class="agenda-vacia">Escríbeme y te cuento las fechas libres de este mes.</p>';
         var t=cont.closest('.agenda'); if(t){var q=t.querySelector('.agenda-txt p'); if(q) q.textContent='Trabajo con pocas familias al mes, así que conviene reservar con tiempo.';}
         return;
       }
+      var aviso=libres?'':'<p class="agenda-vacia">Estas fechas ya están reservadas. Escríbeme y te cuento las próximas.</p>';
       var grupos={},orden=[];
       lista.forEach(function(x){ if(!grupos[x.lugar]){grupos[x.lugar]=[];orden.push(x.lugar);} grupos[x.lugar].push(x); });
       orden.sort(function(a,b){return (a==='Santiago'?-1:0)-(b==='Santiago'?-1:0);});
-      cont.innerHTML=orden.map(function(l){
+      cont.innerHTML=aviso+orden.map(function(l){
         var chips=grupos[l].map(function(x){
           return '<span class="fecha'+(x.ocupada?' ocupada':'')+'"'+(x.ocupada?' title="Reservada"':'')+'><small>'+dias[x.d.getDay()]+'</small><b>'+x.d.getDate()+'</b><small>'+meses[x.d.getMonth()]+(x.d.getFullYear()!==hoy.getFullYear()?' '+x.d.getFullYear():'')+'</small>'+(x.ocupada?'<em>Reservada</em>':(x.hora?'<em>'+esc(x.hora)+'</em>':''))+'</span>';
         }).join('');

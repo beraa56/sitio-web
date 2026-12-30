@@ -7,7 +7,10 @@
     var abierto=h.classList.toggle('menu-abierto');
     b.setAttribute('aria-expanded',abierto?'true':'false');
     b.setAttribute('aria-label',abierto?'Cerrar menú':'Abrir menú');
+    if(abierto){var p=h.querySelector('nav a'); if(p) p.focus({preventScroll:true});}
   });
+  /* tocar fuera del menú lo cierra */
+  document.addEventListener('click',function(e){if(h.classList.contains('menu-abierto')&&!h.contains(e.target))cerrar();});
   h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',cerrar);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar();});
 })();

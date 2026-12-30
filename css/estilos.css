@@ -13,7 +13,7 @@
     --ancho:1160px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
   body{background:var(--papel);color:var(--tinta);font-family:"Lato",system-ui,sans-serif;font-weight:300;font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
   img{display:block;max-width:100%;height:auto}
   a{color:inherit}
@@ -69,7 +69,7 @@
     nav .submenu::before{display:none}
     nav .submenu a{padding:12px 0;font-size:.74rem;border-bottom:1px solid var(--linea)}
     .menu-boton{display:flex}
-    .cabecera .boton{margin-left:auto;margin-right:12px;padding:10px 16px}
+    .cabecera .boton{margin-left:auto;margin-right:12px;padding:13px 16px}
   }
 
   /* ---------- Portada ---------- */
@@ -198,7 +198,7 @@
   details p{padding:0 0 24px;color:var(--tinta-suave);max-width:44em}
 
   /* ---------- Premios ---------- */
-  .premios{text-align:center;padding:64px 0;border-top:1px solid var(--linea)}
+  .premios{text-align:center;padding-block:64px;border-top:1px solid var(--linea)}
   .premios a{color:inherit;text-decoration:none;border-bottom:1px solid var(--linea);padding-bottom:2px;transition:color .2s,border-color .2s}
   .premios a::after{content:" ↗";font-size:.7em;color:var(--acento)}
   @media (hover:hover) and (pointer:fine){.premios a:hover{color:var(--acento);border-color:var(--acento)}}
@@ -236,7 +236,7 @@
   footer{padding:72px 0 0}
   .pie{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:40px;justify-content:initial}
   .pie-marca p{margin-top:18px;max-width:22em;color:#a99f94;font-size:.9rem}
-  .pie h4{font-family:"Lato",sans-serif;font-weight:400;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#d9a982;margin-bottom:14px}
+  .pie h4,.pie h2{font-family:"Lato",sans-serif;font-weight:400;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#d9a982;margin-bottom:14px}
   .pie ul{list-style:none;display:grid;gap:8px;font-size:.92rem}
   .pie-legal{border-top:1px solid rgba(255,255,255,.1);margin-top:56px;padding-top:22px;padding-bottom:26px;font-size:.8rem;color:#8d847a}
   @media (max-width:900px){.pie{grid-template-columns:1fr 1fr}}
@@ -316,7 +316,7 @@
   .agenda-centro{margin:0 0 30px}
 
   /* --- Efectos: aparición suave y visor de fotos (js/efectos.js) --- */
-  .aparece{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+  .aparece{opacity:0;transform:scale(.98);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
   .aparece.visible{opacity:1;transform:none}
   .ampliable{cursor:zoom-in;transition:filter .4s,transform .6s}
   @media (hover:hover) and (pointer:fine){.ampliable:hover{filter:brightness(1.04)}}
@@ -331,6 +331,7 @@
   .visor button{position:absolute;background:none;border:0;color:#f3ece4;cursor:pointer;font-family:"Playfair Display",serif;line-height:1;padding:12px;opacity:.75;transition:opacity .2s}
   .visor button:focus-visible{opacity:1}
   @media (hover:hover) and (pointer:fine){.visor button:hover{opacity:1}}
+  .visor button svg{display:block;width:28px;height:28px}
   .visor-cerrar{top:14px;right:18px;font-size:2.6rem}
   .visor-flecha{top:50%;transform:translateY(-50%);font-size:3.4rem}
   .visor-ant{left:10px}.visor-sig{right:10px}
@@ -357,3 +358,11 @@
   /* ---------- Rojo ladrillo: solo para reservar ---------- */
   .boton.reservar,.boton.flotante{background:var(--boton);color:#fff;border:1px solid var(--boton)}
   @media (hover:hover) and (pointer:fine){.boton.reservar:hover{background:#951e0a;border-color:#951e0a}}
+
+  /* ---------- Pulido: lectura, foco y saltos de línea ---------- */
+  h1,h2,h3{text-wrap:balance}
+  p,blockquote,li{text-wrap:pretty}
+  .boton:focus-visible,nav a:focus-visible,.pie a:focus-visible,.premios a:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+  .heroe .boton:focus-visible,.cosmos .boton:focus-visible,.cosmos a:focus-visible{outline-color:#fff}
+  .ver,.datos small,.citas figcaption{font-size:.78rem !important;font-weight:400}
+  @media (max-width:720px){body{font-weight:400}}

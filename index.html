@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/estilos.css?v=202612301500">
+<link rel="stylesheet" href="/css/estilos.css?v=202612301600">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <style>
   /* --- Portada a pantalla completa --- */
@@ -44,13 +44,13 @@
     .heroe-frase{font-size:1rem;margin-top:8px}
     .heroe-sub{font-size:.85rem;margin-top:10px}
     .heroe .acciones{bottom:18px;gap:10px;padding:0 12px}
-    .heroe .boton{padding:11px 16px;font-size:.68rem}
+    .heroe .boton{padding:14px 18px;font-size:.74rem}
   }
 
   /* --- Manifiesto --- */
   .manifiesto{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
-  .manifiesto blockquote{font-family:"Playfair Display",serif;font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.2;font-weight:500}
-  .manifiesto blockquote em{color:var(--acento)}
+  .manifiesto .frase{font-family:"Playfair Display",serif;font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.2;font-weight:500}
+  .manifiesto .frase em{color:var(--acento)}
   .manifiesto p{color:var(--tinta-suave);margin-top:24px}
   .manifiesto img{width:100%;height:auto;max-width:480px;justify-self:center;border-radius:4px}
   @media (max-width:900px){.manifiesto{grid-template-columns:1fr;gap:40px}}
@@ -98,7 +98,7 @@
   @media (hover:hover) and (pointer:fine){.cosmos .boton:hover{background:#efe7dc}}
   .cosmos .boton.claro{background:transparent;color:#fff;border-color:#fff}
   @media (hover:hover) and (pointer:fine){.cosmos .boton.claro:hover{background:#fff;color:var(--tinta)}}
-  .sellos{font-size:.72rem !important;letter-spacing:.16em;text-transform:uppercase;color:#f1d9c2 !important}
+  .sellos{font-size:.82rem !important;letter-spacing:.14em;text-transform:uppercase;color:#fff !important;text-shadow:0 1px 10px rgba(0,0,0,.4)}
   @media (max-width:720px){.cosmos{min-height:80vh;align-items:flex-end;padding-bottom:48px}.cosmos > img{object-position:75% center}.cosmos::after{background:linear-gradient(180deg,rgba(25,18,12,.15) 20%,rgba(25,18,12,.75) 100%)}}
   .sony{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center;background:var(--lino);padding:0 56px 0 0}
   .sony figure{background:#2b2621;align-self:stretch}
@@ -130,6 +130,10 @@
   @media (max-width:900px){.regalo-in{grid-template-columns:1fr;gap:20px}.regalo-mockup{height:300px}}
 
   .regalo + .cierre{background:var(--papel)}
+  .heroe-sub span{white-space:nowrap}
+  .nota-wa{margin:16px auto 0 !important;font-size:.95rem}
+  .premios-titulo{font-family:"Playfair Display",serif;font-size:1.5rem;margin-bottom:4px}
+  @media (max-width:900px){.regalo-mockup img{width:72%}.gc-reverso{left:4%}}
   .dato-enlace{text-decoration:none;display:block}
   .dato-enlace small{color:var(--acento)}
   @media (hover:hover) and (pointer:fine){.dato-enlace:hover b{color:var(--acento)}}
@@ -188,16 +192,15 @@
     <nav id="menu-principal" aria-label="Principal">
       <ul>
         <li><a href="/" aria-current="page">Inicio</a></li>
-        <li class="desplegable"><a href="/sesiones/" aria-haspopup="true">Sesiones</a>
+        <li class="desplegable"><a href="/sesiones/">Sesiones</a>
           <ul class="submenu">
             <li><a href="/sesiones/">Familiares</a></li>
             <li><a href="/familia-completa/">Familia extendida</a></li>
-        <li><a href="/recien-nacidos/">Recién nacidos</a></li>
             <li><a href="/sesionesconcaballos/">Con caballos</a></li>
             <li><a href="/recien-nacidos/">Recién nacidos</a></li>
           </ul>
         </li>
-        <li class="desplegable"><a href="/curso-inicial/" aria-haspopup="true">Formación</a>
+        <li class="desplegable"><a href="/curso-inicial/">Formación</a>
           <ul class="submenu">
             <li><a href="/curso-inicial/">Curso inicial</a></li>
             <li><a href="https://cosmos.bernarditaaguirre.com/" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
@@ -208,7 +211,7 @@
         <li><a href="/contacto/">Contacto</a></li>
       </ul>
     </nav>
-    <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20agendar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">Reservar</a>
+    <a class="boton" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20agendar%20una%20sesi%C3%B3n" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp">Reservar</a>
     <button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -221,7 +224,7 @@
   <div class="heroe-texto">
     <h1>Fotografía familiar <em>Fine Art</em></h1>
     <p class="heroe-frase">Todas las familias merecen su fotografía favorita</p>
-    <p class="heroe-sub">Momentos espontáneos · luz suave · colores armónicos · Santiago de Chile</p>
+    <p class="heroe-sub"><span>Momentos espontáneos</span> · <span>luz suave</span> · <span>colores armónicos</span> · <span>Santiago de Chile</span></p>
   </div>
   <div class="acciones">
     <a class="boton" href="/sesiones/">Ver colecciones</a>
@@ -233,12 +236,11 @@
 <section>
   <div class="envoltura manifiesto">
     <div>
-      <span class="eyebrow">Mucho más que solo fotos</span>
-      <blockquote style="margin-top:16px">Muchas veces, quien más toma fotos en la familia <em>es quien menos aparece en ellas.</em></blockquote>
+      <h2 class="frase">Muchas veces, quien más toma fotos en la familia <em>es quien menos aparece en ellas.</em></h2>
       <p>Mi trabajo es que todos estén bien en la foto, y que disfruten mientras tanto. Busco el mejor lado de cada uno para sus fotos, guío la sesión de forma natural y espero esos momentos que no se repiten: una risa, un abrazo, una mirada.</p>
       <p>Después edito cada fotografía una a una, con mi estilo, para que sea un recuerdo que se pueda imprimir, colgar y heredar.</p>
     </div>
-    <img srcset="/img/r/inicio-familia-arbol-700.jpg 700w, /img/inicio-familia-arbol.jpg 1143w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/inicio-familia-arbol.jpg" alt="Mamá, papá y sus dos hijas sentados juntos en el pasto bajo un gran árbol, sonriendo" loading="lazy" width="1399" height="1959">
+    <img srcset="/img/r/inicio-familia-arbol-700.jpg 700w, /img/inicio-familia-arbol.jpg 1143w" sizes="(max-width: 900px) 100vw, 480px" src="/img/inicio-familia-arbol.jpg" alt="Mamá, papá y sus dos hijas sentados juntos en el pasto bajo un gran árbol, sonriendo" loading="lazy" width="1399" height="1959">
   </div>
 </section>
 
@@ -246,20 +248,19 @@
 <section id="servicios">
   <div class="envoltura">
     <div class="intro">
-      <span class="eyebrow">Sesiones y servicios</span>
       <h2>¿Qué historia <em>quieres guardar?</em></h2>
     </div>
     <div class="servicios">
       <a class="servicio" href="/sesiones/">
-        <figure><img srcset="/img/r/inicio-familias-700.jpg 700w, /img/r/inicio-familias-1200.jpg 1200w, /img/inicio-familias.jpg 1400w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/inicio-familias.jpg" alt="Dos niños recostados sobre hojas de otoño mientras caen hojas" loading="lazy"></figure>
+        <figure><img srcset="/img/r/inicio-familias-700.jpg 700w, /img/r/inicio-familias-1200.jpg 1200w, /img/inicio-familias.jpg 1400w" sizes="(max-width: 620px) 100vw, (max-width: 980px) 50vw, 560px" src="/img/inicio-familias.jpg" alt="Dos niños recostados sobre hojas de otoño mientras caen hojas" loading="lazy"></figure>
         <div>
           <h3>Sesiones familiares</h3>
           <p>Fine Art alegre y natural, en exteriores o en estudio. Una sesión completa y la colección que elijas, desde $190.000.</p>
-          <span class="ver">Ver colecciones →</span>
+          <span class="ver">Ver colecciones y precios →</span>
         </div>
       </a>
       <a class="servicio" href="/sesionesconcaballos/">
-        <figure><img srcset="/img/r/pausa-caballos-700.jpg 700w, /img/r/pausa-caballos-1200.jpg 1200w, /img/pausa-caballos.jpg 2000w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/pausa-caballos.jpg" alt="Joven con vestido rojo y sombrero junto a un caballo en un campo dorado al atardecer" loading="lazy" style="object-position:35% center"></figure>
+        <figure><img srcset="/img/r/pausa-caballos-700.jpg 700w, /img/r/pausa-caballos-1200.jpg 1200w, /img/pausa-caballos.jpg 2000w" sizes="(max-width: 620px) 100vw, (max-width: 980px) 50vw, 560px" src="/img/pausa-caballos.jpg" alt="Joven con vestido rojo y sombrero junto a un caballo en un campo dorado al atardecer" loading="lazy" style="object-position:35% center"></figure>
         <div>
           <h3>Sesión con caballos</h3>
           <p>Una tarde de campo con nuestros caballos en Lo Barnechea. Solo 2 sesiones al mes.</p>
@@ -267,7 +268,7 @@
         </div>
       </a>
       <a class="servicio" href="/recien-nacidos/">
-        <figure><img srcset="/img/r/inicio-reciennacidos-700.jpg 700w, /img/inicio-reciennacidos.jpg 1000w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/inicio-reciennacidos.jpg" alt="Recién nacido durmiendo junto a un peluche de oso" loading="lazy"></figure>
+        <figure><img srcset="/img/r/inicio-reciennacidos-700.jpg 700w, /img/inicio-reciennacidos.jpg 1000w" sizes="(max-width: 620px) 100vw, (max-width: 980px) 50vw, 560px" src="/img/inicio-reciennacidos.jpg" alt="Recién nacido durmiendo junto a un peluche de oso" loading="lazy"></figure>
         <div>
           <h3>Recién nacidos</h3>
           <p>Una sesión suave y tranquila en tu casa, durante su primer mes de vida.</p>
@@ -282,7 +283,6 @@
 <section class="como">
   <div class="envoltura">
     <div class="intro">
-      <span class="eyebrow">Cómo funciona</span>
       <h2>Tu sesión, <em>en tres pasos</em></h2>
     </div>
     <ol class="tres-pasos">
@@ -304,6 +304,7 @@
     </ol>
     <div class="como-cierre">
       <p class="pocas">Trabajo con pocas familias al mes, para dedicarle a cada una el tiempo que merece.</p>
+      <div class="agenda-fechas compacta agenda-centro" data-lugar="Santiago" aria-label="Próximas fechas en Santiago"></div>
       <a class="boton" href="/sesiones/">Ver colecciones y precios</a>
     </div>
   </div>
@@ -312,17 +313,16 @@
 <!-- SOBRE MÍ -->
 <section id="sobre-mi">
   <div class="envoltura sobre">
-    <img srcset="/img/r/inicio-berni-700.jpg 700w, /img/inicio-berni.jpg 1192w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/inicio-berni.jpg" alt="Bernardita Aguirre sonriendo con su cámara" loading="lazy">
+    <img srcset="/img/r/inicio-berni-700.jpg 700w, /img/inicio-berni.jpg 1192w" sizes="(max-width: 900px) 100vw, 480px" src="/img/inicio-berni.jpg" alt="Bernardita Aguirre sonriendo con su cámara" loading="lazy">
     <div>
-      <span class="eyebrow">¡Hola! Soy Berni</span>
       <h2>Fotógrafa, mamá <em>y abuela</em></h2>
-      <p>Soy mamá de cinco y abuela de cuatro, así que sé lo rápido que pasa el tiempo y lo valioso que es tener esos momentos guardados.</p>
+      <p>¡Hola! Soy Berni, mamá de cinco y abuela de cuatro, así que sé lo rápido que pasa el tiempo y lo valioso que es tener esos momentos guardados.</p>
       <p>Hace más de 11 años me dedico a la fotografía familiar Fine Art, pero desde el lado más alegre: niños jugando, risas y abrazos espontáneos, con luz suave y colores armónicos. Imágenes naturales y cuidadas que no pasan de moda.</p>
       <div class="datos">
         <div><b>+11</b><small>años</small></div>
         <div><b>+1.200</b><small>familias</small></div>
         <div><b>+1.000</b><small>alumnos</small></div>
-        <div><a class="dato-enlace" href="https://guia.bernarditaaguirre.com" target="_blank" rel="noopener"><b>Sony</b><small>Alpha Partner Latam ↗</small></a></div>
+        <div><a class="dato-enlace" href="https://www.sony.cl/alphauniverse/ambassadors/bernardita-aguirre" target="_blank" rel="noopener"><b>Sony</b><small>Alpha Partner Latam ↗</small></a></div>
       </div>
       <div class="acciones" style="display:flex;gap:14px;flex-wrap:wrap">
         <a class="boton claro" href="/sobremi/">Conocer mi historia</a>
@@ -332,19 +332,19 @@
   </div>
 </section>
 
-<div class="grilla" aria-label="Fotografías de sesiones familiares">
-  <img srcset="/img/r/g-flores-700.jpg 700w, /img/r/g-flores-1200.jpg 1200w, /img/g-flores.jpg 1600w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/g-flores.jpg" alt="Dos hermanas sonriendo con ramos de flores amarillas" loading="lazy">
-  <img srcset="/img/r/g-hojas-mama-700.jpg 700w, /img/r/g-hojas-mama-1200.jpg 1200w, /img/g-hojas-mama.jpg 1600w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/g-hojas-mama.jpg" alt="Mamá e hija jugando entre hojas de otoño" loading="lazy">
-  <img srcset="/img/r/g-perro-700.jpg 700w, /img/r/g-perro-1200.jpg 1200w, /img/g-perro.jpg 1600w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/g-perro.jpg" alt="Niña sentada en el pasto junto a su perro blanco" loading="lazy">
-  <img srcset="/img/r/g-mama-700.jpg 700w, /img/r/g-mama-1200.jpg 1200w, /img/g-mama.jpg 1600w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/g-mama.jpg" alt="Mamá sosteniendo a su hija en brazos en el bosque" loading="lazy">
+<div class="grilla" role="group" aria-label="Fotografías de sesiones familiares">
+  <img srcset="/img/r/g-flores-700.jpg 700w, /img/r/g-flores-1200.jpg 1200w, /img/g-flores.jpg 1600w" sizes="(max-width: 620px) 100vw, 50vw" src="/img/g-flores.jpg" alt="Dos hermanas sonriendo con ramos de flores amarillas" loading="lazy">
+  <img srcset="/img/r/g-hojas-mama-700.jpg 700w, /img/r/g-hojas-mama-1200.jpg 1200w, /img/g-hojas-mama.jpg 1600w" sizes="(max-width: 620px) 100vw, 50vw" src="/img/g-hojas-mama.jpg" alt="Mamá e hija jugando entre hojas de otoño" loading="lazy">
+  <img srcset="/img/r/g-perro-700.jpg 700w, /img/r/g-perro-1200.jpg 1200w, /img/g-perro.jpg 1600w" sizes="(max-width: 620px) 100vw, 50vw" src="/img/g-perro.jpg" alt="Niña sentada en el pasto junto a su perro blanco" loading="lazy">
+  <img srcset="/img/r/g-mama-700.jpg 700w, /img/r/g-mama-1200.jpg 1200w, /img/g-mama.jpg 1600w" sizes="(max-width: 620px) 100vw, 50vw" src="/img/g-mama.jpg" alt="Mamá sosteniendo a su hija en brazos en el bosque" loading="lazy">
 </div>
 
 <!-- TESTIMONIOS -->
 <section class="testimonios">
   <div class="envoltura">
     <div class="intro">
-      <span class="eyebrow">Mensajes que me mandan mis clientas</span>
       <h2>Lo que sienten <em>al ver sus fotos</em></h2>
+      <p>Mensajes que me mandan mis clientas</p>
     </div>
     <div class="citas">
       <figure>
@@ -371,17 +371,16 @@
 <section class="regalo">
   <div class="envoltura regalo-in">
     <div class="regalo-mockup">
-      <img srcset="/img/r/gift-reverso-700.jpg 700w, /img/gift-reverso.jpg 1100w" sizes="(max-width: 720px) 100vw, 60vw" class="gc-reverso" src="/img/gift-reverso.jpg" alt="Reverso de la Gift Card: sesión de fotos familiar, con espacio para Para y De, y validez de 1 año" loading="lazy">
-      <img srcset="/img/r/gift-frente-700.jpg 700w, /img/gift-frente.jpg 1100w" sizes="(max-width: 720px) 100vw, 60vw" class="gc-frente" src="/img/gift-frente.jpg" alt="Frente de la Gift Card con tres fotografías familiares y el logo de Bernardita Aguirre" loading="lazy">
+      <img srcset="/img/r/gift-reverso-700.jpg 700w, /img/gift-reverso.jpg 1100w" sizes="(max-width: 900px) 80vw, 420px" class="gc-reverso" src="/img/gift-reverso.jpg" alt="Reverso de la Gift Card: sesión de fotos familiar, con espacio para Para y De, y validez de 1 año" loading="lazy">
+      <img srcset="/img/r/gift-frente-700.jpg 700w, /img/gift-frente.jpg 1100w" sizes="(max-width: 900px) 80vw, 420px" class="gc-frente" src="/img/gift-frente.jpg" alt="Frente de la Gift Card con tres fotografías familiares y el logo de Bernardita Aguirre" loading="lazy">
     </div>
     <div>
-      <span class="eyebrow">Para regalar</span>
       <h2>Regala una sesión, <em>regala un recuerdo</em></h2>
       <p>Una Gift Card impresa con la colección que elijas, para un cumpleaños, el Día de la Madre o simplemente porque sí. Quien la recibe puede agendar su sesión hasta un año después.</p>
       <p>Un regalo que no se guarda en un cajón: se cuelga en la pared y se mira por años.</p>
       <div class="acciones">
         <a class="boton" href="/giftcard/">Quiero regalar una sesión</a>
-        <a class="boton claro" href="/sesiones/">Ver colecciones</a>
+        <a class="boton claro" href="/sesiones/">Ver colecciones y precios</a>
       </div>
     </div>
   </div>
@@ -390,23 +389,21 @@
 <!-- CIERRE -->
 <section class="cierre">
   <div class="envoltura">
-    <span class="eyebrow">¿Conversamos?</span>
     <h2>Cuéntame de tu familia <em>y armemos su sesión</em></h2>
     <p>Escríbeme por WhatsApp y te ayudo a elegir el tipo de sesión, el lugar y la fecha.</p>
     <a class="boton reservar" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20saber%20m%C3%A1s%20sobre%20las%20sesiones" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <p class="nota-wa">o escríbeme al +56 9 9238 8751</p>
   </div>
 </section>
 
 <!-- FORMACIÓN -->
 <section id="formacion" class="cosmos">
-  <img srcset="/img/r/cosmos-portada-700.jpg 700w, /img/r/cosmos-portada-1200.jpg 1200w, /img/cosmos-portada.jpg 2000w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/cosmos-portada.jpg" alt="Niña con vestido blanco sentada junto a un árbol a la orilla del agua, abrazando un gatito" loading="lazy">
+  <img srcset="/img/r/cosmos-portada-700.jpg 700w, /img/r/cosmos-portada-1200.jpg 1200w, /img/cosmos-portada.jpg 2000w" sizes="100vw" src="/img/cosmos-portada.jpg" alt="Niña con vestido blanco sentada junto a un árbol a la orilla del agua, abrazando un gatito" loading="lazy">
   <div class="envoltura">
-    <span class="eyebrow">Formación · COSMOS, escuela online</span>
     <h2>Aprende fotografía Fine Art <em>con mi método COSMOS</em></h2>
-    <p>Workshops de 2 o 3 días para resolver algo puntual, y cursos de 4 semanas para aprender un proceso completo. Más de 1.000 alumnas ya aprendieron conmigo.</p>
+    <p>En COSMOS, mi escuela online, hay workshops de 2 o 3 días para resolver algo puntual, y cursos de 4 semanas para aprender un proceso completo. Más de 1.000 alumnos ya aprendieron conmigo.</p>
     <div class="acciones">
-      <a class="boton" href="https://cosmos.bernarditaaguirre.com/" target="_blank" rel="noopener">Ver workshops</a>
-      <a class="boton claro" href="https://cosmos.bernarditaaguirre.com/" target="_blank" rel="noopener">Ver cursos</a>
+      <a class="boton" href="https://cosmos.bernarditaaguirre.com/" target="_blank" rel="noopener">Conocer COSMOS</a>
     </div>
     <p class="sellos">100% online · En vivo y grabado · Mucha práctica · Certificado</p>
     <p class="cosmos-presencial">¿Recién empiezas y prefieres clases presenciales? <a href="/curso-inicial/">Mira el curso inicial de fotografía</a></p>
@@ -417,11 +414,10 @@
 <section>
   <div class="envoltura">
     <div class="sony">
-      <figure><img srcset="/img/r/guia-mochila-700.jpg 700w, /img/guia-mochila.jpg 1000w" sizes="(max-width: 720px) 100vw, 60vw" src="/img/guia-mochila.jpg" alt="Ilustración de una fotógrafa de espaldas con su mochila, trípode y cámara Sony" loading="lazy"></figure>
+      <figure><img srcset="/img/r/guia-mochila-700.jpg 700w, /img/guia-mochila.jpg 1000w" sizes="(max-width: 900px) 100vw, 420px" src="/img/guia-mochila.jpg" alt="Ilustración de una fotógrafa de espaldas con su mochila, trípode y cámara Sony" loading="lazy"></figure>
       <div>
-        <span class="eyebrow">Sony Alpha Partner Latam · Guía gratis</span>
         <h2>¿Tienes una cámara Sony? <em>Te muestro cómo la uso yo</em></h2>
-        <p>Armé una guía de bolsillo para que conozcas tu cámara: busca tu modelo y descubre para qué sirve cada botón, los primeros ajustes que recomiendo, qué lente sirve para cada foto y mis configuraciones para retrato, grupos, estudio y más.</p>
+        <p>Como Sony Alpha Partner Latam, armé una guía de bolsillo gratis para que conozcas tu cámara: busca tu modelo y descubre para qué sirve cada botón, los primeros ajustes que recomiendo, qué lente sirve para cada foto y mis configuraciones para retrato, grupos, estudio y más.</p>
         <a class="boton" href="https://guia.bernarditaaguirre.com" target="_blank" rel="noopener">Abrir la guía Sony</a>
       </div>
     </div>
@@ -429,7 +425,7 @@
 </section>
 
 <div class="envoltura premios" style="border-top:0;padding-top:0">
-  <span class="eyebrow">Reconocimientos</span>
+  <h2 class="premios-titulo">Reconocimientos</h2>
   <ul>
     <li><a href="https://www.sony.cl/alphauniverse/ambassadors/bernardita-aguirre" target="_blank" rel="noopener">Sony Alpha Partner Latam</a></li>
     <li><a href="https://worldphotographiccup.org/wp-content/galleries/all-entries-2022.html" target="_blank" rel="noopener">Equipo Chile · Copa Mundial WPC (2 veces)</a></li>
@@ -448,7 +444,7 @@
       <p>Fotografía familiar Fine Art en Santiago de Chile, y formación para fotógrafas.</p>
     </div>
     <div>
-      <h4>Sesiones</h4>
+      <h2>Sesiones</h2>
       <ul>
         <li><a href="/">Inicio</a></li>
         <li><a href="/sesiones/">Sesiones y packs</a></li>
@@ -458,7 +454,7 @@
       </ul>
     </div>
     <div>
-      <h4>Aprende conmigo</h4>
+      <h2>Aprende conmigo</h2>
       <ul>
         <li><a href="/curso-inicial/">Curso inicial de fotografía</a></li>
         <li><a href="https://cosmos.bernarditaaguirre.com/" target="_blank" rel="noopener">COSMOS, escuela online</a></li>
@@ -468,7 +464,7 @@
       </ul>
     </div>
     <div>
-      <h4>Contacto</h4>
+      <h2>Contacto</h2>
       <ul>
         <li><a href="https://wa.me/56992388751" target="_blank" rel="noopener">WhatsApp +56 9 9238 8751</a></li>
         <li><a href="mailto:beraguirre@gmail.com">beraguirre@gmail.com</a></li>
@@ -483,7 +479,9 @@
 
 <a class="boton flotante" href="https://wa.me/56992388751?text=Hola%20Berni%2C%20quiero%20agendar%20una%20sesi%C3%B3n" target="_blank" rel="noopener">Reservar por WhatsApp</a>
 
-<script src="/js/menu.js?v=202612181915"></script>
-<script src="/js/efectos.js?v=202612181915"></script>
+<script src="/js/menu.js?v=202612301600"></script>
+<script src="/js/efectos.js?v=202612301600"></script>
+<script src="/js/fechas.js?v=202612291830"></script>
+<script src="/js/agenda.js?v=202612301600"></script>
 </body>
 </html>

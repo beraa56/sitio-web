@@ -1,7 +1,8 @@
 /* =========================================================
    EFECTOS
    1. Visor: al tocar una foto de galería se abre en grande.
-   2. Aparición suave de las secciones al bajar por la página.
+   2. Aparición suave de las fotos de galería al bajar por la página
+      (el texto se ve siempre: solo las fotos aparecen).
    Si la persona tiene activado "reducir movimiento", no hay animaciones.
    ========================================================= */
 (function(){
@@ -16,13 +17,19 @@
     visor.setAttribute('aria-modal', 'true');
     visor.setAttribute('aria-label', 'Foto ampliada');
     visor.innerHTML =
-      '<button class="visor-cerrar" type="button" aria-label="Cerrar">×</button>' +
-      '<button class="visor-flecha visor-ant" type="button" aria-label="Foto anterior">‹</button>' +
+      '<button class="visor-cerrar" type="button" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+      '<button class="visor-flecha visor-ant" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>' +
       '<figure><img alt=""><figcaption></figcaption></figure>' +
-      '<button class="visor-flecha visor-sig" type="button" aria-label="Foto siguiente">›</button>';
+      '<button class="visor-flecha visor-sig" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';
     document.body.appendChild(visor);
     var img = visor.querySelector('img'), pie = visor.querySelector('figcaption');
     var actual = 0, antesFoco = null;
+    /* mientras el visor está abierto, el resto de la página no recibe el foco */
+    function fondo(bloq) {
+      document.querySelectorAll('body > header, body > main, body > footer, body > .flotante').forEach(function (el) {
+        if (bloq) el.setAttribute('inert', ''); else el.removeAttribute('inert');
+      });
+    }
 
     function mostrar(i) {
       actual = (i + fotos.length) % fotos.length;
@@ -37,12 +44,14 @@
       visor.classList.add('abierto');
       document.body.classList.add('visor-abierto');
       document.documentElement.style.overflow = 'hidden';
+      fondo(true);
       visor.querySelector('.visor-cerrar').focus();
     }
     function cerrar() {
       visor.classList.remove('abierto');
       document.body.classList.remove('visor-abierto');
       document.documentElement.style.overflow = '';
+      fondo(false);
       if (antesFoco) antesFoco.focus();
     }
 
@@ -76,17 +85,18 @@
   /* ---------- 2. APARICIÓN SUAVE AL BAJAR ---------- */
   if (quieto || !('IntersectionObserver' in window)) return;
   var piezas = document.querySelectorAll(
-    'main > section:not(:first-of-type) > .envoltura, .mosaico .fila, .mosaico > img, .grilla'
+    '.mosaico .fila, .mosaico > img, .grilla > img'
   );
   var obs = new IntersectionObserver(function (entradas) {
     entradas.forEach(function (en) {
       if (en.isIntersecting) { en.target.classList.add('visible'); obs.unobserve(en.target); }
     });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-  piezas.forEach(function (p) {
+  piezas.forEach(function (p, i) {
     /* lo que ya está en pantalla al cargar no se anima */
     if (p.getBoundingClientRect().top < window.innerHeight * 0.9) return;
     p.classList.add('aparece');
+    if (p.parentNode.classList.contains('grilla')) p.style.transitionDelay = (Array.prototype.indexOf.call(p.parentNode.children, p) * 80) + 'ms';
     obs.observe(p);
   });
 })();
