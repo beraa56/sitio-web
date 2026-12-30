@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <link rel="canonical" href="https://www.bernarditaaguirre.com/sesiones/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F6F4F0">
 <title>Sesión de fotos familiar en Santiago | Bernardita Aguirre</title>
 <meta name="description" content="Sesión de fotos familiar Fine Art en Santiago desde $190.000: 10 fotografías con edición Fine Art incluidas, fotos extra y packs de 20 o 35. Exteriores o estudio en Lo Barnechea.">
 <meta property="og:url" content="https://www.bernarditaaguirre.com/sesiones/">
@@ -50,7 +51,7 @@
   .estilo-puntos b{font-weight:700}
   .estilo-puntos span{font-size:.92rem;color:var(--tinta-suave)}
   @media (max-width:900px){.estilo-in{grid-template-columns:1fr;gap:32px}.estilo-puntos{grid-template-columns:1fr;gap:18px}}
-  .banner{position:relative;padding:0;min-height:min(90vh,860px);display:flex;align-items:flex-start;justify-content:center;text-align:center;color:#fff;overflow:hidden}
+  .banner{position:relative;padding:0;min-height:min(90svh,860px);display:flex;align-items:flex-start;justify-content:center;text-align:center;color:#fff;overflow:hidden}
   .banner > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 15%}
   .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,25,10,.5) 0%,rgba(40,25,10,.25) 38%,rgba(40,25,10,0) 55%)}
   .banner-texto{position:relative;z-index:1;max-width:900px;padding:64px 24px 0}
@@ -60,9 +61,9 @@
   .banner p{max-width:36em;margin:0 auto;color:#fff7ef;font-size:1.08rem;text-shadow:0 1px 14px rgba(0,0,0,.35)}
   .banner-acciones{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:24px 0 0}
   .banner .boton{background:#fff;color:var(--tinta)}
-  .banner .boton:hover{background:#efe7dc}
+  @media (hover:hover) and (pointer:fine){.banner .boton:hover{background:#efe7dc}}
   .banner .boton.claro{background:transparent;color:#fff;border-color:#fff}
-  .banner .boton.claro:hover{background:#fff;color:var(--tinta)}
+  @media (hover:hover) and (pointer:fine){.banner .boton.claro:hover{background:#fff;color:var(--tinta)}}
   .banner-franja{background:var(--lino);border-bottom:1px solid var(--linea)}
   .banner-franja-in{display:flex;align-items:center;justify-content:space-between;gap:40px;padding-top:34px;padding-bottom:34px;flex-wrap:wrap}
   .banner-franja p{max-width:36em;color:var(--tinta-suave);font-family:"Playfair Display",serif;font-style:italic;font-size:1.12rem;line-height:1.5}
@@ -102,7 +103,7 @@
   @media (max-width:900px){.libro-in{grid-template-columns:1fr;gap:36px}.libro-mesa{height:380px;order:-1}}
   .cab-promo{padding:0 0 110px;background:var(--lino)}
   .cab-card{display:grid;grid-template-columns:.9fr 1.1fr;align-items:stretch;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 1px 2px rgba(30,27,25,.04),0 24px 50px -34px rgba(30,27,25,.45);transition:transform .3s}
-  .cab-card:hover{transform:translateY(-4px)}
+  @media (hover:hover) and (pointer:fine){.cab-card:hover{transform:translateY(-4px)}}
   .cab-card{max-height:620px}
   .cab-card > img{width:100%;height:100%;max-height:620px;min-height:560px;object-fit:cover;object-position:center 30%}
   .cab-texto{padding:48px 48px 44px;display:flex;flex-direction:column;justify-content:center}
@@ -113,7 +114,7 @@
   .cab-precio span{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--boton);font-weight:700}
   @media (max-width:900px){.cab-card{grid-template-columns:1fr;max-height:none}.cab-card > img{min-height:0;aspect-ratio:4/5}.cab-texto{padding:30px 26px}}
   /* --- Pausas de foto a pantalla completa --- */
-  .pausa{position:relative;padding:0;height:min(78vh,720px);min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+  .pausa{position:relative;padding:0;height:min(78svh,720px);min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
   .pausa > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .pausa::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(30,20,10,.38) 0%,rgba(30,20,10,.12) 60%,rgba(30,20,10,0) 100%)}
   .pausa-texto{position:relative;z-index:1;max-width:820px;padding:0 24px}
@@ -192,7 +193,7 @@
   @media (max-width:900px){.libro-foto{order:-1}}
   .reserva-nota{font-size:.85rem;line-height:1.6;color:var(--tinta-suave);margin:4px 0 0}
   /* --- Pausa estilo referencia: texto centrado arriba --- */
-  .pausa-ref{align-items:flex-start;height:min(90vh,820px)}
+  .pausa-ref{align-items:flex-start;height:min(90svh,820px)}
   .pausa-ref::after{background:linear-gradient(180deg,rgba(30,20,10,.42) 0%,rgba(30,20,10,.18) 30%,rgba(30,20,10,0) 50%)}
   .pausa-ref .pausa-texto{padding-top:clamp(40px,7vh,80px);max-width:900px}
   .pausa-ref p{margin:0;text-shadow:0 2px 18px rgba(0,0,0,.35)}
@@ -206,9 +207,9 @@
   .pausa-ref .pr-eyebrow{font-family:"Lato",sans-serif;font-size:.95rem;letter-spacing:.03em;font-weight:700;margin-bottom:14px;color:var(--boton)}
   .pausa-clara .pr-eyebrow{color:var(--boton)}
   .pausa-ref .pr-link{display:inline-block;margin-top:14px;font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--boton);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
-  .pausa-ref .pr-link:hover{color:var(--tinta)}
+  @media (hover:hover) and (pointer:fine){.pausa-ref .pr-link:hover{color:var(--tinta)}}
   .pausa-ref .pr-boton{margin-top:20px;padding:12px 26px;font-size:.72rem;background:var(--tinta);border-color:var(--tinta);color:#fff}
-  .pausa-ref .pr-boton:hover{background:var(--boton);border-color:var(--boton)}
+  @media (hover:hover) and (pointer:fine){.pausa-ref .pr-boton:hover{background:var(--boton);border-color:var(--boton)}}
   /* Caballos: foto completa, sin recorte, texto sobre el cielo */
   .pausa-clara{height:auto;min-height:0;display:block}
   .pausa-clara > img{position:static;display:block;width:100%;height:auto}
@@ -278,7 +279,7 @@
   .os-dos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
   .os-card{position:relative;display:block;aspect-ratio:4/3;border-radius:6px;overflow:hidden;color:#fff;text-decoration:none}
   .os-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
-  .os-card:hover img{transform:scale(1.04)}
+  @media (hover:hover) and (pointer:fine){.os-card:hover img{transform:scale(1.04)}}
   .os-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(25,18,12,.45) 0%,rgba(25,18,12,0) 22%,rgba(25,18,12,0) 55%,rgba(25,18,12,.62) 100%)}
   .os-txt{position:absolute;left:0;right:0;top:0;z-index:1;padding:28px 32px}
   .os-eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#fbe6d0;margin-bottom:6px}
@@ -290,7 +291,7 @@
   .cinta{overflow:hidden;padding:72px 0 0;background:var(--lino)}
   .cinta-pista{display:flex;gap:10px;padding-right:10px;width:max-content;animation:cinta 70s linear infinite}
   .cinta-pista img{height:300px;width:auto;display:block;border-radius:3px}
-  .cinta:hover .cinta-pista{animation-play-state:paused}
+  @media (hover:hover) and (pointer:fine){.cinta:hover .cinta-pista{animation-play-state:paused}}
   @keyframes cinta{to{transform:translateX(-50%)}}
   @media (max-width:720px){.cinta-pista img{height:200px}.cinta-pista{animation-duration:50s}}
   @media (prefers-reduced-motion:reduce){.cinta{overflow-x:auto}.cinta-pista{animation:none}}
@@ -362,7 +363,7 @@
   .del-blog h2{text-align:center;font-size:clamp(1.5rem,2.4vw,1.9rem);margin-bottom:24px}
   .db-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:900px;margin:0 auto}
   .db-grid a{display:flex;gap:16px;align-items:center;background:var(--papel);border:1px solid var(--linea);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--tinta)}
-  .db-grid a:hover{border-color:var(--acento)}
+  @media (hover:hover) and (pointer:fine){.db-grid a:hover{border-color:var(--acento)}}
   .db-grid img{width:120px;height:100px;object-fit:cover;flex:0 0 120px}
   .db-grid span{font-family:"Playfair Display",serif;font-size:1.08rem;line-height:1.3;padding-right:14px}
   .db-grid small{display:block;font-family:"Lato",sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);margin-bottom:4px}

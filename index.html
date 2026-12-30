@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <link rel="canonical" href="https://www.bernarditaaguirre.com/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F6F4F0">
 <title>Fotógrafa familiar en Santiago · Fine Art | Bernardita Aguirre</title>
 <meta name="description" content="Sesiones de fotos familiares Fine Art en Santiago, al aire libre o en estudio en Lo Barnechea: familias, familia extendida, caballos y recién nacidos.">
 <meta property="og:url" content="https://www.bernarditaaguirre.com/">
@@ -30,9 +31,9 @@
   .heroe-sub{margin-top:12px;font-size:clamp(.9rem,1.15vw,1.05rem);font-weight:400;letter-spacing:.03em;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.45)}
   .heroe .acciones{position:absolute;z-index:1;left:0;right:0;bottom:clamp(24px,3.5vw,56px);display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
   .heroe .boton{background:var(--papel);color:var(--tinta)}
-  .heroe .boton:hover{background:#e9dfd2}
+  @media (hover:hover) and (pointer:fine){.heroe .boton:hover{background:#e9dfd2}}
   .heroe .boton.claro{background:rgba(30,22,15,.25);color:#fff;border-color:#fff}
-  .heroe .boton.claro:hover{background:#fff;color:var(--tinta)}
+  @media (hover:hover) and (pointer:fine){.heroe .boton.claro:hover{background:#fff;color:var(--tinta)}}
   @media (max-width:720px){
     .heroe{height:min(84svh,700px);min-height:520px}
     .heroe img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 100%}
@@ -59,11 +60,11 @@
   .servicios{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
   .servicio{grid-column:span 2;text-decoration:none;color:inherit;background:var(--papel);border:1px solid var(--linea);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
   .servicio.grande{grid-column:span 3}
-  .servicio:hover{transform:translateY(-4px);box-shadow:0 24px 40px -30px rgba(60,40,20,.5)}
+  @media (hover:hover) and (pointer:fine){.servicio:hover{transform:translateY(-4px);box-shadow:0 24px 40px -30px rgba(60,40,20,.5)}}
   .servicio figure{aspect-ratio:4/3;overflow:hidden}
   .servicio.grande figure{aspect-ratio:3/2}
   .servicio img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-  .servicio:hover img{transform:scale(1.03)}
+  @media (hover:hover) and (pointer:fine){.servicio:hover img{transform:scale(1.03)}}
   .servicio div{padding:26px 28px 30px}
   .servicio h3{font-size:1.7rem;margin-bottom:6px}
   .servicio p{font-size:.95rem;color:var(--tinta-suave)}
@@ -82,7 +83,7 @@
   @media (max-width:900px){.sobre{grid-template-columns:1fr;gap:40px}.datos{grid-template-columns:1fr 1fr}}
 
   /* --- Formación --- */
-  .cosmos{position:relative;min-height:min(86vh,760px);display:flex;align-items:center;color:#fff;overflow:hidden;margin:110px 0}
+  .cosmos{position:relative;min-height:min(86svh,760px);display:flex;align-items:center;color:#fff;overflow:hidden;margin:110px 0}
   .cosmos > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
   .cosmos::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,18,12,.7) 0%,rgba(25,18,12,.45) 40%,rgba(25,18,12,0) 68%)}
   .cosmos .envoltura{position:relative;z-index:1;width:100%}
@@ -94,9 +95,9 @@
   .cosmos .boton{background:#fff;color:var(--tinta)}
   .cosmos .cosmos-presencial{margin-top:18px;font-size:.95rem}
   .cosmos-presencial a{color:#fff;text-underline-offset:4px}
-  .cosmos .boton:hover{background:#efe7dc}
+  @media (hover:hover) and (pointer:fine){.cosmos .boton:hover{background:#efe7dc}}
   .cosmos .boton.claro{background:transparent;color:#fff;border-color:#fff}
-  .cosmos .boton.claro:hover{background:#fff;color:var(--tinta)}
+  @media (hover:hover) and (pointer:fine){.cosmos .boton.claro:hover{background:#fff;color:var(--tinta)}}
   .sellos{font-size:.72rem !important;letter-spacing:.16em;text-transform:uppercase;color:#f1d9c2 !important}
   @media (max-width:720px){.cosmos{min-height:80vh;align-items:flex-end;padding-bottom:48px}.cosmos > img{object-position:75% center}.cosmos::after{background:linear-gradient(180deg,rgba(25,18,12,.15) 20%,rgba(25,18,12,.75) 100%)}}
   .sony{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center;background:var(--lino);padding:0 56px 0 0}
@@ -130,7 +131,7 @@
 
   .dato-enlace{text-decoration:none;display:block}
   .dato-enlace small{color:var(--acento)}
-  .dato-enlace:hover b{color:var(--acento)}
+  @media (hover:hover) and (pointer:fine){.dato-enlace:hover b{color:var(--acento)}}
 </style>
 <script type="application/ld+json">
 {
