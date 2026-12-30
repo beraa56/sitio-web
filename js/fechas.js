@@ -18,14 +18,17 @@ window.FECHAS_DISPONIBLES = [
   { fecha: "2026-12-21", lugar: "Santiago", ocupada: true },
   { fecha: "2026-12-22", lugar: "Santiago", ocupada: true },
   { fecha: "2026-12-27", hora: "6 PM", lugar: "Santiago" },
-  { fecha: "2026-12-29", lugar: "Santiago" },
+  { fecha: "2026-12-29", lugar: "Santiago", ocupada: true },
+  { fecha: "2026-12-31", lugar: "Santiago", ocupada: true },
   { fecha: "2027-01-05", lugar: "Santiago" },
   { fecha: "2027-01-07", lugar: "Santiago" },
+  { fecha: "2027-01-09", lugar: "Santiago", ocupada: true },
   { fecha: "2027-01-12", lugar: "Santiago" },
   { fecha: "2027-01-14", lugar: "Santiago" },
   { fecha: "2027-01-27", hora: "6:30 PM", lugar: "Las Brisas de Santo Domingo" },
   { fecha: "2027-01-29", hora: "6:30 PM", lugar: "Las Brisas de Santo Domingo" },
   { fecha: "2027-01-31", hora: "6:30 PM", lugar: "Las Brisas de Santo Domingo" },
+  { fecha: "2027-02-04", hora: "6:30 PM", lugar: "Las Brisas de Santo Domingo", ocupada: true },
   { fecha: "2027-01-08", hora: "6:30 PM", lugar: "Caballos" },
   { fecha: "2027-03-05", hora: "6 PM", lugar: "Caballos" }
 ];
